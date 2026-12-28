@@ -1,0 +1,607 @@
+{
+  "version": "btc-after-minute-v1",
+  "symbol": "BTCUSDT",
+  "market": "perp",
+  "start": 1797316680000,
+  "stop": 1797316920000,
+  "asof": 1797320700000,
+  "minutes": 4,
+  "eligible": 4,
+  "statuses": {
+    "normal": 2,
+    "sell": 2
+  },
+  "utc_days": {
+    "2026-12-15": {
+      "minutes": 4,
+      "raw": {
+        "5": {
+          "total": 2,
+          "mature": 2,
+          "scorable": 2,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 1,
+          "states": {
+            "scorable": 2
+          },
+          "same": 2,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": "-13.2261335656536883274162409667803837178253672395097699196295129608426299645540189093818800",
+          "mean_directional_bp": "13.2261335656536883274162409667803837178253672395097699196295129608426299645540189093818800"
+        },
+        "15": {
+          "total": 2,
+          "mature": 2,
+          "scorable": 2,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 1,
+          "states": {
+            "scorable": 2
+          },
+          "same": 2,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": "-36.7126689055884866881778036632658618700462048552333083987911378265156070597728770719659794",
+          "mean_directional_bp": "36.7126689055884866881778036632658618700462048552333083987911378265156070597728770719659794"
+        },
+        "60": {
+          "total": 2,
+          "mature": 2,
+          "scorable": 2,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 1,
+          "states": {
+            "scorable": 2
+          },
+          "same": 0,
+          "opposite": 2,
+          "flat": 0,
+          "mean_price_bp": "104.034326869533419542320489016886693574212667220874587913988614948067583407048648607203675",
+          "mean_directional_bp": "-104.034326869533419542320489016886693574212667220874587913988614948067583407048648607203675"
+        }
+      },
+      "folded_latest": {
+        "5": {
+          "total": 2,
+          "mature": 2,
+          "scorable": 2,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 1,
+          "states": {
+            "scorable": 2
+          },
+          "same": 2,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": "-13.2261335656536883274162409667803837178253672395097699196295129608426299645540189093818800",
+          "mean_directional_bp": "13.2261335656536883274162409667803837178253672395097699196295129608426299645540189093818800"
+        },
+        "15": {
+          "total": 2,
+          "mature": 2,
+          "scorable": 2,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 1,
+          "states": {
+            "scorable": 2
+          },
+          "same": 2,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": "-36.7126689055884866881778036632658618700462048552333083987911378265156070597728770719659794",
+          "mean_directional_bp": "36.7126689055884866881778036632658618700462048552333083987911378265156070597728770719659794"
+        },
+        "60": {
+          "total": 2,
+          "mature": 2,
+          "scorable": 2,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 1,
+          "states": {
+            "scorable": 2
+          },
+          "same": 0,
+          "opposite": 2,
+          "flat": 0,
+          "mean_price_bp": "104.034326869533419542320489016886693574212667220874587913988614948067583407048648607203675",
+          "mean_directional_bp": "-104.034326869533419542320489016886693574212667220874587913988614948067583407048648607203675"
+        }
+      }
+    }
+  },
+  "events": [
+    {
+      "end": 1797316800000,
+      "result": "sell",
+      "visible": 1797316815017,
+      "event_sha256": "a361dd12e0eabd56f03948c7060a7ca526850182d41aef2c45b534c8c07b3880",
+      "grade": "verified",
+      "reason": "matched",
+      "net": "-29244227.03680",
+      "count": 19746,
+      "outcomes": {
+        "5": {
+          "end": 1797316800000,
+          "horizon": 5,
+          "due": 1797317235000,
+          "state": "scorable",
+          "source": [
+            "1b32da3c58eb60cfa6cdac0c46a56f84bb1f25ee203acc706330ef6abd851345",
+            "0af668c34e8f280aa371c3b425b35e42eb285131157550342ffa45d5cb7d8e15"
+          ],
+          "published": 1797317235018,
+          "start_open_at": 1797316860000,
+          "end_open_at": 1797317160000,
+          "base": "43904.00",
+          "last": "43803.70",
+          "price_bp": "-22.8452988338192419825072886297376093294460641399416909620991253644314868804664723032069971",
+          "directional_bp": "22.8452988338192419825072886297376093294460641399416909620991253644314868804664723032069971",
+          "relation": "same",
+          "endpoint_grades": [
+            "aggregate",
+            "aggregate"
+          ],
+          "endpoint_counts": [
+            57837,
+            6554
+          ]
+        },
+        "15": {
+          "end": 1797316800000,
+          "horizon": 15,
+          "due": 1797317835000,
+          "state": "scorable",
+          "source": [
+            "1b32da3c58eb60cfa6cdac0c46a56f84bb1f25ee203acc706330ef6abd851345",
+            "0a16fb864ea7f8c38c298e6cbb9ae42aebc334a7b337908d846847e2f127ae9f"
+          ],
+          "published": 1797317835015,
+          "start_open_at": 1797316860000,
+          "end_open_at": 1797317760000,
+          "base": "43904.00",
+          "last": "43698.80",
+          "price_bp": "-46.7383381924198250728862973760932944606413994169096209912536443148688046647230320699708455",
+          "directional_bp": "46.7383381924198250728862973760932944606413994169096209912536443148688046647230320699708455",
+          "relation": "same",
+          "endpoint_grades": [
+            "aggregate",
+            "aggregate"
+          ],
+          "endpoint_counts": [
+            57837,
+            7396
+          ]
+        },
+        "60": {
+          "end": 1797316800000,
+          "horizon": 60,
+          "due": 1797320535000,
+          "state": "scorable",
+          "source": [
+            "1b32da3c58eb60cfa6cdac0c46a56f84bb1f25ee203acc706330ef6abd851345",
+            "f367ce66269d41e1940f2a2421e65f945e5c4c4a95c75d40e3cf0eb758056905"
+          ],
+          "published": 1797320535016,
+          "start_open_at": 1797316860000,
+          "end_open_at": 1797320460000,
+          "base": "43904.00",
+          "last": "44288.10",
+          "price_bp": "87.4863338192419825072886297376093294460641399416909620991253644314868804664723032069970845",
+          "directional_bp": "-87.4863338192419825072886297376093294460641399416909620991253644314868804664723032069970845",
+          "relation": "opposite",
+          "endpoint_grades": [
+            "aggregate",
+            "verified"
+          ],
+          "endpoint_counts": [
+            57837,
+            5520
+          ]
+        }
+      }
+    },
+    {
+      "end": 1797316920000,
+      "result": "sell",
+      "visible": 1797316935019,
+      "event_sha256": "1b32da3c58eb60cfa6cdac0c46a56f84bb1f25ee203acc706330ef6abd851345",
+      "grade": "aggregate",
+      "reason": "jump_equal",
+      "net": "-31895720.40870",
+      "count": 57837,
+      "outcomes": {
+        "5": {
+          "end": 1797316920000,
+          "horizon": 5,
+          "due": 1797317355000,
+          "state": "scorable",
+          "source": [
+            "ce09218dbc375408abe60a97ef4e6be1f78855a43f92c3c690b3b09f5b25e827",
+            "262a2be983b93ad39ee886a4149318df2c7d9539b70e26ac89fa854cd186edd8"
+          ],
+          "published": 1797317355015,
+          "start_open_at": 1797316980000,
+          "end_open_at": 1797317280000,
+          "base": "43804.10",
+          "last": "43788.30",
+          "price_bp": "-3.60696829748813467232519330382315810620467033907784887715990055725377304864156551555676295",
+          "directional_bp": "3.60696829748813467232519330382315810620467033907784887715990055725377304864156551555676295",
+          "relation": "same",
+          "endpoint_grades": [
+            "verified",
+            "aggregate"
+          ],
+          "endpoint_counts": [
+            16357,
+            11657
+          ]
+        },
+        "15": {
+          "end": 1797316920000,
+          "horizon": 15,
+          "due": 1797317955000,
+          "state": "scorable",
+          "source": [
+            "ce09218dbc375408abe60a97ef4e6be1f78855a43f92c3c690b3b09f5b25e827",
+            "f05200a5321ab53685bdfae93154e20bec8f2a54ecdd33e1fc2fd610d12e0702"
+          ],
+          "published": 1797317955017,
+          "start_open_at": 1797316980000,
+          "end_open_at": 1797317880000,
+          "base": "43804.10",
+          "last": "43687.20",
+          "price_bp": "-26.6869996187571483034693099504384292794510102935569958063286313381624094548227220739611132",
+          "directional_bp": "26.6869996187571483034693099504384292794510102935569958063286313381624094548227220739611132",
+          "relation": "same",
+          "endpoint_grades": [
+            "verified",
+            "aggregate"
+          ],
+          "endpoint_counts": [
+            16357,
+            6055
+          ]
+        },
+        "60": {
+          "end": 1797316920000,
+          "horizon": 60,
+          "due": 1797320655000,
+          "state": "scorable",
+          "source": [
+            "ce09218dbc375408abe60a97ef4e6be1f78855a43f92c3c690b3b09f5b25e827",
+            "3b704b2c0c4a548e93f6b8bf6e131d9aee1d8c0fe57117ddf58e0af14790025b"
+          ],
+          "published": 1797320655018,
+          "start_open_at": 1797316980000,
+          "end_open_at": 1797320580000,
+          "base": "43804.10",
+          "last": "44332.30",
+          "price_bp": "120.582319919824856577352348296164057702361194500058213728851865464648286347624994007410265",
+          "directional_bp": "-120.582319919824856577352348296164057702361194500058213728851865464648286347624994007410265",
+          "relation": "opposite",
+          "endpoint_grades": [
+            "verified",
+            "verified"
+          ],
+          "endpoint_counts": [
+            16357,
+            5815
+          ]
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "end": 1797316920000,
+      "result": "sell",
+      "first": 1797316920000,
+      "length": 1
+    },
+    {
+      "end": 1797316800000,
+      "result": "sell",
+      "first": 1797316800000,
+      "length": 1
+    }
+  ],
+  "raw": {
+    "all": {
+      "5": {
+        "total": 2,
+        "mature": 2,
+        "scorable": 2,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 1,
+        "states": {
+          "scorable": 2
+        },
+        "same": 2,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": "-13.2261335656536883274162409667803837178253672395097699196295129608426299645540189093818800",
+        "mean_directional_bp": "13.2261335656536883274162409667803837178253672395097699196295129608426299645540189093818800"
+      },
+      "15": {
+        "total": 2,
+        "mature": 2,
+        "scorable": 2,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 1,
+        "states": {
+          "scorable": 2
+        },
+        "same": 2,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": "-36.7126689055884866881778036632658618700462048552333083987911378265156070597728770719659794",
+        "mean_directional_bp": "36.7126689055884866881778036632658618700462048552333083987911378265156070597728770719659794"
+      },
+      "60": {
+        "total": 2,
+        "mature": 2,
+        "scorable": 2,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 1,
+        "states": {
+          "scorable": 2
+        },
+        "same": 0,
+        "opposite": 2,
+        "flat": 0,
+        "mean_price_bp": "104.034326869533419542320489016886693574212667220874587913988614948067583407048648607203675",
+        "mean_directional_bp": "-104.034326869533419542320489016886693574212667220874587913988614948067583407048648607203675"
+      }
+    },
+    "buy": {
+      "5": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "15": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "60": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      }
+    },
+    "sell": {
+      "5": {
+        "total": 2,
+        "mature": 2,
+        "scorable": 2,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 1,
+        "states": {
+          "scorable": 2
+        },
+        "same": 2,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": "-13.2261335656536883274162409667803837178253672395097699196295129608426299645540189093818800",
+        "mean_directional_bp": "13.2261335656536883274162409667803837178253672395097699196295129608426299645540189093818800"
+      },
+      "15": {
+        "total": 2,
+        "mature": 2,
+        "scorable": 2,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 1,
+        "states": {
+          "scorable": 2
+        },
+        "same": 2,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": "-36.7126689055884866881778036632658618700462048552333083987911378265156070597728770719659794",
+        "mean_directional_bp": "36.7126689055884866881778036632658618700462048552333083987911378265156070597728770719659794"
+      },
+      "60": {
+        "total": 2,
+        "mature": 2,
+        "scorable": 2,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 1,
+        "states": {
+          "scorable": 2
+        },
+        "same": 0,
+        "opposite": 2,
+        "flat": 0,
+        "mean_price_bp": "104.034326869533419542320489016886693574212667220874587913988614948067583407048648607203675",
+        "mean_directional_bp": "-104.034326869533419542320489016886693574212667220874587913988614948067583407048648607203675"
+      }
+    }
+  },
+  "folded_latest": {
+    "all": {
+      "5": {
+        "total": 2,
+        "mature": 2,
+        "scorable": 2,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 1,
+        "states": {
+          "scorable": 2
+        },
+        "same": 2,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": "-13.2261335656536883274162409667803837178253672395097699196295129608426299645540189093818800",
+        "mean_directional_bp": "13.2261335656536883274162409667803837178253672395097699196295129608426299645540189093818800"
+      },
+      "15": {
+        "total": 2,
+        "mature": 2,
+        "scorable": 2,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 1,
+        "states": {
+          "scorable": 2
+        },
+        "same": 2,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": "-36.7126689055884866881778036632658618700462048552333083987911378265156070597728770719659794",
+        "mean_directional_bp": "36.7126689055884866881778036632658618700462048552333083987911378265156070597728770719659794"
+      },
+      "60": {
+        "total": 2,
+        "mature": 2,
+        "scorable": 2,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 1,
+        "states": {
+          "scorable": 2
+        },
+        "same": 0,
+        "opposite": 2,
+        "flat": 0,
+        "mean_price_bp": "104.034326869533419542320489016886693574212667220874587913988614948067583407048648607203675",
+        "mean_directional_bp": "-104.034326869533419542320489016886693574212667220874587913988614948067583407048648607203675"
+      }
+    },
+    "buy": {
+      "5": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "15": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "60": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      }
+    },
+    "sell": {
+      "5": {
+        "total": 2,
+        "mature": 2,
+        "scorable": 2,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 1,
+        "states": {
+          "scorable": 2
+        },
+        "same": 2,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": "-13.2261335656536883274162409667803837178253672395097699196295129608426299645540189093818800",
+        "mean_directional_bp": "13.2261335656536883274162409667803837178253672395097699196295129608426299645540189093818800"
+      },
+      "15": {
+        "total": 2,
+        "mature": 2,
+        "scorable": 2,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 1,
+        "states": {
+          "scorable": 2
+        },
+        "same": 2,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": "-36.7126689055884866881778036632658618700462048552333083987911378265156070597728770719659794",
+        "mean_directional_bp": "36.7126689055884866881778036632658618700462048552333083987911378265156070597728770719659794"
+      },
+      "60": {
+        "total": 2,
+        "mature": 2,
+        "scorable": 2,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 1,
+        "states": {
+          "scorable": 2
+        },
+        "same": 0,
+        "opposite": 2,
+        "flat": 0,
+        "mean_price_bp": "104.034326869533419542320489016886693574212667220874587913988614948067583407048648607203675",
+        "mean_directional_bp": "-104.034326869533419542320489016886693574212667220874587913988614948067583407048648607203675"
+      }
+    }
+  }
+}

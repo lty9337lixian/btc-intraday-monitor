@@ -1,0 +1,12 @@
+{
+  "started": 1797313309272,
+  "ended": 1797313350866,
+  "registered": 528,
+  "checked": 528,
+  "bytes": 987733197,
+  "failures": [],
+  "registry_sha256": "d92490ae6465808bcc69eb6834c4e3e7432faad626638a495048c7b2041d3711",
+  "outside_initial_registry": 1,
+  "old_outside": 0,
+  "source_sha256": "29efbd60a1e3ebd4f162c8aad77bb6ce9f4bf9d6e7375cb6c3fd52184394986e"
+}

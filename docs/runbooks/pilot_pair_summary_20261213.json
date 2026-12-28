@@ -1,0 +1,72 @@
+{
+  "estimate": {
+    "window_utc": "2026-09-01 to 2026-12-01 exclusive (91 days), descriptive pilot only",
+    "counts": {
+      "points": 26208,
+      "quiet": 19896,
+      "exceed": 1146,
+      "same": 423,
+      "cooldown": 5786,
+      "opp": 103,
+      "events": 526,
+      "pairs": 103
+    },
+    "scored": 103,
+    "missing": [],
+    "opp_mean_pct": -0.0008858336093615069,
+    "same_mean_pct": -0.012255664037425762,
+    "diff_mean_pp": 0.011369830428064255,
+    "diff_median_pp": 0.001735386870598321,
+    "negative_differences": 50,
+    "positive_differences": 53,
+    "ci_pp": [
+      -0.06359742976841079,
+      0.09148229780751449
+    ],
+    "n_boot": 5000,
+    "n_days": 91,
+    "days_with_samples": 57,
+    "pos_events": 29
+  },
+  "source_bar_close_utc": "2026-12-01T00:05Z",
+  "rest_boundary_open": "59586.80",
+  "overlap_verified": 13,
+  "bootstrap_seed": 20261213,
+  "block_length": 7,
+  "historical_only": true,
+  "no_depth_or_costs": true,
+  "original_cache_only": {
+    "window_utc": "2026-09-01 to 2026-12-01 exclusive (91 days), descriptive pilot only",
+    "counts": {
+      "points": 26208,
+      "quiet": 19896,
+      "exceed": 1146,
+      "same": 423,
+      "cooldown": 5786,
+      "opp": 103,
+      "events": 526,
+      "pairs": 103
+    },
+    "scored": 102,
+    "missing": [
+      [
+        "2026-11-30T22:55Z",
+        "2026-11-17T21:25Z"
+      ]
+    ],
+    "opp_mean_pct": -0.005470012250560662,
+    "same_mean_pct": -0.015296759061011836,
+    "diff_mean_pp": 0.009826746810451176,
+    "diff_median_pp": 0.001354885334003103,
+    "negative_differences": 50,
+    "positive_differences": 52,
+    "ci_pp": [
+      -0.06482083650759013,
+      0.09062401664007252
+    ],
+    "n_boot": 5000,
+    "n_days": 91,
+    "days_with_samples": 57,
+    "pos_events": 28
+  }
+}

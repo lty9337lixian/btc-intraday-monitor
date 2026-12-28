@@ -1,0 +1,15 @@
+{
+  "symbol": "BTCUSDT",
+  "market": "perp",
+  "source": "Binance USD-M 1m public klines, 2026-12-20 after 18:14 CST, [openTime, numberOfTrades]",
+  "counts": [
+    [
+      1797761220000,
+      1722
+    ],
+    [
+      1797761580000,
+      2408
+    ]
+  ]
+}

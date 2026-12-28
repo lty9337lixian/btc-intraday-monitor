@@ -1,0 +1,57 @@
+[
+  {
+    "asof": 1797307510245,
+    "label": [
+      {
+        "due": 1797307500000,
+        "end": 1797303300000,
+        "state": "unpublished_label"
+      }
+    ],
+    "receipt": {
+      "files": {
+        "clusters.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "decision_followup.json": "b210768071b1c70f4a7e64bf9b824f932629c5c6afdeb7f12d193064fa2fca82",
+        "decisions.json": "80296843ce5459fed226a555e148b961a748666e3ab708380d4ca1cc5ccbb592",
+        "later.json": "3873e031c55adc4a6f2e2269e61103ad9dbd9a0707043d1d928f86c2c8b7eaaa",
+        "minute_followup.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "minutes.json": "0a63123b250b92a4385468c658878ac82402800061e76f77d9087be670a6544a",
+        "pair_followup.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "pairing.json": "79cfe84445a59606662969bc2539400959b4eff4822eb18b1cdb4f3ad18ffbd4",
+        "summary.json": "42fbbbc5caac8b468d12f2231bd8f8bc36c9a173af08e234af067ca11eb2069f"
+      },
+      "source_sha256": "e7820a4166d0ef8208ad1290d9b00aef3603df84f804c98907d9d3fcd0879933",
+      "version": "btc-supply-v1"
+    }
+  },
+  {
+    "asof": 1797307510246,
+    "label": [
+      {
+        "due": 1797307500000,
+        "end": 1797303300000,
+        "input_ids": [
+          10014,
+          10037
+        ],
+        "observed": 1797307510246,
+        "state": "scorable"
+      }
+    ],
+    "receipt": {
+      "files": {
+        "clusters.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "decision_followup.json": "59ca2f4fc3404a965e5c87bb587dc747d3f7cc4f60de5be3ca4b7cda1b6e30af",
+        "decisions.json": "80296843ce5459fed226a555e148b961a748666e3ab708380d4ca1cc5ccbb592",
+        "later.json": "3873e031c55adc4a6f2e2269e61103ad9dbd9a0707043d1d928f86c2c8b7eaaa",
+        "minute_followup.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "minutes.json": "0a63123b250b92a4385468c658878ac82402800061e76f77d9087be670a6544a",
+        "pair_followup.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "pairing.json": "79cfe84445a59606662969bc2539400959b4eff4822eb18b1cdb4f3ad18ffbd4",
+        "summary.json": "3c9c87bf435d4545e019c2b219998ee946ea5de56d57d17a8899e388235ab469"
+      },
+      "source_sha256": "ddf13252c9c51f7a60191c6bf538ad9bbbcba720928d6ee6b05ea7be1cf4d72b",
+      "version": "btc-supply-v1"
+    }
+  }
+]

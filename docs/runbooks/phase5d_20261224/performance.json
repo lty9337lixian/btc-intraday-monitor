@@ -1,0 +1,108 @@
+{
+  "version": "btc-5d1-index-v1",
+  "sqlite": "3.55.0",
+  "review_sha": "75da8d5d95e0ca9dbf60be02103cb8c3453140f186d409685740141f6076a62c",
+  "real_cards": 2,
+  "sizes": [
+    {
+      "days": 10,
+      "evidence_rows": 57608,
+      "page_bytes": 32153600,
+      "original": {
+        "result": "5acbfd18f6e663771d5bfd1a5b3320d09a736381d36d7e89ba5b1c1c548817d2",
+        "median_ms": 4.761,
+        "runs_ms": [
+          4.646,
+          4.896,
+          4.761
+        ],
+        "vm100": 6915,
+        "plan": [
+          "SEARCH evidence USING PRIMARY KEY (run=? AND channel=?)"
+        ],
+        "indexed": false
+      },
+      "candidate": {
+        "result": "5acbfd18f6e663771d5bfd1a5b3320d09a736381d36d7e89ba5b1c1c548817d2",
+        "median_ms": 0.067,
+        "runs_ms": [
+          0.09,
+          0.067,
+          0.061
+        ],
+        "vm100": 3,
+        "plan": [
+          "SEARCH evidence USING INDEX evidence_time (end=? AND channel=? AND run=?)"
+        ],
+        "indexed": true
+      }
+    },
+    {
+      "days": 30,
+      "evidence_rows": 172808,
+      "page_bytes": 96567296,
+      "original": {
+        "result": "5acbfd18f6e663771d5bfd1a5b3320d09a736381d36d7e89ba5b1c1c548817d2",
+        "median_ms": 15.009,
+        "runs_ms": [
+          14.964,
+          15.233,
+          15.009
+        ],
+        "vm100": 20739,
+        "plan": [
+          "SEARCH evidence USING PRIMARY KEY (run=? AND channel=?)"
+        ],
+        "indexed": false
+      },
+      "candidate": {
+        "result": "5acbfd18f6e663771d5bfd1a5b3320d09a736381d36d7e89ba5b1c1c548817d2",
+        "median_ms": 0.062,
+        "runs_ms": [
+          0.071,
+          0.062,
+          0.062
+        ],
+        "vm100": 3,
+        "plan": [
+          "SEARCH evidence USING INDEX evidence_time (end=? AND channel=? AND run=?)"
+        ],
+        "indexed": true
+      }
+    },
+    {
+      "days": 90,
+      "evidence_rows": 518408,
+      "page_bytes": 290017280,
+      "original": {
+        "result": "5acbfd18f6e663771d5bfd1a5b3320d09a736381d36d7e89ba5b1c1c548817d2",
+        "median_ms": 48.58,
+        "runs_ms": [
+          48.498,
+          48.866,
+          48.58
+        ],
+        "vm100": 62211,
+        "plan": [
+          "SEARCH evidence USING PRIMARY KEY (run=? AND channel=?)"
+        ],
+        "indexed": false
+      },
+      "candidate": {
+        "result": "5acbfd18f6e663771d5bfd1a5b3320d09a736381d36d7e89ba5b1c1c548817d2",
+        "median_ms": 0.062,
+        "runs_ms": [
+          0.067,
+          0.062,
+          0.062
+        ],
+        "vm100": 3,
+        "plan": [
+          "SEARCH evidence USING INDEX evidence_time (end=? AND channel=? AND run=?)"
+        ],
+        "indexed": true
+      }
+    }
+  ],
+  "peak_rss_native": 61341696
+}

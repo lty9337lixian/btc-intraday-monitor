@@ -1,0 +1,26 @@
+{
+  "replay_only": true,
+  "day_sha": "41fc6f6221b4eed1a1c4b5c975908f0e4e73e391cd4b6615836a7d8efb328b43",
+  "version": "btc-5d3-buffer-v3",
+  "candidate": "870b5e5fcd016c912667cf550cf7973c96c84b5d7218063acfed9fee8591c5e5",
+  "result": {
+    "market": "perp",
+    "frames": 79617,
+    "max_queue": 20000,
+    "seconds": 1.043,
+    "rejected": 0,
+    "end": 1797643800000,
+    "state": "jump_equal",
+    "count": 79615,
+    "expected": 79615,
+    "skipped": 242,
+    "received_by": 1798104015436,
+    "differences": [
+      "0",
+      "0.00000",
+      "0.00000",
+      "0.000",
+      "0.000"
+    ]
+  }
+}

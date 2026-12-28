@@ -1,0 +1,67 @@
+{
+  "start": 1797144131815,
+  "stop": 1797144346825,
+  "budget_seconds": 215,
+  "observed_seconds": 215,
+  "full_duration": true,
+  "expected_points": 1,
+  "written_points": 1,
+  "both_usable": 1,
+  "missing_points": 0,
+  "alerts": 0,
+  "seconds_recorded": 215,
+  "book_ok": 213,
+  "book_fraction": 0.9906976744186047,
+  "issues": [],
+  "raw_bytes_directory": 779297,
+  "state": "finished",
+  "started_beijing": "2026-12-13T14:42:11.815+08:00",
+  "scheduled_end_beijing": "2026-12-13T14:45:46.815+08:00",
+  "completed_beijing": "2026-12-13T14:45:46.825+08:00",
+  "both_fraction": 1.0,
+  "ws": {
+    "perp": {
+      "first_received_ms": {
+        "n": 1,
+        "median": 78,
+        "p95": 78,
+        "max": 78
+      },
+      "first_ready_ms": {
+        "n": 1,
+        "median": 79,
+        "p95": 79,
+        "max": 79
+      },
+      "ready_by_cutoff": 1
+    },
+    "spot": {
+      "first_received_ms": {
+        "n": 1,
+        "median": 76,
+        "p95": 76,
+        "max": 76
+      },
+      "first_ready_ms": {
+        "n": 1,
+        "median": 77,
+        "p95": 77,
+        "max": 77
+      },
+      "ready_by_cutoff": 1
+    }
+  },
+  "results": {
+    "quiet": 1
+  },
+  "unavailable_decisions": [],
+  "book_invalid_seconds": 2,
+  "book_gap_windows": [
+    [
+      "2026-12-13T14:42:11.000+08:00",
+      2
+    ]
+  ],
+  "raw_bytes_this_run": 779297,
+  "estimated_raw_bytes_72h_plus_24h": null
+}

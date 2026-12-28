@@ -1,0 +1,106 @@
+{
+  "incident": {
+    "verified_by": "public_kline_and_aggregate_ranges",
+    "first": 8574732324,
+    "last": 8574734470,
+    "missing": 2147,
+    "from_ms": 1798038013230,
+    "to_ms": 1798038019891,
+    "span_ms": 6661,
+    "intervals": 790,
+    "quote": "4874496.17580",
+    "buy_quote": "3858878.73180",
+    "qty": "104.551",
+    "buy_qty": "82.767",
+    "summaries": 4,
+    "recovered_individuals": 0,
+    "original_changed": false
+  },
+  "simulation": "synthetic WS, empty REST, injected skew",
+  "runs": [
+    {
+      "version": "btc-5d1-index-v1",
+      "stage": 1,
+      "ids": 2,
+      "holes": [
+        [
+          2,
+          2148
+        ]
+      ],
+      "rejected_clock_writes": true,
+      "simulated_rest_calls": 1,
+      "blocks": [
+        [
+          "ws",
+          1,
+          1,
+          1,
+          1797148800006,
+          1797148810000
+        ],
+        [
+          "ws",
+          1,
+          2149,
+          2149,
+          1797148802154,
+          1797148810000
+        ]
+      ],
+      "tests": [
+        "test_interruption"
+      ]
+    },
+    {
+      "version": "btc-5d3-buffer-v3",
+      "stage": 3,
+      "ids": 2149,
+      "holes": [],
+      "rejected_clock_writes": true,
+      "simulated_rest_calls": 0,
+      "blocks": [
+        [
+          "ws",
+          1,
+          1,
+          1,
+          1797148800006,
+          1797148810000
+        ],
+        [
+          "ws",
+          1000,
+          2,
+          1001,
+          1797148801006,
+          1797148810000
+        ],
+        [
+          "ws",
+          1000,
+          1002,
+          2001,
+          1797148802006,
+          1797148810000
+        ],
+        [
+          "ws",
+          148,
+          2002,
+          2149,
+          1797148802154,
+          1797148810000
+        ]
+      ],
+      "tests": [
+        "test_interruption",
+        "test_future",
+        "test_retry_count",
+        "test_interrupted_commit",
+        "test_mixed",
+        "test_conflict_retry"
+      ]
+    }
+  ]
+}

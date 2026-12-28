@@ -1,0 +1,199 @@
+{
+  "start": 1797144492340,
+  "stop": null,
+  "budget_seconds": 86400,
+  "observed_seconds": 446,
+  "full_duration": false,
+  "expected_points": 2,
+  "written_points": 2,
+  "both_usable": 2,
+  "missing_points": 0,
+  "alerts": 0,
+  "seconds_recorded": 446,
+  "book_ok": 440,
+  "book_fraction": 0.9865470852017937,
+  "issues": [
+    [
+      "book",
+      "Gap:refresh_coverage",
+      1
+    ]
+  ],
+  "raw_bytes_directory": 1833600,
+  "state": "running",
+  "started_beijing": "2026-12-13T14:48:12.340+08:00",
+  "scheduled_end_beijing": "2026-12-14T14:48:12.340+08:00",
+  "completed_beijing": null,
+  "both_fraction": 1.0,
+  "ws": {
+    "perp": {
+      "first_received_ms": {
+        "n": 2,
+        "median": 63,
+        "p95": 222,
+        "max": 222
+      },
+      "first_ready_ms": {
+        "n": 2,
+        "median": 64,
+        "p95": 223,
+        "max": 223
+      },
+      "ready_by_cutoff": 2
+    },
+    "spot": {
+      "first_received_ms": {
+        "n": 2,
+        "median": 86,
+        "p95": 88,
+        "max": 88
+      },
+      "first_ready_ms": {
+        "n": 2,
+        "median": 87,
+        "p95": 89,
+        "max": 89
+      },
+      "ready_by_cutoff": 2
+    }
+  },
+  "results": {
+    "quiet": 2
+  },
+  "unavailable_decisions": [],
+  "book_invalid_seconds": 6,
+  "book_gap_windows": [
+    [
+      "2026-12-13T14:48:12.000+08:00",
+      2
+    ],
+    [
+      "2026-12-13T14:50:31.000+08:00",
+      4
+    ]
+  ],
+  "raw_bytes_this_run": 1833600,
+  "estimated_raw_bytes_72h_plus_24h": null,
+  "verification": {
+    "sealed_segments": 1,
+    "replayed_updates": 546,
+    "recomputed_inputs": 2,
+    "integrity": "ok"
+  },
+  "first_two": [
+    {
+      "t": 1797144600000,
+      "kind": "quiet",
+      "detail": {
+        "cutoff": 1797144610000,
+        "input_hash": "ce41c1921da1c0bfbc5bb1d6bf00ea91687277411611c1dde68677d955f924a3",
+        "recent_ids": [
+          [
+            8959,
+            8960,
+            8962
+          ],
+          [
+            289,
+            290,
+            8961
+          ]
+        ],
+        "market": {
+          "spot": {
+            "q": "5839987.27098460",
+            "buy": "1551660.12721350",
+            "delta": "-2736667.01655760",
+            "ratio": -0.46860838723989345,
+            "price": "48488.26000000",
+            "change": -0.001766785907216359
+          },
+          "perp": {
+            "q": "55446978.28630",
+            "buy": "25966764.48460",
+            "delta": "-3513449.31710",
+            "ratio": -0.06336592950040189,
+            "price": "48464.00",
+            "change": -0.001588344722307488
+          }
+        },
+        "vwap": {
+          "spot": "48147.18",
+          "perp": "48183.99"
+        },
+        "p95": 0.27993111656089387,
+        "p975": 0.31998909419574995,
+        "history_n": 8640,
+        "rv": 0.002418118299441766,
+        "med": 0.005503802003420675,
+        "stratum": [
+          "2026-12",
+          -1,
+          0,
+          0
+        ],
+        "book_valid_seconds": 60,
+        "book_60s": 0.3391771184852738,
+        "book_signed": -0.3391771184852738,
+        "written": 1797144610454
+      }
+    },
+    {
+      "t": 1797144900000,
+      "kind": "quiet",
+      "detail": {
+        "cutoff": 1797144910000,
+        "input_hash": "a8757877d739292b75e77cde02c72be3740880084d10b412c2cba35c68e061e6",
+        "recent_ids": [
+          [
+            8960,
+            8962,
+            8963
+          ],
+          [
+            290,
+            8961,
+            8964
+          ]
+        ],
+        "market": {
+          "spot": {
+            "q": "4073416.00311400",
+            "buy": "1486128.57532360",
+            "delta": "-1101158.85246680",
+            "ratio": -0.270328110761336,
+            "price": "48405.00000000",
+            "change": -0.0024425268405919437
+          },
+          "perp": {
+            "q": "76505921.10340",
+            "buy": "30229548.10820",
+            "delta": "-16046824.88700",
+            "ratio": -0.209746182459685,
+            "price": "48377.40",
+            "change": -0.002503154717230117
+          }
+        },
+        "vwap": {
+          "spot": "48149.76",
+          "perp": "48188.70"
+        },
+        "p95": 0.27993111656089387,
+        "p975": 0.31998909419574995,
+        "history_n": 8640,
+        "rv": 0.0025658252247946303,
+        "med": 0.00550347710754512,
+        "stratum": [
+          "2026-12",
+          -1,
+          0,
+          0
+        ],
+        "book_valid_seconds": 60,
+        "book_60s": 0.13894261113756365,
+        "book_signed": -0.13894261113756365,
+        "written": 1797144910415
+      }
+    }
+  ]
+}

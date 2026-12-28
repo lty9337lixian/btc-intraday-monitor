@@ -1,0 +1,32 @@
+{
+  "markets": "spot",
+  "source": "https://data.binance.vision/data/spot/daily/trades/BTCUSDT/BTCUSDT-trades-2026-12-14.zip",
+  "zip": {
+    "sha256": "c268e2494860133d453d4423068c1903f5071150dc1cf19e6567136c37089813",
+    "received": 1797313441448,
+    "bytes": 35079163
+  },
+  "fields": [
+    "id",
+    "timestamp_ms",
+    "price",
+    "qty",
+    "isBuyerMaker"
+  ],
+  "exchange": {
+    "start": 1797219120000,
+    "stop": 1797292800000,
+    "count": 4513652,
+    "first": 7025029617,
+    "last": 7029543268,
+    "sha256": "544ed432cf5dff7840c5b8f56760b63cbea2277e360c56865d0d24143bb993f2"
+  },
+  "recorded": {
+    "start": 1797219120000,
+    "stop": 1797292800000,
+    "count": 4513652,
+    "first": 7025029617,
+    "last": 7029543268,
+    "sha256": "544ed432cf5dff7840c5b8f56760b63cbea2277e360c56865d0d24143bb993f2"
+  }
+}

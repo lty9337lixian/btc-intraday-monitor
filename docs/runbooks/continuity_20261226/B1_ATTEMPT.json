@@ -1,0 +1,357 @@
+{
+  "slot": 20813,
+  "status": "interrupted_before_first_database",
+  "complete_databases": 0,
+  "restored": false,
+  "published": false,
+  "network_retry_used": false,
+  "complete_capture": null,
+  "before": {
+    "receipt": "820f5ed2633ba531bbcefa344022be8302fc0ed0ad4a1682569d7e6e494cddcf",
+    "step": "before",
+    "first": "2026-12-26T12:09:31.793+08:00",
+    "last": "2026-12-26T12:19:31.816+08:00",
+    "duration_ms": 600023,
+    "samples": 31,
+    "valid_min": 56,
+    "queue_max": 1,
+    "free_min_bytes": 16170725376,
+    "load_max": 0.199,
+    "available_kib_min": 957432,
+    "max_rtt_ms": 112,
+    "receive_ready_age_max_ms": {
+      "spot": [
+        2013,
+        1415
+      ],
+      "perp": [
+        884,
+        805
+      ]
+    },
+    "archive_states": [
+      "ok"
+    ],
+    "pending_samples": 7,
+    "reconciled_samples": 31,
+    "cards": 10,
+    "max_extra_ms": 26,
+    "due_unobserved": [],
+    "per_card_ms": [
+      [
+        "2026-12-26T12:10:00.000+08:00",
+        18
+      ],
+      [
+        "2026-12-26T12:11:00.000+08:00",
+        18
+      ],
+      [
+        "2026-12-26T12:12:00.000+08:00",
+        18
+      ],
+      [
+        "2026-12-26T12:13:00.000+08:00",
+        26
+      ],
+      [
+        "2026-12-26T12:14:00.000+08:00",
+        18
+      ],
+      [
+        "2026-12-26T12:15:00.000+08:00",
+        22
+      ],
+      [
+        "2026-12-26T12:16:00.000+08:00",
+        17
+      ],
+      [
+        "2026-12-26T12:17:00.000+08:00",
+        24
+      ],
+      [
+        "2026-12-26T12:18:00.000+08:00",
+        18
+      ],
+      [
+        "2026-12-26T12:19:00.000+08:00",
+        16
+      ]
+    ]
+  },
+  "after": {
+    "receipt": "dbbb4a57d883eb124baebc505006f429ada4276ceac3367676653ce6c921eeff",
+    "step": "after",
+    "first": "2026-12-26T12:21:58.201+08:00",
+    "last": "2026-12-26T12:33:18.377+08:00",
+    "duration_ms": 680176,
+    "samples": 39,
+    "valid_min": 60,
+    "queue_max": 7,
+    "free_min_bytes": 15827017728,
+    "load_max": 0.104,
+    "available_kib_min": 955948,
+    "max_rtt_ms": 111,
+    "receive_ready_age_max_ms": {
+      "spot": [
+        2822,
+        2765
+      ],
+      "perp": [
+        952,
+        825
+      ]
+    },
+    "archive_states": [
+      "ok"
+    ],
+    "pending_samples": 13,
+    "reconciled_samples": 27,
+    "cards": 12,
+    "max_extra_ms": 26,
+    "due_unobserved": [],
+    "per_card_ms": [
+      [
+        "2026-12-26T12:22:00.000+08:00",
+        17
+      ],
+      [
+        "2026-12-26T12:23:00.000+08:00",
+        16
+      ],
+      [
+        "2026-12-26T12:24:00.000+08:00",
+        25
+      ],
+      [
+        "2026-12-26T12:25:00.000+08:00",
+        19
+      ],
+      [
+        "2026-12-26T12:26:00.000+08:00",
+        17
+      ],
+      [
+        "2026-12-26T12:27:00.000+08:00",
+        17
+      ],
+      [
+        "2026-12-26T12:28:00.000+08:00",
+        19
+      ],
+      [
+        "2026-12-26T12:29:00.000+08:00",
+        18
+      ],
+      [
+        "2026-12-26T12:30:00.000+08:00",
+        26
+      ],
+      [
+        "2026-12-26T12:31:00.000+08:00",
+        20
+      ],
+      [
+        "2026-12-26T12:32:00.000+08:00",
+        20
+      ],
+      [
+        "2026-12-26T12:33:00.000+08:00",
+        17
+      ]
+    ]
+  },
+  "attempt": {
+    "start": "2026-12-26T12:19:36.349+08:00",
+    "stop": "2026-12-26T12:21:48.023+08:00",
+    "duration_ms": 131674,
+    "terminal": "truncated payload",
+    "decision": "operator_stopped_slow_local_ssh",
+    "objects": [
+      "1bb3048a8396bbf7ac2b4936d23ff859a47b789bf13cf166a4b92fd74d1a3671",
+      "2af451f0715aba533b2f12f1d2314c83afbbc61c99346ce93322960f2174a826",
+      "7d764df4f9f8abd16882edb89898c83e929fcab0c5725d6223a161cbbbb626b5",
+      "aae9c83e381e342ff3383024139ad59e368c103133e16e2c91efdb02274ec66e",
+      "c3cf308f584040717ca79369d0fb84e12bf7d5819c7ecbe8d4d80f9d87761da9",
+      "c7d4224ea3b02828240ec8bf37540f5b4334b55b34f7dbebbf9fa8b7df747503",
+      "d10b801a815d2f9b8a3f8dadd008e3692744e9d0334a7ef28f5a5bbeef42cc89"
+    ],
+    "stored_bytes": 7340032,
+    "reconstructed_zlib1_bytes": 978172,
+    "terminal_remote_trace_received": false
+  },
+  "retrospective": {
+    "when": 1798259728306,
+    "pid": 847798,
+    "started": 1798152732025,
+    "restarts": 0,
+    "window": [
+      1798258776349,
+      1798258908023
+    ],
+    "free": 16163106816,
+    "book": "ok",
+    "archive": "ok",
+    "valid": 60,
+    "queues": [
+      0,
+      0
+    ],
+    "clock": "ok",
+    "read_only": true,
+    "first_end": 1798258800000,
+    "last_end": 1798258920000,
+    "seconds": [
+      132,
+      132,
+      1798258777000,
+      1798258908000
+    ],
+    "cards": [
+      [
+        1798258800000,
+        18,
+        2
+      ],
+      [
+        1798258860000,
+        19,
+        2
+      ]
+    ],
+    "minutes": {
+      "perp": [
+        {
+          "end": 1798258800000,
+          "state": "matched",
+          "skipped": 0,
+          "expected": 2996,
+          "received": 2996,
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ]
+        },
+        {
+          "end": 1798258860000,
+          "state": "matched",
+          "skipped": 0,
+          "expected": 2953,
+          "received": 2953,
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ]
+        },
+        {
+          "end": 1798258920000,
+          "state": "jump_equal",
+          "skipped": 2,
+          "expected": 5846,
+          "received": 5846,
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ]
+        }
+      ],
+      "spot": [
+        {
+          "end": 1798258800000,
+          "state": "matched",
+          "skipped": 0,
+          "expected": 1177,
+          "received": 1177,
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ]
+        },
+        {
+          "end": 1798258860000,
+          "state": "matched",
+          "skipped": 0,
+          "expected": 1456,
+          "received": 1456,
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ]
+        },
+        {
+          "end": 1798258920000,
+          "state": "matched",
+          "skipped": 0,
+          "expected": 2927,
+          "received": 2927,
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ]
+        }
+      ]
+    },
+    "issues_covered": true,
+    "issues": [
+      [
+        1798258892537,
+        "ticks_perp",
+        "id_gap:1"
+      ],
+      [
+        1798258870516,
+        "ticks_perp",
+        "id_gap:1"
+      ]
+    ]
+  },
+  "synthetic_tests": [
+    {
+      "receipt": "4f8fdfa83c15e4b455bd88f64f3771ec2668e31eefb5ede27a094cd1f56e923b",
+      "KiB_s": 9.07,
+      "at": 1798259612037,
+      "binding": "cb4c4ae288ed2d45fff2d0b9f0799114adc2f5247b04cc049bafcd101a557a00",
+      "elapsed": 28.2263,
+      "max_queue": 0,
+      "min_valid": 60,
+      "neutral": true,
+      "scratch_since_start": 0,
+      "size": 262144,
+      "transfer_authorised": false
+    },
+    {
+      "receipt": "e3f2b132afd119e4f79e3c97836e8d961b89cd5005a73bda5e1f68ca5c9a8ab1",
+      "KiB_s": 6.99,
+      "at": 1798259649936,
+      "binding": "cb4c4ae288ed2d45fff2d0b9f0799114adc2f5247b04cc049bafcd101a557a00",
+      "elapsed": 36.6349,
+      "max_queue": 0,
+      "min_valid": 60,
+      "neutral": false,
+      "scratch_since_start": 0,
+      "size": 262144,
+      "transfer_authorised": false
+    }
+  ],
+  "raw_earlier_bytes": 6801430373,
+  "required_rate_kib_s": 461.252
+}

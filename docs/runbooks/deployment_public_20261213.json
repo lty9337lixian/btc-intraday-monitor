@@ -1,0 +1,216 @@
+{
+  "server": {
+    "at": "2026-12-13T15:17:36.543+08:00",
+    "runs": [
+      {
+        "start": "2026-12-13T15:11:21.003+08:00",
+        "stop": "2026-12-13T15:14:28.669+08:00",
+        "budget": null
+      },
+      {
+        "start": "2026-12-13T15:14:29.037+08:00",
+        "stop": null,
+        "budget": null
+      }
+    ],
+    "integrity": "ok",
+    "seconds": [
+      376,
+      374,
+      1797145881000,
+      1797146256000
+    ],
+    "issues": [],
+    "status": {
+      "perp_rest": [
+        "ok",
+        126311
+      ],
+      "spot_rest": [
+        "ok",
+        126299
+      ],
+      "oi": [
+        "ok",
+        7084
+      ],
+      "clock": [
+        "ok",
+        7081
+      ],
+      "archive": [
+        "ok",
+        5439
+      ],
+      "run": [
+        "active",
+        5439
+      ],
+      "spot": [
+        "ok",
+        2473
+      ],
+      "book": [
+        "ok",
+        1398
+      ],
+      "mark": [
+        "ok",
+        435
+      ],
+      "perp": [
+        "ok",
+        163
+      ]
+    },
+    "archives": 1377573,
+    "sealed": [
+      [
+        "1797145881599-0f083dcbe311.ndjson.gz",
+        631562,
+        "ca12e3d3e866d9ae6289116699110e2d135d891891e5c79ef658fb97262aa7bf"
+      ]
+    ],
+    "ws": [
+      [
+        1797146100000,
+        "spot",
+        67,
+        68
+      ],
+      [
+        1797146100000,
+        "perp",
+        94,
+        95
+      ]
+    ],
+    "handover": {
+      "version": "btc-5m-v1",
+      "last_t": 1797145800000,
+      "event_t": 1797145200000,
+      "until": 1797148800000,
+      "kind": "same"
+    },
+    "decisions": [
+      {
+        "version": "btc-5m-v1",
+        "t": 1797146100000,
+        "result": "cooldown",
+        "cooldown": 1797148800000,
+        "segment": 0,
+        "detail": {
+          "cutoff": 1797146110000,
+          "input_hash": "acee784e9abe0966fa364e193a61e79c3c557e414b1620088ef160276ec31ee4",
+          "recent_ids": [
+            [
+              8959,
+              8960,
+              8962
+            ],
+            [
+              289,
+              290,
+              8961
+            ]
+          ],
+          "market": {
+            "spot": {
+              "q": "15971112.58633470",
+              "buy": "6682421.83649650",
+              "delta": "-2606268.91334170",
+              "ratio": -0.16318643421070686,
+              "price": "48468.95000000",
+              "change": 0.002172281840852752
+            },
+            "perp": {
+              "q": "108650115.78090",
+              "buy": "54569087.42730",
+              "delta": "488059.07370",
+              "ratio": 0.004492025343849636,
+              "price": "48438.00",
+              "change": 0.0021143748525937296
+            }
+          },
+          "vwap": {
+            "spot": "48174.24",
+            "perp": "48199.90"
+          },
+          "p95": 0.27994285915562156,
+          "p975": 0.31998909419574995,
+          "history_n": 8640,
+          "rv": 0.0028932628903258007,
+          "med": 0.005501536383049594,
+          "stratum": [
+            "2026-12",
+            1,
+            0,
+            0
+          ],
+          "book_valid_seconds": 59,
+          "book_60s": null,
+          "book_signed": null,
+          "written": 1797146110155
+        }
+      }
+    ],
+    "alerts": 0,
+    "bars": [
+      [
+        "perp",
+        "rest",
+        8670
+      ],
+      [
+        "perp",
+        "ws",
+        1
+      ],
+      [
+        "spot",
+        "rest",
+        290
+      ],
+      [
+        "spot",
+        "ws",
+        1
+      ]
+    ],
+    "db_bytes": 5610976
+  },
+  "service_audit": [
+    "/opt/btc-intraday-monitor/current",
+    "/opt/btc-intraday-monitor/releases/20261213T070832Z-handover",
+    "release only",
+    "cd0db634bc397c011157a7a3777f6fe1d511b3a3c5d2caf835963d802cf143a9  SHA256SUMS",
+    "sealed book updates 742 u 12427462230925 synced True",
+    "MainPID=3964450",
+    "NRestarts=0",
+    "MemoryCurrent=46084096",
+    "Id=btc-intraday.service",
+    "ActiveState=active",
+    "SubState=running",
+    "ActiveEnterTimestamp=Sun 2026-12-13 15:14:28 CST",
+    "",
+    "MainPID=3650352",
+    "NRestarts=0",
+    "MemoryCurrent=99078144",
+    "Id=theclues-paper.service",
+    "ActiveState=active",
+    "SubState=running",
+    "ActiveEnterTimestamp=Thu 2026-12-10 06:00:33 CST",
+    "",
+    "MainPID=3650353",
+    "NRestarts=0",
+    "MemoryCurrent=64987136",
+    "Id=theclues-comparison-paper.service",
+    "ActiveState=active",
+    "SubState=running",
+    "ActiveEnterTimestamp=Thu 2026-12-10 06:00:33 CST",
+    "enabled",
+    "127.0.0.1:8769",
+    "api 1797146256494 True {'state': 'active', 'start': 1797146069037, 'end': None, 'next': 1797146400000, 'continuous': True, 'at': 1797146251104} True {'state': 'ok', 'bytes': 1361144, 'cap': 3221225472, 'at': 1797146251104} True [1, 0, 0] 60-sec valid True issues []"
+  ],
+  "release_manifest_sha256": "cd0db634bc397c011157a7a3777f6fe1d511b3a3c5d2caf835963d802cf143a9"
+}

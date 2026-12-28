@@ -1,0 +1,360 @@
+{
+  "window": {
+    "read_at": "2026-12-15T08:08:14+08:00",
+    "first_start": "2026-12-14T13:52:00+08:00",
+    "last_end": "2026-12-15T08:07:00+08:00",
+    "expected": 1095,
+    "markets": {
+      "spot": {
+        "instant": {
+          "matched": 1095
+        },
+        "evidence": {
+          "verified": 1095
+        },
+        "latest": {
+          "matched": 1095
+        },
+        "initial_counts": 4193522,
+        "latest_counts": 4193522,
+        "missing": 0,
+        "extra": 0,
+        "min10000": 40,
+        "max_minute": 28147,
+        "differing": [],
+        "changes": {},
+        "last60": {
+          "matched": 60
+        },
+        "last60_expected": 331337,
+        "skipped_per_minute": {},
+        "late_unchanged_tape": 0
+      },
+      "perp": {
+        "instant": {
+          "matched": 801,
+          "different": 8,
+          "jump_equal": 286
+        },
+        "evidence": {
+          "verified": 801,
+          "aggregate": 294
+        },
+        "latest": {
+          "matched": 806,
+          "jump_equal": 289
+        },
+        "initial_counts": 4374082,
+        "latest_counts": 4374348,
+        "missing": 0,
+        "extra": 0,
+        "min10000": 53,
+        "max_minute": 68674,
+        "differing": [],
+        "changes": {
+          "different->matched": 5,
+          "different->jump_equal": 3
+        },
+        "last60": {
+          "jump_equal": 24,
+          "matched": 36
+        },
+        "last60_expected": 306493,
+        "skipped_per_minute": {
+          "1": 222,
+          "2": 53,
+          "3": 12,
+          "4": 1,
+          "11": 1
+        },
+        "late_unchanged_tape": 8
+      }
+    },
+    "both_verified": 801,
+    "results": {
+      "warming": 1095
+    },
+    "history_errors": [],
+    "net_count": 1095,
+    "count": 1095,
+    "delay_ms_max": 15042,
+    "delay_ms_median": 15008,
+    "runs": 1,
+    "book": {
+      "minutes_60": 993,
+      "seconds": 65700,
+      "good": 65195,
+      "reasons": {
+        "coverage": 387,
+        "sync": 118
+      },
+      "invalid_runs": 118,
+      "longest_unusable_seconds": 39
+    },
+    "decisions": {
+      "cooldown": 22,
+      "quiet": 195,
+      "same": 2
+    },
+    "expected_5m": 219,
+    "issues": {
+      "book.Gap": 86,
+      "ticks_perp.id_gap": 373,
+      "verified_perp.candle_mismatch": 8
+    },
+    "available_bytes": 24498520064,
+    "sizes": {
+      "record": 80359024,
+      "trades": 208699392,
+      "review": 22487040,
+      "raw": 848882047
+    },
+    "run_ts": [
+      1797227486323,
+      null
+    ]
+  },
+  "aligned": {
+    "counts": {
+      "minutes": 1095,
+      "full": 993,
+      "both": 801,
+      "both_full": 735,
+      "total_bins": 13140,
+      "valid_book_bins": 12941,
+      "eligible_bins": 9612,
+      "joint_bins": 9496,
+      "peak": 53,
+      "peak_verified": 25,
+      "peak_verified_full": 11
+    },
+    "top3": [
+      [
+        68674,
+        "2026-12-15T06:33:00+08:00",
+        "jump_equal",
+        8
+      ],
+      [
+        39246,
+        "2026-12-15T06:34:00+08:00",
+        "jump_equal",
+        7
+      ],
+      [
+        34867,
+        "2026-12-15T05:01:00+08:00",
+        "jump_equal",
+        8
+      ]
+    ],
+    "gaps": [
+      [
+        39,
+        "2026-12-14T22:25:06+08:00"
+      ],
+      [
+        35,
+        "2026-12-14T15:41:26+08:00"
+      ],
+      [
+        23,
+        "2026-12-15T06:42:52+08:00"
+      ],
+      [
+        23,
+        "2026-12-14T23:52:06+08:00"
+      ]
+    ],
+    "revisions": [
+      [
+        "2026-12-14T13:56:00+08:00",
+        3714,
+        3724,
+        3724,
+        "matched",
+        true
+      ],
+      [
+        "2026-12-14T16:36:00+08:00",
+        12624,
+        12716,
+        12716,
+        "jump_equal",
+        true
+      ],
+      [
+        "2026-12-14T16:50:00+08:00",
+        6249,
+        6251,
+        6251,
+        "jump_equal",
+        true
+      ],
+      [
+        "2026-12-14T21:10:00+08:00",
+        3715,
+        3716,
+        3716,
+        "matched",
+        true
+      ],
+      [
+        "2026-12-15T02:21:00+08:00",
+        1906,
+        1907,
+        1907,
+        "matched",
+        true
+      ],
+      [
+        "2026-12-15T02:34:00+08:00",
+        2180,
+        2329,
+        2329,
+        "matched",
+        true
+      ],
+      [
+        "2026-12-15T06:23:00+08:00",
+        1953,
+        1960,
+        1960,
+        "matched",
+        true
+      ],
+      [
+        "2026-12-15T07:02:00+08:00",
+        12686,
+        12690,
+        12690,
+        "jump_equal",
+        true
+      ]
+    ],
+    "book_events": [
+      [
+        "Gap:crossed_boundary",
+        19
+      ],
+      [
+        "Gap:refresh_coverage",
+        67
+      ]
+    ]
+  },
+  "pressure": {
+    "start": 1797293263113,
+    "initial": {
+      "memory.current": "226234368",
+      "memory.peak": "235393024",
+      "memory.max": "335544320",
+      "memory.high": "234881024",
+      "memory.events": "low 0\nhigh 2041\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+      "memory.swap.current": "7868416",
+      "memory.pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=72978\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=72516",
+      "memory.stat": {
+        "anon": 97120256,
+        "file": 122429440,
+        "kernel": 5718016,
+        "file_mapped": 98304,
+        "inactive_file": 64614400,
+        "active_file": 57810944,
+        "slab": 5130400
+      }
+    },
+    "end": 1797293313134,
+    "final": {
+      "memory.current": "226689024",
+      "memory.peak": "235393024",
+      "memory.max": "335544320",
+      "memory.high": "234881024",
+      "memory.events": "low 0\nhigh 2041\nmax 0\noom 0\noom_kill 0\noom_group_kill 0",
+      "memory.swap.current": "7798784",
+      "memory.pressure": "some avg10=0.00 avg60=0.00 avg300=0.00 total=73588\nfull avg10=0.00 avg60=0.00 avg300=0.00 total=73121",
+      "memory.stat": {
+        "anon": 97202176,
+        "file": 122851328,
+        "kernel": 5734400,
+        "file_mapped": 98304,
+        "inactive_file": 65036288,
+        "active_file": 57810944,
+        "slab": 5147304
+      }
+    },
+    "n": 100,
+    "perp": {
+      "positive": 1,
+      "known": 100,
+      "median": 0,
+      "peak": 1,
+      "max_age": 1383,
+      "health": 100
+    },
+    "spot": {
+      "positive": 1,
+      "known": 100,
+      "median": 0,
+      "peak": 45,
+      "max_age": 2574,
+      "health": 100
+    },
+    "blocked": 2
+  },
+  "server": {
+    "checked": "2026-12-15T08:07:23+08:00",
+    "release": "20261214T054740Z-minute5a",
+    "manifest": "ea0d840d8295be0370e49ce20f7039b5bb78c8346cc0e90117ecf789f37d051c",
+    "unit_sha256": "3ad66bcdd973f63a9ad9f8109d6e703eaabc045a27bb4fd2f590e9056249b2a8",
+    "main_pid": 4061279,
+    "automatic_restarts": 0,
+    "start": "2026-12-14T13:51:25+08:00",
+    "state": "active",
+    "ntp": true,
+    "review": {
+      "result": "warming",
+      "prior_minutes": 1094,
+      "required": 1426
+    },
+    "api_state": {
+      "clock": true,
+      "clock_healthy": true,
+      "spot": true,
+      "perp": true,
+      "book": true,
+      "oi": true,
+      "mark": true
+    },
+    "local_5b_manifest": "53cd0aa8075505ca931f0f44bbca41794a01a5b9a49614dacb41a87939d70e39"
+  },
+  "disk": {
+    "record": {
+      "previous_bytes": 48442872,
+      "days": 0.7589448263888889,
+      "mib": 76.64,
+      "approx_mib_per_day": 40.11,
+      "approx_days_to_limit_at_same_rate": null
+    },
+    "trades": {
+      "previous_bytes": 106029056,
+      "days": 0.7589448263888889,
+      "mib": 199.03,
+      "approx_mib_per_day": 129.01,
+      "approx_days_to_limit_at_same_rate": 30.21
+    },
+    "review": {
+      "previous_bytes": 655360,
+      "days": 0.7589448263888889,
+      "mib": 21.45,
+      "approx_mib_per_day": 27.43,
+      "approx_days_to_limit_at_same_rate": 36.55
+    },
+    "raw": {
+      "previous_bytes": 404414750,
+      "days": 0.7625206018518519,
+      "mib": 809.56,
+      "approx_mib_per_day": 555.89,
+      "approx_days_to_limit_at_same_rate": 13.28
+    }
+  }
+}

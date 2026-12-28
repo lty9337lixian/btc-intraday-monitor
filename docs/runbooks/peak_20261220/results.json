@@ -1,0 +1,806 @@
+{
+  "version": "btc-shadow-depth-v2",
+  "traces": {
+    "calibration01": {
+      "version": "btc-shadow-depth-v2",
+      "mode": "calibration",
+      "updates": 535,
+      "automatic": 0,
+      "requests": [
+        {
+          "mode": "calibration",
+          "issued": 30131473,
+          "requested_at": 1797761185695,
+          "trigger_id": 12496826301256,
+          "margin": 25.79846629893717,
+          "state": "wider",
+          "response_ms": 241,
+          "completion_ms": 277,
+          "dispatch": 30131473,
+          "dispatch_ms": 0,
+          "wire_ms": 241,
+          "observer_ms": 0,
+          "previous": 25.79846629893717,
+          "after": 25.94914570160097,
+          "accepted_id": 12496826335917,
+          "prior_bounds": [
+            "46336.40",
+            "46579.70"
+          ],
+          "proposed_bounds": [
+            "46335.70",
+            "46579.30"
+          ],
+          "active_bounds": [
+            "46335.70",
+            "46579.70"
+          ]
+        },
+        {
+          "mode": "calibration",
+          "issued": 30192472,
+          "requested_at": 1797761246694,
+          "trigger_id": 12496832227394,
+          "margin": 18.880584878083983,
+          "state": "wider",
+          "response_ms": 420,
+          "completion_ms": 554,
+          "dispatch": 30192472,
+          "dispatch_ms": 0,
+          "wire_ms": 420,
+          "observer_ms": 0,
+          "previous": 18.880584878083983,
+          "after": 27.30307054531825,
+          "accepted_id": 12496832292089,
+          "prior_bounds": [
+            "46335.70",
+            "46579.70"
+          ],
+          "proposed_bounds": [
+            "46296.60",
+            "46543.10"
+          ],
+          "active_bounds": [
+            "46296.60",
+            "46579.70"
+          ]
+        },
+        {
+          "mode": "calibration",
+          "issued": 30253472,
+          "requested_at": 1797761307694,
+          "trigger_id": 12496838445205,
+          "margin": 27.990449430336735,
+          "state": "unchanged",
+          "response_ms": 425,
+          "completion_ms": 597,
+          "dispatch": 30253472,
+          "dispatch_ms": 0,
+          "wire_ms": 425,
+          "observer_ms": 0
+        }
+      ],
+      "states": {
+        "wider": 2,
+        "unchanged": 1
+      },
+      "invalid": false,
+      "pressure_frames": 0,
+      "guard_frames": {},
+      "denied": {},
+      "start": 1797761182000,
+      "stop": 1797761316000,
+      "seconds": 134,
+      "samples": {
+        "both": 134,
+        "loss": 0,
+        "gain": 0,
+        "neither": 0,
+        "absent": 0
+      },
+      "bootstrap_ms": 165,
+      "clocks": [
+        {
+          "rtt_ms": 411,
+          "bound_ms": 360
+        },
+        {
+          "rtt_ms": 159,
+          "bound_ms": 106
+        }
+      ],
+      "cpu_ms": 366,
+      "rss_native": 53084160,
+      "source": "44c2bbdf680c621d1c11359e20fec587112bebc20c4af547225b751ac415f225"
+    },
+    "natural01": {
+      "version": "btc-shadow-depth-v2",
+      "mode": "adaptive",
+      "updates": 594,
+      "automatic": 0,
+      "requests": [],
+      "states": {},
+      "invalid": false,
+      "pressure_frames": 0,
+      "guard_frames": {
+        "bootstrap": 1,
+        "closing": 9
+      },
+      "denied": {},
+      "start": 1797761542000,
+      "stop": 1797761691000,
+      "seconds": 149,
+      "samples": {
+        "both": 149,
+        "loss": 0,
+        "gain": 0,
+        "neither": 0,
+        "absent": 0
+      },
+      "bootstrap_ms": 165,
+      "clocks": [
+        {
+          "rtt_ms": 406,
+          "bound_ms": 353
+        },
+        {
+          "rtt_ms": 968,
+          "bound_ms": 775
+        }
+      ],
+      "cpu_ms": 5025,
+      "rss_native": 55984128,
+      "source": "f6135d6acbfd9c4f2a16314c44c1d102f7519194f4b52d1e0c954c9723981377"
+    }
+  },
+  "closed_minutes": {
+    "calibration01": {
+      "minutes": 1,
+      "at_least_10000": 0,
+      "values": [
+        [
+          1797761220000,
+          1722
+        ]
+      ]
+    },
+    "natural01": {
+      "minutes": 1,
+      "at_least_10000": 0,
+      "values": [
+        [
+          1797761580000,
+          2408
+        ]
+      ]
+    }
+  },
+  "prior": [
+    {
+      "cohort": "phase45/trial01",
+      "name": "1797218117668-9e4182275b76.ndjson.gz",
+      "events": 978,
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "phase45/trial02",
+      "name": "1797218500222-0138e5ebf481.ndjson.gz",
+      "events": 827,
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "phase45/trial03",
+      "name": "1797218722854-fbdaccd69527.ndjson.gz",
+      "events": 274,
+      "fixed": [
+        {
+          "at": 1797218790670,
+          "next_observed_loss_ms": null,
+          "state": "censored"
+        }
+      ],
+      "adaptive": [
+        {
+          "at": 1797218790670,
+          "next_observed_loss_ms": null,
+          "state": "censored"
+        }
+      ]
+    },
+    {
+      "cohort": "phase45/trial03",
+      "name": "1797218791914-fbdaccd69527.ndjson.gz",
+      "events": 229,
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "phase5a/field01",
+      "name": "1797225689869-c4a0686001e0.ndjson.gz",
+      "events": 798,
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "phase5a/field02",
+      "name": "1797225888057-4c4e96bace7e.ndjson.gz",
+      "events": 887,
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "phase5a/field03",
+      "name": "1797226278960-4d8d7498cde3.ndjson.gz",
+      "events": 595,
+      "fixed": [
+        {
+          "at": 1797226424762,
+          "next_observed_loss_ms": null,
+          "state": "no_loss_in_2s"
+        }
+      ],
+      "adaptive": [
+        {
+          "at": 1797226424762,
+          "next_observed_loss_ms": null,
+          "state": "no_loss_in_2s"
+        }
+      ]
+    },
+    {
+      "cohort": "phase5a/field03",
+      "name": "1797226429014-4d8d7498cde3.ndjson.gz",
+      "events": 121,
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "phase5b/field01",
+      "name": "1797228227098-8cb48a187095.ndjson.gz",
+      "events": 291,
+      "fixed": [
+        {
+          "at": 1797228297416,
+          "next_observed_loss_ms": null,
+          "state": "no_loss_in_2s"
+        }
+      ],
+      "adaptive": [
+        {
+          "at": 1797228297416,
+          "next_observed_loss_ms": null,
+          "state": "no_loss_in_2s"
+        }
+      ]
+    },
+    {
+      "cohort": "phase5b/field01",
+      "name": "1797228300428-8cb48a187095.ndjson.gz",
+      "events": 434,
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "phase5b/field02",
+      "name": "1797228425242-555d9b5b1791.ndjson.gz",
+      "events": 439,
+      "fixed": [
+        {
+          "at": 1797228532629,
+          "next_observed_loss_ms": null,
+          "state": "no_loss_in_2s"
+        }
+      ],
+      "adaptive": [
+        {
+          "at": 1797228532629,
+          "next_observed_loss_ms": null,
+          "state": "no_loss_in_2s"
+        }
+      ]
+    },
+    {
+      "cohort": "phase5b/field02",
+      "name": "1797228535896-555d9b5b1791.ndjson.gz",
+      "events": 182,
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "peak_0633",
+      "name": "1797287613068-07e9b7a8c13b.ndjson.gz",
+      "events": 4,
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "peak_0633",
+      "name": "1797287618764-1cc63cf88820.ndjson.gz",
+      "events": 47,
+      "fixed": [
+        {
+          "at": 1797287627005,
+          "next_observed_loss_ms": 1398,
+          "state": "within_2s"
+        }
+      ],
+      "adaptive": [
+        {
+          "at": 1797287626287,
+          "next_observed_loss_ms": 2116,
+          "state": "no_loss_in_2s"
+        }
+      ]
+    },
+    {
+      "cohort": "peak_0633",
+      "name": "1797287638934-d843a60db66a.ndjson.gz",
+      "events": 81,
+      "fixed": [],
+      "adaptive": []
+    }
+  ],
+  "historical_updates": 6187,
+  "concurrent_repeat_equal": true,
+  "pressure_checks": [
+    {
+      "end": 1797261480000,
+      "markets": {
+        "spot": {
+          "state": "matched",
+          "skipped": 0,
+          "count": 16641,
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ],
+          "digest": "4b61babdfaf79deef99f1e8ff12f3da1bdb1c97194528deb5ad3f4d93d8e237c"
+        },
+        "perp": {
+          "state": "matched",
+          "skipped": 0,
+          "count": 30536,
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ],
+          "digest": "993fca6fb166e2f0a1bcfd1b6af74a383cd6865d9e5f2231c7526704a6218861"
+        }
+      },
+      "book_seconds": 47,
+      "book_bins": 7,
+      "peak": 2,
+      "detail_sha256": "fa9d6c35255c1673f3446be4d414b380d2dda544d6c32deaa2a25255d2d17ebe"
+    },
+    {
+      "end": 1797287640000,
+      "markets": {
+        "spot": {
+          "state": "matched",
+          "skipped": 0,
+          "count": 28147,
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ],
+          "digest": "1a79d031fea97e92e42e49a546b20d528f53ca08bb37f1eec32cd84aca3bbe4c"
+        },
+        "perp": {
+          "state": "jump_equal",
+          "skipped": 11,
+          "count": 68674,
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ],
+          "digest": "fdf5938de1ac47add4877ae2a8faaf41dbb3e68fc5547f21ac549c55793a5ca7"
+        }
+      },
+      "book_seconds": 43,
+      "book_bins": 8,
+      "peak": null,
+      "detail_sha256": "fb859361a348e03ad6feb0d755312d2b9ab46fefcf5cf024a331b819c437a94e"
+    }
+  ],
+  "timing": {
+    "baseline_ms": [
+      [
+        106.5,
+        105.7,
+        115.6
+      ],
+      [
+        64.3,
+        64.0,
+        64.4
+      ]
+    ],
+    "concurrent_ms": [
+      [
+        108.0,
+        110.9,
+        107.1
+      ],
+      [
+        64.7,
+        64.7,
+        68.1
+      ]
+    ],
+    "fully_overlapping": true,
+    "limit_ms": 3000,
+    "overruns": 0
+  },
+  "synthetic_trials": {
+    "277": {
+      "fixed": {
+        "version": "btc-shadow-depth-v2",
+        "mode": "fixed",
+        "updates": 5,
+        "automatic": 1,
+        "requests": [
+          {
+            "mode": "fixed",
+            "issued": 1900,
+            "requested_at": 1800000000900,
+            "trigger_id": 18,
+            "margin": 11.509783315818446,
+            "state": "wider",
+            "response_ms": 277,
+            "completion_ms": 277,
+            "wire_ms": 277,
+            "observer_ms": 0,
+            "previous": 11.509783315818446,
+            "after": 36.531051393684635,
+            "accepted_id": 18,
+            "prior_bounds": [
+              "99.8",
+              "100.2"
+            ],
+            "proposed_bounds": [
+              "99.55",
+              "100.45"
+            ],
+            "active_bounds": [
+              "99.55",
+              "100.45"
+            ]
+          }
+        ],
+        "states": {
+          "wider": 1
+        },
+        "invalid": false,
+        "pressure_frames": 0,
+        "guard_frames": {},
+        "denied": {},
+        "start": 1800000000000,
+        "stop": 1800000003000,
+        "seconds": 3,
+        "samples": {
+          "both": 1,
+          "loss": 0,
+          "gain": 2,
+          "neither": 0,
+          "absent": 0
+        }
+      },
+      "adaptive": {
+        "version": "btc-shadow-depth-v2",
+        "mode": "adaptive",
+        "updates": 5,
+        "automatic": 1,
+        "requests": [
+          {
+            "mode": "adaptive",
+            "issued": 1300,
+            "requested_at": 1800000000300,
+            "trigger_id": 16,
+            "margin": 15.007503751875937,
+            "state": "wider",
+            "response_ms": 277,
+            "completion_ms": 277,
+            "wire_ms": 277,
+            "observer_ms": 0,
+            "previous": 15.007503751875937,
+            "after": 40.020010005002504,
+            "accepted_id": 16,
+            "prior_bounds": [
+              "99.8",
+              "100.2"
+            ],
+            "proposed_bounds": [
+              "99.55",
+              "100.45"
+            ],
+            "active_bounds": [
+              "99.55",
+              "100.45"
+            ]
+          }
+        ],
+        "states": {
+          "wider": 1
+        },
+        "invalid": false,
+        "pressure_frames": 0,
+        "guard_frames": {},
+        "denied": {},
+        "start": 1800000000000,
+        "stop": 1800000003000,
+        "seconds": 3,
+        "samples": {
+          "both": 1,
+          "loss": 0,
+          "gain": 2,
+          "neither": 0,
+          "absent": 0
+        }
+      }
+    },
+    "554": {
+      "fixed": {
+        "version": "btc-shadow-depth-v2",
+        "mode": "fixed",
+        "updates": 5,
+        "automatic": 1,
+        "requests": [
+          {
+            "mode": "fixed",
+            "issued": 1900,
+            "requested_at": 1800000000900,
+            "trigger_id": 18,
+            "margin": 11.509783315818446,
+            "state": "coverage_lost",
+            "response_ms": null,
+            "completion_ms": 400
+          }
+        ],
+        "states": {
+          "coverage_lost": 1
+        },
+        "invalid": false,
+        "pressure_frames": 0,
+        "guard_frames": {},
+        "denied": {},
+        "start": 1800000000000,
+        "stop": 1800000003000,
+        "seconds": 3,
+        "samples": {
+          "both": 1,
+          "loss": 0,
+          "gain": 0,
+          "neither": 2,
+          "absent": 0
+        }
+      },
+      "adaptive": {
+        "version": "btc-shadow-depth-v2",
+        "mode": "adaptive",
+        "updates": 5,
+        "automatic": 1,
+        "requests": [
+          {
+            "mode": "adaptive",
+            "issued": 1300,
+            "requested_at": 1800000000300,
+            "trigger_id": 16,
+            "margin": 15.007503751875937,
+            "state": "wider",
+            "response_ms": 554,
+            "completion_ms": 554,
+            "wire_ms": 554,
+            "observer_ms": 0,
+            "previous": 15.007503751875937,
+            "after": 40.020010005002504,
+            "accepted_id": 16,
+            "prior_bounds": [
+              "99.8",
+              "100.2"
+            ],
+            "proposed_bounds": [
+              "99.55",
+              "100.45"
+            ],
+            "active_bounds": [
+              "99.55",
+              "100.45"
+            ]
+          }
+        ],
+        "states": {
+          "wider": 1
+        },
+        "invalid": false,
+        "pressure_frames": 0,
+        "guard_frames": {},
+        "denied": {},
+        "start": 1800000000000,
+        "stop": 1800000003000,
+        "seconds": 3,
+        "samples": {
+          "both": 1,
+          "loss": 0,
+          "gain": 2,
+          "neither": 0,
+          "absent": 0
+        }
+      }
+    },
+    "597": {
+      "fixed": {
+        "version": "btc-shadow-depth-v2",
+        "mode": "fixed",
+        "updates": 5,
+        "automatic": 1,
+        "requests": [
+          {
+            "mode": "fixed",
+            "issued": 1900,
+            "requested_at": 1800000000900,
+            "trigger_id": 18,
+            "margin": 11.509783315818446,
+            "state": "coverage_lost",
+            "response_ms": null,
+            "completion_ms": 400
+          }
+        ],
+        "states": {
+          "coverage_lost": 1
+        },
+        "invalid": false,
+        "pressure_frames": 0,
+        "guard_frames": {},
+        "denied": {},
+        "start": 1800000000000,
+        "stop": 1800000003000,
+        "seconds": 3,
+        "samples": {
+          "both": 1,
+          "loss": 0,
+          "gain": 0,
+          "neither": 2,
+          "absent": 0
+        }
+      },
+      "adaptive": {
+        "version": "btc-shadow-depth-v2",
+        "mode": "adaptive",
+        "updates": 5,
+        "automatic": 1,
+        "requests": [
+          {
+            "mode": "adaptive",
+            "issued": 1300,
+            "requested_at": 1800000000300,
+            "trigger_id": 16,
+            "margin": 15.007503751875937,
+            "state": "wider",
+            "response_ms": 597,
+            "completion_ms": 597,
+            "wire_ms": 597,
+            "observer_ms": 0,
+            "previous": 15.007503751875937,
+            "after": 40.020010005002504,
+            "accepted_id": 16,
+            "prior_bounds": [
+              "99.8",
+              "100.2"
+            ],
+            "proposed_bounds": [
+              "99.55",
+              "100.45"
+            ],
+            "active_bounds": [
+              "99.55",
+              "100.45"
+            ]
+          }
+        ],
+        "states": {
+          "wider": 1
+        },
+        "invalid": false,
+        "pressure_frames": 0,
+        "guard_frames": {},
+        "denied": {},
+        "start": 1800000000000,
+        "stop": 1800000003000,
+        "seconds": 3,
+        "samples": {
+          "both": 1,
+          "loss": 0,
+          "gain": 2,
+          "neither": 0,
+          "absent": 0
+        }
+      }
+    },
+    "2000": {
+      "fixed": {
+        "version": "btc-shadow-depth-v2",
+        "mode": "fixed",
+        "updates": 5,
+        "automatic": 1,
+        "requests": [
+          {
+            "mode": "fixed",
+            "issued": 1900,
+            "requested_at": 1800000000900,
+            "trigger_id": 18,
+            "margin": 11.509783315818446,
+            "state": "coverage_lost",
+            "response_ms": null,
+            "completion_ms": 400
+          }
+        ],
+        "states": {
+          "coverage_lost": 1
+        },
+        "invalid": false,
+        "pressure_frames": 0,
+        "guard_frames": {},
+        "denied": {},
+        "start": 1800000000000,
+        "stop": 1800000003000,
+        "seconds": 3,
+        "samples": {
+          "both": 1,
+          "loss": 0,
+          "gain": 0,
+          "neither": 2,
+          "absent": 0
+        }
+      },
+      "adaptive": {
+        "version": "btc-shadow-depth-v2",
+        "mode": "adaptive",
+        "updates": 5,
+        "automatic": 1,
+        "requests": [
+          {
+            "mode": "adaptive",
+            "issued": 1300,
+            "requested_at": 1800000000300,
+            "trigger_id": 16,
+            "margin": 15.007503751875937,
+            "state": "coverage_lost",
+            "response_ms": null,
+            "completion_ms": 1000
+          }
+        ],
+        "states": {
+          "coverage_lost": 1
+        },
+        "invalid": false,
+        "pressure_frames": 0,
+        "guard_frames": {},
+        "denied": {},
+        "start": 1800000000000,
+        "stop": 1800000003000,
+        "seconds": 3,
+        "samples": {
+          "both": 1,
+          "loss": 0,
+          "gain": 0,
+          "neither": 2,
+          "absent": 0
+        }
+      }
+    }
+  }
+}

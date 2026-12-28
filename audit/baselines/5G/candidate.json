@@ -1,0 +1,21 @@
+{
+  "amount_sha256": "f24b3cc59a2c5ab3c514d0b3259ae2d4e6a8106b5b7d32dae97637b35feb935c",
+  "files": {
+    "btc-depth-continuation.service": "2a1d48377f199d3ab33edf21cabd06940ba61630c8e862f3f92a3f5dea4db233",
+    "btc-depth-preflight.service": "25710b223ee64278cd85b2b83c7c360f53983dfe6bd38e83da9ec008a6d38ed6",
+    "launcher.py": "e02c4e5c5b3a9140a1164ea6c75aa20a3b603081eb3aee2828be767d2be03f90",
+    "monitor/__init__.py": "a6762ca0a6b5dbf8a11e01001ac05074aaabf1279baea7adc73d9523f11b24ff",
+    "monitor/depth.py": "54d7d7528a95b028d406fcf43c9324294dfe6fbd5db9cc4657789c3b6bd6e0f0",
+    "monitor/phase5g/__init__.py": "988f500896632fd13f6f5f199b4736fd282a62bd4131b5e62c79e9982a02bf73",
+    "monitor/phase5g/guard.py": "596388b547294f56bef6c1e4781f089992ec7c07ace5343f34a09dcd357580e9",
+    "monitor/phase5g/ledger.py": "77b42988c0c7fda6d18b86b5b7951fa1aa8be72d7f2125e88b4b158af34fc5c0",
+    "monitor/phase5g/probe.py": "1740f36c5264977a429908c16e9c95c44ea3b6670b09d419bba06966a0365131",
+    "monitor/phase5g/replay.py": "892ba434909b80f6e432baccfe0f3ee76e92a6993f5799b998c89c6f42396806",
+    "monitor/phase5g/sequence.py": "d290443fae58946bbacef57d306be621e358520c7b5a93782b19dbef877078f6",
+    "monitor/phase5g/service.py": "453cf06e5d04bf826872228a57731097ac404fdb42bb4bd110edab2ef3c42c0b",
+    "monitor/phase5g/transport.py": "5d440ec781f02e44b2e785403e254e4b27b5a6f9784b3e8319a7057588802bf8",
+    "requirements.txt": "5e585134c051de86f17ab2791898ed01076dd6107079512dfaf1223f94ce183c"
+  },
+  "source_5a": "ea0d840d8295be0370e49ce20f7039b5bb78c8346cc0e90117ecf789f37d051c",
+  "version": "btc-depth-continuation-v1"
+}

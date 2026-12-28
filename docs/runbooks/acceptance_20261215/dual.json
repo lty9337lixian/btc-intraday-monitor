@@ -1,0 +1,120 @@
+{
+  "bundle": "1b43b7b09819f8da536a25da94eae80618726d184bc2e9db2b4df52885214fa2",
+  "log": "8f9c4d19cba9adddd6c9060d1cf8170538755b088757e9d7cc5723d742f4782b",
+  "local": [
+    {
+      "start": 1797313140000,
+      "expected": {
+        "spot": 28149,
+        "perp": 68676
+      }
+    },
+    {
+      "end": 1797313200000,
+      "check_ms": 6590,
+      "cutoff_ms": 6500,
+      "last_commit_ms": 482,
+      "reads": {
+        "shown": 9,
+        "deferred": 21
+      },
+      "limit": 20000,
+      "markets": {
+        "spot": {
+          "frames": 28149,
+          "high": 882,
+          "lag_ms": 12,
+          "rejected": 0,
+          "connections": 1,
+          "sha256": "32a2335b375089b47ef5e90f396158489bb1a0066c67e635857a933f6936d4d3",
+          "status": "matched",
+          "count": 28147,
+          "skipped": 0
+        },
+        "perp": {
+          "frames": 68676,
+          "high": 1830,
+          "lag_ms": 1005,
+          "rejected": 0,
+          "connections": 2,
+          "sha256": "63868533e63eff94319c92fa958c25068bd2a827592ce3800c842f104615b3a2",
+          "status": "jump_equal",
+          "count": 68674,
+          "skipped": 11
+        }
+      }
+    }
+  ],
+  "host": [
+    {
+      "start": 1797313260000,
+      "expected": {
+        "spot": 28149,
+        "perp": 68676
+      }
+    },
+    {
+      "end": 1797313320000,
+      "check_ms": 6813,
+      "cutoff_ms": 6506,
+      "last_commit_ms": 487,
+      "reads": {
+        "shown": 14,
+        "deferred": 16
+      },
+      "limit": 20000,
+      "markets": {
+        "spot": {
+          "frames": 28149,
+          "high": 883,
+          "lag_ms": 19,
+          "rejected": 0,
+          "connections": 1,
+          "sha256": "784ba8849836a7a803721c59e92ed98b3c229741744c57045c5a7a6c1a5d5900",
+          "status": "matched",
+          "count": 28147,
+          "skipped": 0
+        },
+        "perp": {
+          "frames": 68676,
+          "high": 2339,
+          "lag_ms": 1004,
+          "rejected": 0,
+          "connections": 2,
+          "sha256": "dfa82c255a192a5684193589a63b8bfe8f186675d4eaeb0be1d45993f714831b",
+          "status": "jump_equal",
+          "count": 68674,
+          "skipped": 11
+        }
+      }
+    }
+  ],
+  "cgroup": [
+    "70000 100000",
+    "-- memory.high",
+    "234881024",
+    "-- memory.max",
+    "335544320",
+    "-- memory.peak",
+    "88739840",
+    "-- memory.events",
+    "low 0",
+    "high 0",
+    "max 0",
+    "oom 0",
+    "oom_kill 0",
+    "oom_group_kill 0",
+    "-- pids.peak",
+    "6",
+    "-- cpu.stat",
+    "usage_usec 8856881",
+    "user_usec 8651632",
+    "system_usec 205248",
+    "core_sched.force_idle_usec 0",
+    "nr_periods 542",
+    "nr_throttled 80",
+    "throttled_usec 2106928",
+    "nr_bursts 0",
+    "burst_usec 0"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "start": 1797219120000,
+  "stop": 1797305520000,
+  "markets": {
+    "spot": {
+      "minutes": 1440,
+      "stored": 5444921,
+      "exchange": 5444921,
+      "short": 0,
+      "extra": 0,
+      "exact": 1440,
+      "exact_with_id_gaps": 0
+    },
+    "perp": {
+      "minutes": 1440,
+      "stored": 5460700,
+      "exchange": 5460700,
+      "short": 0,
+      "extra": 0,
+      "exact": 1440,
+      "exact_with_id_gaps": 345
+    }
+  },
+  "discrepancies": [],
+  "inputs": {
+    "ledger45_01.jsonl": "677eeab2162a562a7a5a70c726d056480664f1a910f2c8227645baa3039608ec",
+    "minute_spot_1797219120000.json": "9ad79ecf7a24576a486be5c4b5374628db1cd4c4846c7cccecd5970de0b0af49",
+    "minute_spot_1797227520000.json": "d6e66377685ae912ee66223e85f22228cd5236a39962ff7b2463ca425d9149d2",
+    "minute_spot_1797242520000.json": "fb1eda99daacdf158a0d28773a39d6c7ebc594ecc324fa5826e04598c15c8af2",
+    "minute_spot_1797263520000.json": "b9e95ae60d67c308bea6b5469b4a2590cc1674eb4537e0a05b603f2987a7326e",
+    "minute_spot_1797284520000.json": "a252036ac297ebc037f8486a2605705a3c495dccc96616c63655c635e9b63b00",
+    "minute_perp_1797219120000.json": "1ce8c06ebbeaf75f276ae91d65b1d056274453f2a94d36632300d8a1f821c664",
+    "minute_perp_1797227520000.json": "0b02bad17533e38572de207ac18f5b6d18ca4f24f3888710372860900b7a8e50",
+    "minute_perp_1797242520000.json": "d4650d45a552071eb9f4835b01a4894fb4c98ca8481b78fc8c0252555a942ce1",
+    "minute_perp_1797263520000.json": "0ef6b17235da28d783584feb7f7dd485e0fdd391db7c445dc72f1ea52a182439",
+    "minute_perp_1797284520000.json": "84829a5d3aeba7f7774de6e502efeb8e42181d067367091704c39383c95f22e1"
+  }
+}

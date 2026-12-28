@@ -1,0 +1,48 @@
+[Unit]
+Description=BTCUSDT USD-M depth continuation collect (independent 5G)
+After=btc-intraday.service network-online.target time-sync.target
+
+[Service]
+Type=simple
+StateDirectory=btc-depth-continuation
+StateDirectoryMode=0700
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+SocketBindDeny=any
+DynamicUser=yes
+User=btc-intraday
+WorkingDirectory=/opt/btc-depth-continuation/releases/5g-v1
+ExecStart=/usr/bin/env -i PATH=/usr/bin:/bin LANG=C.UTF-8 /opt/btc-depth-continuation/venv/bin/python -I -B -u /opt/btc-depth-continuation/releases/5g-v1/launcher.py --collect
+BindReadOnlyPaths=/var/lib/private/btc-intraday/live:/run/btc-depth-5a-input
+ReadOnlyPaths=/opt/btc-intraday-monitor /var/lib/private/btc-intraday
+ReadOnlyPaths=/etc/btc-depth-continuation /opt/btc-depth-continuation
+InaccessiblePaths=-/run/credentials
+Restart=no
+TimeoutStopSec=20s
+UMask=0077
+Nice=19
+CPUWeight=5
+CPUQuota=8%
+IOWeight=5
+IOSchedulingClass=idle
+OOMScoreAdjust=900
+MemoryHigh=64M
+MemoryMax=96M
+TasksMax=16
+LimitNOFILE=64
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectClock=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectProc=invisible
+RestrictNamespaces=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+SystemCallArchitectures=native

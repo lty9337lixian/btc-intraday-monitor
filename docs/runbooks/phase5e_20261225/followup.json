@@ -1,0 +1,96 @@
+{
+  "北京时间": "2026-12-25 07:45:59",
+  "telemetry": {
+    "version": "btc-5e-probe-v1",
+    "release": "20261214T054740Z-minute5a",
+    "start_ms": 1798155959697,
+    "free": 16950448128,
+    "sizes": {
+      "record": 503643760,
+      "trades": 1555169280,
+      "review": 308932608
+    },
+    "lanes": {
+      "spot": [
+        1798155958425,
+        1798155958469,
+        1798155958691
+      ],
+      "perp": [
+        1798155959403,
+        1798155959447,
+        1798155959515
+      ]
+    },
+    "run": {
+      "state": "active",
+      "start": 1798152732025,
+      "continuous": true,
+      "at": 1798155957104
+    },
+    "archive": {
+      "state": "ok",
+      "bytes": 6254433375,
+      "cap": 8589934592,
+      "at": 1798155957103
+    },
+    "clock": {
+      "state": "ok",
+      "rtt": 103,
+      "offset": 8,
+      "start": 1798152732025,
+      "at": 1798155918319
+    },
+    "ticks_spot": {
+      "state": "ok",
+      "bytes": 1555173376,
+      "cap": 4294967296,
+      "event": 1798155958425,
+      "published": 1798155958691,
+      "backlog": 0,
+      "at": 1798155958692
+    },
+    "ticks_perp": {
+      "state": "ok",
+      "bytes": 1555173376,
+      "cap": 4294967296,
+      "event": 1798155959403,
+      "published": 1798155959515,
+      "backlog": 0,
+      "at": 1798155959517
+    },
+    "book": {
+      "state": "ok",
+      "at": 1798155957773
+    },
+    "last_decision": [
+      1798155900000,
+      "quiet"
+    ],
+    "latest_second": 1798155959000,
+    "seconds_count": 60,
+    "valid_seconds": 60,
+    "seconds_span": 59000,
+    "last_clock_gaps": [],
+    "latest_card": [
+      1798155900000,
+      1798155915010
+    ],
+    "end_ms": 1798155959699,
+    "elapsed_ms": 2,
+    "pid": 847798,
+    "restarts": 0,
+    "same_process": true,
+    "manifest": "ea0d840d8295be0370e49ce20f7039b5bb78c8346cc0e90117ecf789f37d051c"
+  },
+  "comparison": {
+    "same_pid_and_run_start_as_initial": true,
+    "observed_health": {
+      "level": 1,
+      "alerts": [
+        "原始盘口按压力预算不足七天"
+      ]
+    },
+    "scope": "two bounded snapshots only, no continuity guarantee"
+  }
+}

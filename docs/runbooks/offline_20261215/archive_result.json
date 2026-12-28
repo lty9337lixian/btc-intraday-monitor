@@ -1,0 +1,99 @@
+{
+  "version": "btc-closed-lab-v1",
+  "scope": "temporary_local_only",
+  "results": [
+    {
+      "capture": "field01",
+      "manifest": "31538f362b4c04fc474b46857fa81b7081a3d2f234322204ba3c10d363919452",
+      "files": 5,
+      "bytes": 5856062,
+      "idempotent": true,
+      "identical": true,
+      "stats": {
+        "blocks": 383,
+        "cards": [
+          3,
+          1797228240000,
+          1797228360000
+        ],
+        "decisions": 1,
+        "evidence": 28,
+        "holes": 1,
+        "labels": 0,
+        "runs": [
+          [
+            1797228225643,
+            1797228409794
+          ]
+        ],
+        "seconds": [
+          185,
+          1797228225000,
+          1797228409000
+        ],
+        "segments": 2,
+        "trades": 15063
+      }
+    },
+    {
+      "capture": "field02",
+      "manifest": "73cda02965a1ed5fd596abb3ec55751eccaee5b5782f47f7b49ab95d88405f03",
+      "files": 5,
+      "bytes": 5771981,
+      "idempotent": true,
+      "identical": true,
+      "stats": {
+        "blocks": 359,
+        "cards": [
+          3,
+          1797228420000,
+          1797228540000
+        ],
+        "decisions": 0,
+        "evidence": 36,
+        "holes": 1,
+        "labels": 0,
+        "runs": [
+          [
+            1797228423726,
+            1797228581833
+          ]
+        ],
+        "seconds": [
+          159,
+          1797228423000,
+          1797228581000
+        ],
+        "segments": 2,
+        "trades": 15815
+      }
+    }
+  ],
+  "capacity": {
+    "growth_sha256": "a70f8ea5428b4d282ce2c2630baae4e42b39bea899366c06da059b7ff0f32478",
+    "asof": 1797313966976,
+    "scenarios": [
+      {
+        "speed": 1,
+        "daily_gib": 0.7474,
+        "raw_remaining_days": 12.85,
+        "days_120_with_25pct_gib": 113.694,
+        "min_usable_option_gib": 128
+      },
+      {
+        "speed": 1.5,
+        "daily_gib": 1.1211,
+        "raw_remaining_days": 8.57,
+        "days_120_with_25pct_gib": 169.748,
+        "min_usable_option_gib": 192
+      },
+      {
+        "speed": 2,
+        "daily_gib": 1.4948,
+        "raw_remaining_days": 6.42,
+        "days_120_with_25pct_gib": 225.801,
+        "min_usable_option_gib": 256
+      }
+    ]
+  }
+}

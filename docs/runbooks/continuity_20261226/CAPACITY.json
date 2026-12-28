@@ -1,0 +1,288 @@
+{
+  "source_versions": {
+    "deployed_baseline": "20261214T054740Z-minute5a",
+    "manifest": "ea0d840d8295be0370e49ce20f7039b5bb78c8346cc0e90117ecf789f37d051c",
+    "original_files": 50,
+    "same_candidate_files": 56,
+    "additional": [
+      "monitor/capacity_status.py",
+      "monitor/clock_guard.py",
+      "monitor/reliability.py",
+      "tests/test_reliability_2.py",
+      "tests/test_reliability_4.py",
+      "tests/test_reliability_5.py"
+    ],
+    "changed_in_5e": [
+      "deploy/btc-intraday.service",
+      "monitor/backfill.py",
+      "monitor/capture.py",
+      "monitor/dashboard.py",
+      "monitor/depth.py",
+      "monitor/feed.py",
+      "monitor/quality.py",
+      "monitor/review_store.py",
+      "monitor/run.py",
+      "monitor/static/index.html",
+      "tests/test_raw_trades.py"
+    ],
+    "changed_in_worktree": [
+      "monitor/audit.py",
+      "monitor/capture.py",
+      "monitor/dashboard.py",
+      "monitor/decision.py",
+      "monitor/feed.py",
+      "monitor/flows.py",
+      "monitor/heatmap.py",
+      "monitor/market.py",
+      "monitor/quality.py",
+      "monitor/raw_trades.py",
+      "monitor/report.py",
+      "monitor/review_replay.py",
+      "monitor/review_store.py",
+      "monitor/static/index.html",
+      "monitor/storage.py",
+      "monitor/tape.py",
+      "tests/test_raw_trades.py"
+    ],
+    "local_only": [
+      "monitor/audit.py",
+      "monitor/decision.py",
+      "monitor/flows.py",
+      "monitor/heatmap.py",
+      "monitor/market.py",
+      "monitor/raw_trades.py",
+      "monitor/report.py",
+      "monitor/review_replay.py",
+      "monitor/storage.py",
+      "monitor/tape.py"
+    ]
+  },
+  "first_reading": {
+    "pid": 847798,
+    "started": 1798152732025,
+    "restarts": 0,
+    "ms": 1798162132440,
+    "sizes": {
+      "record": 506719856,
+      "trades": 1563242496,
+      "review": 310996992
+    },
+    "free": 16904855552,
+    "raw": 6285883042
+  },
+  "last_reading": {
+    "pid": 847798,
+    "started": 1798152732025,
+    "restarts": 0,
+    "ms": 1798258103053,
+    "raw": 6801430373,
+    "free": 16176480256,
+    "sizes": {
+      "record": 553324144,
+      "trades": 1696161792,
+      "review": 342921216
+    },
+    "main": {
+      "review": 342364160,
+      "trades": 1695604736,
+      "record": 549146624
+    },
+    "valid": 59,
+    "book": "ok",
+    "archive": "ok",
+    "queues": [
+      0,
+      0
+    ],
+    "last_card": [
+      1798258080000,
+      1798258095018
+    ],
+    "warning": [
+      [
+        1798258041096,
+        "book",
+        "Gap:crossed_boundary"
+      ],
+      [
+        1798257899551,
+        "ticks_perp",
+        "id_gap:1"
+      ],
+      [
+        1798257870169,
+        "ticks_perp",
+        "id_gap:1"
+      ],
+      [
+        1798257821278,
+        "ticks_perp",
+        "id_gap:1"
+      ],
+      [
+        1798257794227,
+        "ticks_perp",
+        "id_gap:1"
+      ]
+    ]
+  },
+  "capacity": {
+    "observed_bjt": "2026-12-26T12:08:23.053000+08:00",
+    "interval_hours": 26.659,
+    "usage_bytes": {
+      "record": 553324144,
+      "trades": 1696161792,
+      "review": 342921216,
+      "raw": 6801430373
+    },
+    "free_bytes": 16176480256,
+    "protected_bytes": 11903502491,
+    "same_process": true,
+    "room_after_largest_snapshot_gib": 2.275,
+    "net_mib_day": {
+      "record": 40.013,
+      "trades": 114.12,
+      "review": 27.409,
+      "raw": 442.633
+    },
+    "stress_mib_day": {
+      "record": 80.0,
+      "trades": 180.0,
+      "review": 40.0,
+      "raw": 640.0
+    },
+    "days_to_gate": {
+      "trades": {
+        "measured": 21.349,
+        "stress": 13.536
+      },
+      "review": {
+        "measured": 23.896,
+        "stress": 16.374
+      },
+      "raw": {
+        "measured": 3.853,
+        "stress": 2.665
+      }
+    },
+    "scenarios": [
+      {
+        "days": 30,
+        "continue_depth": false,
+        "growth_gib": 10.455,
+        "scratch_gib": 6.979,
+        "unused_bytes": 44474368,
+        "free_required_gib": 24.475,
+        "extra_gib": 9.409,
+        "min_copy_mib_s": 292.4,
+        "over_8gib": [],
+        "minimum_caps_mib": {
+          "trades": 7060,
+          "review": 1570,
+          "raw": 8192
+        },
+        "minimum_caps_gib": {
+          "trades": 6.895,
+          "review": 1.534,
+          "raw": 8.0
+        }
+      },
+      {
+        "days": 30,
+        "continue_depth": true,
+        "growth_gib": 27.539,
+        "scratch_gib": 6.979,
+        "unused_bytes": 45156507,
+        "free_required_gib": 41.56,
+        "extra_gib": 26.494,
+        "min_copy_mib_s": 292.4,
+        "over_8gib": [],
+        "minimum_caps_mib": {
+          "trades": 7060,
+          "review": 1570,
+          "raw": 25687
+        },
+        "minimum_caps_gib": {
+          "trades": 6.895,
+          "review": 1.534,
+          "raw": 25.085
+        }
+      },
+      {
+        "days": 90,
+        "continue_depth": false,
+        "growth_gib": 28.033,
+        "scratch_gib": 17.525,
+        "unused_bytes": 44474368,
+        "free_required_gib": 52.6,
+        "extra_gib": 37.534,
+        "min_copy_mib_s": 742.4,
+        "over_8gib": [
+          "trades"
+        ],
+        "minimum_caps_mib": {
+          "trades": 17860,
+          "review": 3970,
+          "raw": 8192
+        },
+        "minimum_caps_gib": {
+          "trades": 17.442,
+          "review": 3.877,
+          "raw": 8.0
+        }
+      },
+      {
+        "days": 90,
+        "continue_depth": true,
+        "growth_gib": 82.617,
+        "scratch_gib": 17.525,
+        "unused_bytes": 45156507,
+        "free_required_gib": 107.185,
+        "extra_gib": 92.119,
+        "min_copy_mib_s": 742.4,
+        "over_8gib": [
+          "trades"
+        ],
+        "minimum_caps_mib": {
+          "trades": 17860,
+          "review": 3970,
+          "raw": 64087
+        },
+        "minimum_caps_gib": {
+          "trades": 17.442,
+          "review": 3.877,
+          "raw": 62.585
+        }
+      }
+    ],
+    "joint_forecast": {
+      "observed_ms": 1798258103053,
+      "live_permission": false,
+      "estimated_bytes": {
+        "approximate_5g": true,
+        "floor_f": 11903502491,
+        "floor_g": 13179582619,
+        "scratch_left": 1830379520,
+        "joint_margin": 1166518117,
+        "single_margin": 2442598245,
+        "joint_with_4gib": -1432287387
+      },
+      "minutes_to_5f_free_guard": 11182,
+      "minutes_to_7_5_gib": 2686,
+      "minutes_to_8_gib": 3838,
+      "overlap_plus_day_bytes": 1207959552,
+      "secondary_cap_excess": 0,
+      "joint_after_overlap_and_day": -1040705236,
+      "conditions": "same device, no other growth, optimistic 5G reserve, fixed rates; no deployment"
+    }
+  },
+  "at_reading": {
+    "approximate_5g": false,
+    "floor_f": 11903502491,
+    "floor_g": 13180696731,
+    "scratch_left": 1829822464,
+    "joint_margin": 1165961061,
+    "single_margin": 2443155301,
+    "joint_with_4gib": -1433401499
+  }
+}

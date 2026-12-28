@@ -1,0 +1,468 @@
+{
+  "version": "btc-after-minute-v1",
+  "symbol": "BTCUSDT",
+  "market": "perp",
+  "start": 1797227520000,
+  "stop": 1797313920000,
+  "asof": 1797314130000,
+  "minutes": 1440,
+  "eligible": 14,
+  "statuses": {
+    "normal": 14,
+    "warming": 1426
+  },
+  "utc_days": {
+    "2026-12-14": {
+      "minutes": 1087,
+      "raw": {
+        "5": {
+          "total": 0,
+          "mature": 0,
+          "scorable": 0,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 0,
+          "states": {},
+          "same": 0,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": null,
+          "mean_directional_bp": null
+        },
+        "15": {
+          "total": 0,
+          "mature": 0,
+          "scorable": 0,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 0,
+          "states": {},
+          "same": 0,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": null,
+          "mean_directional_bp": null
+        },
+        "60": {
+          "total": 0,
+          "mature": 0,
+          "scorable": 0,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 0,
+          "states": {},
+          "same": 0,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": null,
+          "mean_directional_bp": null
+        }
+      },
+      "folded_latest": {
+        "5": {
+          "total": 0,
+          "mature": 0,
+          "scorable": 0,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 0,
+          "states": {},
+          "same": 0,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": null,
+          "mean_directional_bp": null
+        },
+        "15": {
+          "total": 0,
+          "mature": 0,
+          "scorable": 0,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 0,
+          "states": {},
+          "same": 0,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": null,
+          "mean_directional_bp": null
+        },
+        "60": {
+          "total": 0,
+          "mature": 0,
+          "scorable": 0,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 0,
+          "states": {},
+          "same": 0,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": null,
+          "mean_directional_bp": null
+        }
+      }
+    },
+    "2026-12-15": {
+      "minutes": 353,
+      "raw": {
+        "5": {
+          "total": 0,
+          "mature": 0,
+          "scorable": 0,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 0,
+          "states": {},
+          "same": 0,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": null,
+          "mean_directional_bp": null
+        },
+        "15": {
+          "total": 0,
+          "mature": 0,
+          "scorable": 0,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 0,
+          "states": {},
+          "same": 0,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": null,
+          "mean_directional_bp": null
+        },
+        "60": {
+          "total": 0,
+          "mature": 0,
+          "scorable": 0,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 0,
+          "states": {},
+          "same": 0,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": null,
+          "mean_directional_bp": null
+        }
+      },
+      "folded_latest": {
+        "5": {
+          "total": 0,
+          "mature": 0,
+          "scorable": 0,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 0,
+          "states": {},
+          "same": 0,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": null,
+          "mean_directional_bp": null
+        },
+        "15": {
+          "total": 0,
+          "mature": 0,
+          "scorable": 0,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 0,
+          "states": {},
+          "same": 0,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": null,
+          "mean_directional_bp": null
+        },
+        "60": {
+          "total": 0,
+          "mature": 0,
+          "scorable": 0,
+          "unscored": 0,
+          "with_empty_endpoint": 0,
+          "overlapping_previous": 0,
+          "states": {},
+          "same": 0,
+          "opposite": 0,
+          "flat": 0,
+          "mean_price_bp": null,
+          "mean_directional_bp": null
+        }
+      }
+    }
+  },
+  "events": [],
+  "groups": [],
+  "raw": {
+    "all": {
+      "5": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "15": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "60": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      }
+    },
+    "buy": {
+      "5": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "15": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "60": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      }
+    },
+    "sell": {
+      "5": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "15": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "60": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      }
+    }
+  },
+  "folded_latest": {
+    "all": {
+      "5": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "15": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "60": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      }
+    },
+    "buy": {
+      "5": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "15": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "60": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      }
+    },
+    "sell": {
+      "5": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "15": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      },
+      "60": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "with_empty_endpoint": 0,
+        "overlapping_previous": 0,
+        "states": {},
+        "same": 0,
+        "opposite": 0,
+        "flat": 0,
+        "mean_price_bp": null,
+        "mean_directional_bp": null
+      }
+    }
+  }
+}

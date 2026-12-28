@@ -1,0 +1,159 @@
+{
+  "version": "btc-5d4-recovery-v2",
+  "historical": {
+    "segments": 15,
+    "updates": 6187,
+    "below_10bp_updates": 85,
+    "opportunities": 2,
+    "real_recovery_gain": null,
+    "rows": [
+      {
+        "label": "phase45/trial01",
+        "source": "1797218117668-9e4182275b76.ndjson.gz",
+        "updates": 978,
+        "below_10bp_updates": 0,
+        "opportunities": 0
+      },
+      {
+        "label": "phase45/trial02",
+        "source": "1797218500222-0138e5ebf481.ndjson.gz",
+        "updates": 827,
+        "below_10bp_updates": 0,
+        "opportunities": 0
+      },
+      {
+        "label": "phase45/trial03",
+        "source": "1797218722854-fbdaccd69527.ndjson.gz",
+        "updates": 274,
+        "below_10bp_updates": 0,
+        "opportunities": 0
+      },
+      {
+        "label": "phase45/trial03",
+        "source": "1797218791914-fbdaccd69527.ndjson.gz",
+        "updates": 229,
+        "below_10bp_updates": 71,
+        "opportunities": 1
+      },
+      {
+        "label": "phase5a/field01",
+        "source": "1797225689869-c4a0686001e0.ndjson.gz",
+        "updates": 798,
+        "below_10bp_updates": 0,
+        "opportunities": 0
+      },
+      {
+        "label": "phase5a/field02",
+        "source": "1797225888057-4c4e96bace7e.ndjson.gz",
+        "updates": 887,
+        "below_10bp_updates": 0,
+        "opportunities": 0
+      },
+      {
+        "label": "phase5a/field03",
+        "source": "1797226278960-4d8d7498cde3.ndjson.gz",
+        "updates": 595,
+        "below_10bp_updates": 0,
+        "opportunities": 0
+      },
+      {
+        "label": "phase5a/field03",
+        "source": "1797226429014-4d8d7498cde3.ndjson.gz",
+        "updates": 121,
+        "below_10bp_updates": 0,
+        "opportunities": 0
+      },
+      {
+        "label": "phase5b/field01",
+        "source": "1797228227098-8cb48a187095.ndjson.gz",
+        "updates": 291,
+        "below_10bp_updates": 0,
+        "opportunities": 0
+      },
+      {
+        "label": "phase5b/field01",
+        "source": "1797228300428-8cb48a187095.ndjson.gz",
+        "updates": 434,
+        "below_10bp_updates": 0,
+        "opportunities": 0
+      },
+      {
+        "label": "phase5b/field02",
+        "source": "1797228425242-555d9b5b1791.ndjson.gz",
+        "updates": 439,
+        "below_10bp_updates": 0,
+        "opportunities": 0
+      },
+      {
+        "label": "phase5b/field02",
+        "source": "1797228535896-555d9b5b1791.ndjson.gz",
+        "updates": 182,
+        "below_10bp_updates": 0,
+        "opportunities": 0
+      },
+      {
+        "label": "peak_0633",
+        "source": "1797287613068-07e9b7a8c13b.ndjson.gz",
+        "updates": 4,
+        "below_10bp_updates": 0,
+        "opportunities": 0
+      },
+      {
+        "label": "peak_0633",
+        "source": "1797287618764-1cc63cf88820.ndjson.gz",
+        "updates": 47,
+        "below_10bp_updates": 5,
+        "opportunities": 0
+      },
+      {
+        "label": "peak_0633",
+        "source": "1797287638934-d843a60db66a.ndjson.gz",
+        "updates": 81,
+        "below_10bp_updates": 9,
+        "opportunities": 1
+      }
+    ]
+  },
+  "synthetic": [
+    {
+      "delay_ms": 277,
+      "fault": null,
+      "fifth_bad_sample_guard_ms": 4000,
+      "trial_sent_ms": 1000,
+      "first_possible_ms": 1277,
+      "outcome": "restored"
+    },
+    {
+      "delay_ms": 554,
+      "fault": null,
+      "fifth_bad_sample_guard_ms": 4000,
+      "trial_sent_ms": 1000,
+      "first_possible_ms": 1554,
+      "outcome": "restored"
+    },
+    {
+      "delay_ms": 597,
+      "fault": null,
+      "fifth_bad_sample_guard_ms": 4000,
+      "trial_sent_ms": 1000,
+      "first_possible_ms": 1597,
+      "outcome": "restored"
+    },
+    {
+      "delay_ms": 2000,
+      "fault": null,
+      "fifth_bad_sample_guard_ms": 4000,
+      "trial_sent_ms": 1000,
+      "first_possible_ms": null,
+      "outcome": "timeout"
+    },
+    {
+      "delay_ms": 554,
+      "fault": "conflicting_level",
+      "fifth_bad_sample_guard_ms": 4000,
+      "trial_sent_ms": 1000,
+      "first_possible_ms": null,
+      "outcome": "unproven"
+    }
+  ]
+}

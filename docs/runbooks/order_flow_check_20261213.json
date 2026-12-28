@@ -1,0 +1,1214 @@
+{
+  "schema": 1,
+  "timezone": "Asia/Shanghai",
+  "recorded_times": "UTC epoch milliseconds",
+  "instrument": "BTCUSDT",
+  "release": {
+    "id": "20261213T082455Z-orderflow",
+    "previous": "20261213T075517Z-trends",
+    "manifest_hash": "8d3bdffcba3c6ce31315451fe1c603c0006ad07a293f7e8f91dc87ef92d3e6db",
+    "package_hash": "fdd044f0d96b82d7e31878dfc3fcdc89410d2a85796dc169c53b699bd09ee05d",
+    "file_count": 33,
+    "service": "btc-intraday.service",
+    "listening": "127.0.0.1:8769",
+    "start_beijing": "2026-12-13 16:25:49",
+    "original_cap_bytes": 8589934592,
+    "tape_budget_bytes": 4294967296
+  },
+  "independent_review": [
+    {
+      "stage": "public trades",
+      "raised": 5,
+      "closed": 5
+    },
+    {
+      "stage": "minute flow and CVD",
+      "raised": 2,
+      "closed": 2
+    },
+    {
+      "stage": "price OI quadrants",
+      "raised": 2,
+      "closed": 2
+    }
+  ],
+  "tests": {
+    "local": 88,
+    "server": 88,
+    "page_js": "OK",
+    "replay": {
+      "ok": true,
+      "counts": {
+        "points": 26208,
+        "quiet": 19896,
+        "exceed": 1146,
+        "same": 423,
+        "cooldown": 5786,
+        "opp": 103,
+        "events": 526,
+        "pairs": 103
+      },
+      "mismatches": 0,
+      "first": []
+    }
+  },
+  "isolated": {
+    "startup_included": true,
+    "mac_225s": {
+      "spot": [
+        5596,
+        1797149453973,
+        1797149698807,
+        0
+      ],
+      "perp": [
+        8265,
+        1797149458967,
+        1797149699273,
+        2
+      ],
+      "tape_db": "ok",
+      "memory_bytes": 217088,
+      "states": {
+        "spot_rest": "ok",
+        "funding_settled": "ok",
+        "perp_rest": "ok",
+        "basis_5m": "ok",
+        "oi_5m": "ok",
+        "oi": "ok",
+        "clock": "ok",
+        "ticks_spot": "ok",
+        "ticks_perp": "ok",
+        "spot": "ok",
+        "archive": "ok",
+        "perp": "ok",
+        "book": "ok",
+        "mark": "ok",
+        "run": "stopped"
+      },
+      "issues": [
+        [
+          "ticks_perp",
+          "id_gap:1",
+          2
+        ]
+      ],
+      "book": [
+        223,
+        225
+      ],
+      "verify": {
+        "sealed_segments": 1,
+        "replayed_updates": 890,
+        "recomputed_inputs": 0,
+        "integrity": "ok"
+      }
+    },
+    "mac_165s": {
+      "spot": [
+        4152,
+        1797149651917,
+        1797149844978,
+        0
+      ],
+      "perp": [
+        4632,
+        1797149658883,
+        1797149845716,
+        0
+      ],
+      "tape_db": "ok",
+      "tape_bytes": 147456,
+      "states": {
+        "basis_5m": "ok",
+        "funding_settled": "ok",
+        "perp_rest": "ok",
+        "spot_rest": "ok",
+        "oi": "ok",
+        "clock": "ok",
+        "oi_5m": "pending",
+        "perp": "ok",
+        "book": "ok",
+        "ticks_spot": "ok",
+        "spot": "ok",
+        "archive": "ok",
+        "mark": "ok",
+        "ticks_perp": "ok",
+        "run": "stopped"
+      },
+      "issues": [],
+      "book": [
+        164,
+        166
+      ],
+      "verify": {
+        "sealed_segments": 1,
+        "replayed_updates": 651,
+        "recomputed_inputs": 1,
+        "integrity": "ok"
+      }
+    },
+    "mac_public_overlap": {
+      "spot": 921,
+      "perp": 532
+    },
+    "server_125s": {
+      "spot": [
+        7086,
+        1797150112780,
+        1797150264955,
+        0
+      ],
+      "perp": [
+        9911,
+        1797150127273,
+        1797150266438,
+        0
+      ],
+      "tape_db": "ok",
+      "tape_bytes": 237568,
+      "states": {
+        "spot_rest": "ok",
+        "funding_settled": "ok",
+        "perp_rest": "ok",
+        "basis_5m": "ok",
+        "oi_5m": "ok",
+        "archive": "ok",
+        "clock": "ok",
+        "oi": "ok",
+        "book": "ok",
+        "spot": "ok",
+        "ticks_spot": "ok",
+        "ticks_perp": "ok",
+        "perp": "ok",
+        "mark": "ok",
+        "run": "stopped"
+      },
+      "issues": [],
+      "book": [
+        125,
+        126
+      ],
+      "verify": {
+        "sealed_segments": 1,
+        "replayed_updates": 495,
+        "recomputed_inputs": 0,
+        "integrity": "ok"
+      }
+    },
+    "server_final_package_replay": [
+      {
+        "spot": [
+          7086,
+          1797150112780,
+          1797150264955,
+          0
+        ],
+        "perp": [
+          9911,
+          1797150127273,
+          1797150266438,
+          0
+        ],
+        "tape_db": "ok",
+        "tape_bytes": 237568,
+        "states": {
+          "spot_rest": "ok",
+          "funding_settled": "ok",
+          "perp_rest": "ok",
+          "basis_5m": "ok",
+          "oi_5m": "ok",
+          "archive": "ok",
+          "clock": "ok",
+          "oi": "ok",
+          "book": "ok",
+          "spot": "ok",
+          "ticks_spot": "ok",
+          "ticks_perp": "ok",
+          "perp": "ok",
+          "mark": "ok",
+          "run": "stopped"
+        },
+        "issues": [],
+        "book": [
+          125,
+          126
+        ],
+        "verify": {
+          "sealed_segments": 1,
+          "replayed_updates": 495,
+          "recomputed_inputs": 0,
+          "integrity": "ok"
+        }
+      },
+      {
+        "minutes": 15,
+        "quad": "down_less",
+        "counts": {
+          "up_more": 712,
+          "up_less": 669,
+          "down_more": 800,
+          "down_less": 696,
+          "flat": 2,
+          "missing": 1
+        },
+        "cvd": [
+          "-557318.39094710",
+          "-9493985.65450"
+        ],
+        "ticks": [
+          2231,
+          3795
+        ]
+      },
+      {
+        "minutes": 60,
+        "quad": "down_more",
+        "counts": {
+          "up_more": 177,
+          "up_less": 182,
+          "down_more": 201,
+          "down_less": 159,
+          "flat": 0,
+          "missing": 1
+        },
+        "cvd": [
+          "-2948402.29983780",
+          "-4250863.48930"
+        ],
+        "ticks": [
+          2231,
+          3795
+        ]
+      },
+      {
+        "minutes": 240,
+        "quad": "up_more",
+        "counts": {
+          "up_more": 35,
+          "up_less": 42,
+          "down_more": 56,
+          "down_less": 46,
+          "flat": 0,
+          "missing": 1
+        },
+        "cvd": [
+          "-2853084.58711150",
+          "125523388.34710"
+        ],
+        "ticks": [
+          2231,
+          3795
+        ]
+      },
+      {
+        "minutes": 1440,
+        "quad": "up_less",
+        "counts": {
+          "up_more": 3,
+          "up_less": 10,
+          "down_more": 11,
+          "down_less": 5,
+          "flat": 0,
+          "missing": 1
+        },
+        "cvd": [
+          "-60809793.25199700",
+          "110733684.62060"
+        ],
+        "ticks": [
+          2231,
+          3795
+        ]
+      }
+    ]
+  },
+  "production": {
+    "preservation": {
+      "status": "RETENTION_AND_GROWTH_OK",
+      "before": 1797150348980,
+      "after": 1797150356427,
+      "before_counts": {
+        "seconds": 4468,
+        "bars": 8990,
+        "decisions": 15,
+        "issues": 5,
+        "labels": 0,
+        "outbox": 0,
+        "files": 13,
+        "market": 17459
+      },
+      "after_counts": {
+        "seconds": 4476,
+        "bars": 8990,
+        "decisions": 15,
+        "issues": 5,
+        "labels": 0,
+        "outbox": 0,
+        "files": 14,
+        "market": 17460
+      },
+      "files_preserved": 14,
+      "raw_bytes_before": 16804807,
+      "raw_bytes_after": 16827734,
+      "archive_cap": 8589934592,
+      "old_content_unchanged": true,
+      "latest": [
+        1797150300000,
+        "cooldown",
+        1797153300000
+      ],
+      "states": {
+        "oi": "ok",
+        "clock": "ok",
+        "funding_settled": "ok",
+        "spot_rest": "ok",
+        "oi_5m": "ok",
+        "basis_5m": "ok",
+        "perp_rest": "ok",
+        "book": "ok",
+        "archive": "ok",
+        "run": "active",
+        "perp": "ok",
+        "ticks_spot": "ok",
+        "mark": "ok",
+        "spot": "ok",
+        "ticks_perp": "ok"
+      },
+      "integrity": "ok"
+    },
+    "mac_first_response": {
+      "version": "flow-v1",
+      "end": 1797150300000,
+      "age": 1.26,
+      "cvd": {
+        "spot": "-3540321.63407390",
+        "perp": "-9662227.86870"
+      },
+      "quadrant": {
+        "kind": "down_more",
+        "price": [
+          "48475.70",
+          "48418.90"
+        ],
+        "oi": [
+          "106833.82100000",
+          "106912.09800000"
+        ],
+        "price_change": -0.0011717210891230038,
+        "oi_change": 0.0007326986835002373,
+        "ready": 1797150322110
+      },
+      "ticks": {
+        "end": 1797150360000,
+        "spot": {
+          "state": "ok",
+          "event": 1797150380768,
+          "holes": 0,
+          "flow": {
+            "reason": "partial"
+          },
+          "bytes": 622592,
+          "cap": 4294967296
+        },
+        "perp": {
+          "state": "ok",
+          "event": 1797150379216,
+          "holes": 1,
+          "flow": {
+            "reason": "partial"
+          },
+          "bytes": 622592,
+          "cap": 4294967296
+        }
+      }
+    },
+    "first_closed_minute": {
+      "start": 1797150360000,
+      "end": 1797150420000,
+      "public_minute": {
+        "perp": {
+          "kline": {
+            "count": 1366,
+            "quote_net": "341506.87870",
+            "btc_net": "7.053"
+          },
+          "flow": {
+            "reason": "gap"
+          }
+        },
+        "spot": {
+          "kline": {
+            "count": 761,
+            "quote_net": "-259731.53406490",
+            "btc_net": "-5.36059000"
+          },
+          "flow": {
+            "reason": null,
+            "count": 761,
+            "buy": "14743.5869817",
+            "sell": "274475.1210466",
+            "delta": "-259731.5340649",
+            "btc": "-5.36059"
+          },
+          "differences": {
+            "n": 0,
+            "quote": "0E-8",
+            "btc": "0E-8"
+          }
+        }
+      }
+    },
+    "second_closed_minute": {
+      "start": 1797150420000,
+      "end": 1797150480000,
+      "public_minute": {
+        "perp": {
+          "kline": {
+            "count": 2138,
+            "quote_net": "-121547.63780",
+            "btc_net": "-2.512"
+          },
+          "flow": {
+            "reason": null,
+            "count": 2138,
+            "buy": "861135.4772",
+            "sell": "982683.1150",
+            "delta": "-121547.6378",
+            "btc": "-2.512"
+          },
+          "differences": {
+            "n": 0,
+            "quote": "0.00000",
+            "btc": "0.000"
+          }
+        },
+        "spot": {
+          "kline": {
+            "count": 1922,
+            "quote_net": "-124610.60455280",
+            "btc_net": "-2.57231000"
+          },
+          "flow": {
+            "reason": null,
+            "count": 1922,
+            "buy": "27818.4437840",
+            "sell": "152429.0483368",
+            "delta": "-124610.6045528",
+            "btc": "-2.57231"
+          },
+          "differences": {
+            "n": 0,
+            "quote": "0E-8",
+            "btc": "0E-8"
+          }
+        }
+      }
+    },
+    "browser": {
+      "isolated_width_px": [
+        1265,
+        390
+      ],
+      "live_periods_checked_min": [
+        60,
+        15,
+        1440,
+        240
+      ],
+      "final_window_min": 60
+    },
+    "database": {
+      "now": 1797150665073,
+      "stopped": 1797150349254,
+      "start": 1797150349622,
+      "downtime_ms": 368,
+      "gaps": [
+        [
+          1797150350000,
+          "sync"
+        ]
+      ],
+      "gap_count": 1,
+      "recent": [
+        [
+          1797150600000,
+          "cooldown",
+          60,
+          -0.05157042964193092
+        ],
+        [
+          1797150300000,
+          "cooldown",
+          60,
+          -0.0047229100984755015
+        ],
+        [
+          1797150000000,
+          "cooldown",
+          60,
+          0.07539972281572814
+        ]
+      ],
+      "sample_count": 318,
+      "files_preserved": 14,
+      "prior_counts": {
+        "seconds": 4468,
+        "bars": 8990,
+        "decisions": 15,
+        "issues": 5,
+        "labels": 0,
+        "outbox": 0,
+        "files": 13,
+        "market": 17459
+      },
+      "latest_counts": {
+        "seconds": 4476,
+        "bars": 8990,
+        "decisions": 15,
+        "issues": 5,
+        "labels": 0,
+        "outbox": 0,
+        "files": 14,
+        "market": 17460
+      },
+      "old_verified": true,
+      "cap": 8589934592,
+      "integrity": "ok",
+      "issues": [
+        [
+          "ticks_perp",
+          "id_gap:1",
+          1
+        ]
+      ],
+      "market": [
+        [
+          "basis_5m",
+          "closed_bars",
+          12,
+          12,
+          1797147300000,
+          1797150600000,
+          1797148221307,
+          1797150601875
+        ],
+        [
+          "basis_5m",
+          "history_pair",
+          8636,
+          8636,
+          1794556500000,
+          1797147000000,
+          1797148222045,
+          1797148228700
+        ],
+        [
+          "funding_live",
+          "ws",
+          42,
+          42,
+          1797148220000,
+          1797150661002,
+          1797148221305,
+          1797150661920
+        ],
+        [
+          "funding_settled",
+          "rest_history",
+          91,
+          91,
+          1794556800000,
+          1797148800000,
+          1797148221446,
+          1797148822105
+        ],
+        [
+          "oi_5m",
+          "rest_history",
+          8648,
+          8648,
+          1794556500000,
+          1797150600000,
+          1797148221463,
+          1797150622116
+        ],
+        [
+          "oi_live",
+          "rest_live",
+          44,
+          44,
+          1797148168065,
+          1797150643474,
+          1797148221304,
+          1797150651912
+        ]
+      ],
+      "market_unpublished": 0,
+      "book_ok_last60": 60,
+      "states": {
+        "basis_5m": "ok",
+        "funding_settled": "ok",
+        "oi_5m": "ok",
+        "spot_rest": "ok",
+        "perp_rest": "ok",
+        "clock": "ok",
+        "oi": "ok",
+        "archive": "ok",
+        "run": "active",
+        "spot": "ok",
+        "perp": "ok",
+        "ticks_spot": "ok",
+        "ticks_perp": "ok",
+        "mark": "ok",
+        "book": "ok"
+      },
+      "db_bytes": 6483968,
+      "raw_bytes": 17911651,
+      "invalid_time": 0,
+      "counts": {
+        "basis_5m": 8648,
+        "funding_live": 42,
+        "funding_settled": 91,
+        "oi_5m": 8648,
+        "oi_live": 44
+      },
+      "bars": [
+        [
+          "perp",
+          8686
+        ],
+        [
+          "spot",
+          306
+        ]
+      ],
+      "ten_bp_share_since_restart": 0.996825
+    },
+    "analysis": {
+      "integrity": "ok",
+      "bytes": 839680,
+      "free": 25960534016,
+      "markets": {
+        "spot": {
+          "n": 9271,
+          "first_ms": 1797150311808,
+          "last_ms": 1797150662335,
+          "blocks_verified": 102,
+          "gap_events": 0,
+          "skipped_ids": 0
+        },
+        "perp": {
+          "n": 10926,
+          "first_ms": 1797150314374,
+          "last_ms": 1797150663007,
+          "blocks_verified": 150,
+          "gap_events": 1,
+          "skipped_ids": 1
+        }
+      },
+      "windows": [
+        {
+          "asof": 1797150665189,
+          "end": 1797150600000,
+          "minutes": 15,
+          "minute_end": 1797150660000,
+          "cvd": {
+            "spot": "-2497358.65344320",
+            "perp": "-9509970.99210"
+          },
+          "ticks": {
+            "spot": {
+              "state": "ok",
+              "holes": 0,
+              "reason": null,
+              "count": 1122,
+              "buy": "27573.8445554",
+              "sell": "210013.4652252",
+              "delta": "-182439.6206698",
+              "btc": "-3.76826"
+            },
+            "perp": {
+              "state": "ok",
+              "holes": 1,
+              "reason": null,
+              "count": 1602,
+              "buy": "1538581.9273",
+              "sell": "2218877.9480",
+              "delta": "-680296.0207",
+              "btc": "-14.055"
+            }
+          },
+          "counts": {
+            "up_more": 671,
+            "up_less": 705,
+            "down_more": 802,
+            "down_less": 699,
+            "flat": 3,
+            "missing": 0
+          },
+          "quad": {
+            "kind": "down_less",
+            "price": [
+              "48534.00",
+              "48405.40"
+            ],
+            "oi": [
+              "106977.83800000",
+              "106911.93100000"
+            ],
+            "price_change": -0.002649688877900029,
+            "oi_change": -0.0006160808746200311,
+            "ready": 1797150622116
+          }
+        },
+        {
+          "asof": 1797150665242,
+          "end": 1797150600000,
+          "minutes": 60,
+          "minute_end": 1797150660000,
+          "cvd": {
+            "spot": "-4207090.98367040",
+            "perp": "-9793709.53100"
+          },
+          "ticks": {
+            "spot": {
+              "state": "ok",
+              "holes": 0,
+              "reason": null,
+              "count": 1122,
+              "buy": "27573.8445554",
+              "sell": "210013.4652252",
+              "delta": "-182439.6206698",
+              "btc": "-3.76826"
+            },
+            "perp": {
+              "state": "ok",
+              "holes": 1,
+              "reason": null,
+              "count": 1602,
+              "buy": "1538581.9273",
+              "sell": "2218877.9480",
+              "delta": "-680296.0207",
+              "btc": "-14.055"
+            }
+          },
+          "counts": {
+            "up_more": 166,
+            "up_less": 185,
+            "down_more": 202,
+            "down_less": 167,
+            "flat": 0,
+            "missing": 0
+          },
+          "quad": {
+            "kind": "down_more",
+            "price": [
+              "48476.20",
+              "48405.40"
+            ],
+            "oi": [
+              "106848.36000000",
+              "106911.93100000"
+            ],
+            "price_change": -0.0014605105185637487,
+            "oi_change": 0.0005949646770432415,
+            "ready": 1797150622116
+          }
+        },
+        {
+          "asof": 1797150665277,
+          "end": 1797150600000,
+          "minutes": 240,
+          "minute_end": 1797150660000,
+          "cvd": {
+            "spot": "-4475133.05110480",
+            "perp": "129789880.07130"
+          },
+          "ticks": {
+            "spot": {
+              "state": "ok",
+              "holes": 0,
+              "reason": null,
+              "count": 1122,
+              "buy": "27573.8445554",
+              "sell": "210013.4652252",
+              "delta": "-182439.6206698",
+              "btc": "-3.76826"
+            },
+            "perp": {
+              "state": "ok",
+              "holes": 1,
+              "reason": null,
+              "count": 1602,
+              "buy": "1538581.9273",
+              "sell": "2218877.9480",
+              "delta": "-680296.0207",
+              "btc": "-14.055"
+            }
+          },
+          "counts": {
+            "up_more": 48,
+            "up_less": 39,
+            "down_more": 46,
+            "down_less": 47,
+            "flat": 0,
+            "missing": 0
+          },
+          "quad": {
+            "kind": "up_more",
+            "price": [
+              "47944.00",
+              "48405.40"
+            ],
+            "oi": [
+              "106463.27200000",
+              "106911.93100000"
+            ],
+            "price_change": 0.009623727682296012,
+            "oi_change": 0.004214213893407297,
+            "ready": 1797150622116
+          }
+        },
+        {
+          "asof": 1797150665306,
+          "end": 1797150600000,
+          "minutes": 1440,
+          "minute_end": 1797150660000,
+          "cvd": {
+            "spot": "-62346499.85081110",
+            "perp": "106368950.69560"
+          },
+          "ticks": {
+            "spot": {
+              "state": "ok",
+              "holes": 0,
+              "reason": null,
+              "count": 1122,
+              "buy": "27573.8445554",
+              "sell": "210013.4652252",
+              "delta": "-182439.6206698",
+              "btc": "-3.76826"
+            },
+            "perp": {
+              "state": "ok",
+              "holes": 1,
+              "reason": null,
+              "count": 1602,
+              "buy": "1538581.9273",
+              "sell": "2218877.9480",
+              "delta": "-680296.0207",
+              "btc": "-14.055"
+            }
+          },
+          "counts": {
+            "up_more": 3,
+            "up_less": 10,
+            "down_more": 11,
+            "down_less": 6,
+            "flat": 0,
+            "missing": 0
+          },
+          "quad": {
+            "kind": "up_less",
+            "price": [
+              "47494.00",
+              "48405.40"
+            ],
+            "oi": [
+              "108005.61900000",
+              "106911.93100000"
+            ],
+            "price_change": 0.01918979239482882,
+            "oi_change": -0.010126213896334411,
+            "ready": 1797150622116
+          }
+        }
+      ],
+      "first_minute": {
+        "spot": {
+          "n": 761,
+          "sum_recorded_quote": "-259731.5340649",
+          "sum_recorded_btc": "-5.36059",
+          "gaps": []
+        },
+        "perp": {
+          "n": 1366,
+          "sum_recorded_quote": "341506.8787",
+          "sum_recorded_btc": "7.053",
+          "gaps": [
+            [
+              1,
+              1797150370867,
+              1797150371161,
+              1797150373002
+            ]
+          ]
+        }
+      },
+      "minutes_covered": {
+        "spot": [
+          {
+            "start": 1797150360000,
+            "count": 761,
+            "id_skips": 0,
+            "quote": "289218.7080283",
+            "buy": "14743.5869817",
+            "base": "5.96921",
+            "buy_base": "0.30431"
+          },
+          {
+            "start": 1797150420000,
+            "count": 1922,
+            "id_skips": 0,
+            "quote": "180247.4921208",
+            "buy": "27818.4437840",
+            "base": "3.72077",
+            "buy_base": "0.57423"
+          },
+          {
+            "start": 1797150480000,
+            "count": 1964,
+            "id_skips": 0,
+            "quote": "373203.5841166",
+            "buy": "92807.3415055",
+            "base": "7.70723",
+            "buy_base": "1.91659"
+          },
+          {
+            "start": 1797150540000,
+            "count": 2187,
+            "id_skips": 0,
+            "quote": "719851.3620514",
+            "buy": "303325.2108968",
+            "base": "14.86893",
+            "buy_base": "6.26589"
+          }
+        ],
+        "perp": [
+          {
+            "start": 1797150360000,
+            "count": 1366,
+            "id_skips": 1,
+            "quote": "1800725.2457",
+            "buy": "1071116.0622",
+            "base": "37.185",
+            "buy_base": "22.119"
+          },
+          {
+            "start": 1797150420000,
+            "count": 2138,
+            "id_skips": 0,
+            "quote": "1843818.5922",
+            "buy": "861135.4772",
+            "base": "38.082",
+            "buy_base": "17.785"
+          },
+          {
+            "start": 1797150480000,
+            "count": 1778,
+            "id_skips": 0,
+            "quote": "3654912.4214",
+            "buy": "1195330.2214",
+            "base": "75.515",
+            "buy_base": "24.697"
+          },
+          {
+            "start": 1797150540000,
+            "count": 2607,
+            "id_skips": 0,
+            "quote": "4506133.8400",
+            "buy": "1658026.9277",
+            "base": "93.132",
+            "buy_base": "34.264"
+          }
+        ]
+      },
+      "check": "LIVE_CVD_OI_TAPE_MATCH"
+    },
+    "compared_minutes": [
+      {
+        "market": "spot",
+        "start": 1797150360000,
+        "count": 761,
+        "skips": 0,
+        "differences": {}
+      },
+      {
+        "market": "spot",
+        "start": 1797150420000,
+        "count": 1922,
+        "skips": 0,
+        "differences": {}
+      },
+      {
+        "market": "spot",
+        "start": 1797150480000,
+        "count": 1964,
+        "skips": 0,
+        "differences": {}
+      },
+      {
+        "market": "spot",
+        "start": 1797150540000,
+        "count": 2187,
+        "skips": 0,
+        "differences": {}
+      },
+      {
+        "market": "perp",
+        "start": 1797150360000,
+        "count": 1366,
+        "skips": 1,
+        "differences": {}
+      },
+      {
+        "market": "perp",
+        "start": 1797150420000,
+        "count": 2138,
+        "skips": 0,
+        "differences": {}
+      },
+      {
+        "market": "perp",
+        "start": 1797150480000,
+        "count": 1778,
+        "skips": 0,
+        "differences": {}
+      },
+      {
+        "market": "perp",
+        "start": 1797150540000,
+        "count": 2607,
+        "skips": 0,
+        "differences": {}
+      }
+    ],
+    "exchange_minutes": {
+      "perp": [
+        {
+          "start": 1797150360000,
+          "count": 1366,
+          "quote": "1800725.24570",
+          "buy": "1071116.06220",
+          "base": "37.185",
+          "buy_base": "22.119"
+        },
+        {
+          "start": 1797150420000,
+          "count": 2138,
+          "quote": "1843818.59220",
+          "buy": "861135.47720",
+          "base": "38.082",
+          "buy_base": "17.785"
+        },
+        {
+          "start": 1797150480000,
+          "count": 1778,
+          "quote": "3654912.42140",
+          "buy": "1195330.22140",
+          "base": "75.515",
+          "buy_base": "24.697"
+        },
+        {
+          "start": 1797150540000,
+          "count": 2607,
+          "quote": "4506133.84000",
+          "buy": "1658026.92770",
+          "base": "93.132",
+          "buy_base": "34.264"
+        }
+      ],
+      "spot": [
+        {
+          "start": 1797150360000,
+          "count": 761,
+          "quote": "289218.70802830",
+          "buy": "14743.58698170",
+          "base": "5.96921000",
+          "buy_base": "0.30431000"
+        },
+        {
+          "start": 1797150420000,
+          "count": 1922,
+          "quote": "180247.49212080",
+          "buy": "27818.44378400",
+          "base": "3.72077000",
+          "buy_base": "0.57423000"
+        },
+        {
+          "start": 1797150480000,
+          "count": 1964,
+          "quote": "373203.58411660",
+          "buy": "92807.34150550",
+          "base": "7.70723000",
+          "buy_base": "1.91659000"
+        },
+        {
+          "start": 1797150540000,
+          "count": 2187,
+          "quote": "719851.36205140",
+          "buy": "303325.21089680",
+          "base": "14.86893000",
+          "buy_base": "6.26589000"
+        }
+      ]
+    },
+    "mac_after_close": {
+      "version": "flow-v1",
+      "end": 1797150600000,
+      "age": 0.52,
+      "cvd": {
+        "spot": "-4207090.98367040",
+        "perp": "-9793709.53100"
+      },
+      "quadrant": {
+        "kind": "down_more",
+        "price": [
+          "48476.20",
+          "48405.40"
+        ],
+        "oi": [
+          "106848.36000000",
+          "106911.93100000"
+        ],
+        "price_change": -0.0014605105185637487,
+        "oi_change": 0.0005949646770432415,
+        "ready": 1797150622116
+      },
+      "ticks": {
+        "end": 1797150660000,
+        "spot": {
+          "state": "ok",
+          "event": 1797150687220,
+          "holes": 0,
+          "flow": {
+            "reason": null,
+            "count": 1122,
+            "buy": "27573.8445554",
+            "sell": "210013.4652252",
+            "delta": "-182439.6206698",
+            "btc": "-3.76826"
+          },
+          "bytes": 868352,
+          "cap": 4294967296
+        },
+        "perp": {
+          "state": "ok",
+          "event": 1797150690344,
+          "holes": 1,
+          "flow": {
+            "reason": null,
+            "count": 1602,
+            "buy": "1538581.9273",
+            "sell": "2218877.9480",
+            "delta": "-680296.0207",
+            "btc": "-14.055"
+          },
+          "bytes": 868352,
+          "cap": 4294967296
+        }
+      }
+    }
+  }
+}

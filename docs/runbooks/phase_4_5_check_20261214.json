@@ -1,0 +1,1203 @@
+{
+  "version": {
+    "version": "20261214T032815Z-tape45",
+    "package": "ba7e7b7eb255c37cd63e79ccaf5cedc940592b97c52a125a46517ecd83a7b0f7",
+    "manifest": "81355854336700d624101a49fa2d293e916b3c157d42804c66e278aa555deb8b",
+    "files": 45,
+    "bytes": 102491
+  },
+  "date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "phase": "4.5",
+  "rule": "btc-5m-v1",
+  "local_tests": 164,
+  "independent": {
+    "final_cases": 34,
+    "extra_cases": 8,
+    "many_blocks": 2995,
+    "rest_recovered": 1497,
+    "minute_trades": 2993,
+    "synth_per_market": 25000,
+    "conclusion": "pass_offline"
+  },
+  "peak_replays": [
+    {
+      "day": "2026-12-11",
+      "archive_sha256": "13260012b8e23602a50eecfd6666e5a97178e95aab3dc2446d2e65cc9b622b9a",
+      "market": "perp",
+      "frames": 50452,
+      "max_queue": 20000,
+      "seconds": 0.902,
+      "rejected": 0,
+      "end": 1797004440000,
+      "state": "jump_equal",
+      "count": 50450,
+      "expected": 50450,
+      "skipped": 3,
+      "received_by": 1797218925513,
+      "differences": [
+        "0",
+        "0.00000",
+        "0.00000",
+        "0.000",
+        "0.000"
+      ]
+    },
+    {
+      "day": "2026-12-13",
+      "archive_sha256": "12ae058ccdadbf8b90b233a5942d7b1ec9d421fbb4d43947b78db019f918720f",
+      "market": "spot",
+      "frames": 17341,
+      "max_queue": 17341,
+      "seconds": 0.73,
+      "rejected": 0,
+      "end": 1797202980000,
+      "state": "matched",
+      "count": 17339,
+      "expected": 17339,
+      "skipped": 0,
+      "received_by": 1797218929665,
+      "differences": [
+        "0",
+        "0E-8",
+        "0E-8",
+        "0E-8",
+        "0E-8"
+      ]
+    }
+  ],
+  "offline_spot": {
+    "path": "runtime/backfill/spot-1797218287225-055ad1a15e.json.gz",
+    "sha256": "c4207b4cd6122e5cd472937eb2791968b762c645b7470063907858afdefea165",
+    "snapshot": 1797218224691,
+    "plan_sha256": "055ad1a15ea23e881075279260e00786fda788da7338d793897a34bbe9005d61",
+    "recovered": 7899,
+    "contained_in_UTC_20261213_zip_exact": 6362,
+    "columns": [
+      "start_ms",
+      "live_trades",
+      "reference",
+      "offline_trades",
+      "five_differences_after_recovery"
+    ],
+    "minutes": [
+      [
+        1797150840000,
+        1890,
+        1900,
+        10,
+        [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      ],
+      [
+        1797152340000,
+        6808,
+        7183,
+        375,
+        [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      ],
+      [
+        1797152640000,
+        4461,
+        4592,
+        131,
+        [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      ],
+      [
+        1797175560000,
+        4189,
+        5299,
+        1110,
+        [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      ],
+      [
+        1797179940000,
+        11729,
+        13499,
+        1770,
+        [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      ],
+      [
+        1797182940000,
+        2480,
+        4190,
+        1710,
+        [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      ],
+      [
+        1797186180000,
+        13617,
+        14873,
+        1256,
+        [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      ],
+      [
+        1797212940000,
+        11037,
+        12574,
+        1537,
+        [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      ]
+    ]
+  },
+  "server": {
+    "unit_tests": 164,
+    "isolated_trial": {
+      "health": {
+        "start": 1797218935910,
+        "stop": 1797219074922,
+        "budget_seconds": 139,
+        "observed_seconds": 139,
+        "full_duration": true,
+        "expected_points": 1,
+        "written_points": 1,
+        "both_usable": 1,
+        "missing_points": 0,
+        "alerts": 0,
+        "seconds_recorded": 139,
+        "book_ok": 136,
+        "book_fraction": 0.9784172661870504,
+        "issues": [
+          [
+            "ticks_perp",
+            "id_gap:1",
+            1
+          ]
+        ],
+        "raw_bytes_directory": 982692
+      },
+      "verify": {
+        "sealed_segments": 2,
+        "replayed_updates": 548,
+        "recomputed_inputs": 1,
+        "integrity": "ok"
+      },
+      "trades": [
+        [
+          "perp",
+          "ws",
+          195,
+          9539,
+          603
+        ],
+        [
+          "spot",
+          "ws",
+          137,
+          9827,
+          604
+        ]
+      ],
+      "tape_integrity": "ok",
+      "spot": {
+        "minutes": [
+          [
+            1797219000000,
+            "matched",
+            5078,
+            5078
+          ],
+          [
+            1797219060000,
+            "matched",
+            4349,
+            4349
+          ]
+        ],
+        "ticks": {
+          "state": "ok",
+          "event": 1797219073714,
+          "id": 7025027185,
+          "received": 1797219073758,
+          "added": 5,
+          "gap": 0,
+          "bytes": 811008,
+          "cap": 4294967296,
+          "origin": "ws",
+          "published": 1797219074179,
+          "probe_origin": "ws",
+          "probed": 1797219073758,
+          "repaired": 0,
+          "partial": 0,
+          "excluded": 0,
+          "rejected": 0,
+          "backlog": 0,
+          "at": 1797219074179
+        }
+      },
+      "perp": {
+        "minutes": [
+          [
+            1797219000000,
+            "jump_equal",
+            3421,
+            3421
+          ],
+          [
+            1797219060000,
+            "matched",
+            5288,
+            5288
+          ]
+        ],
+        "ticks": {
+          "state": "ok",
+          "event": 1797219074714,
+          "id": 8515267205,
+          "received": 1797219074759,
+          "added": 71,
+          "gap": 0,
+          "bytes": 811008,
+          "cap": 4294967296,
+          "origin": "ws",
+          "published": 1797219074772,
+          "probe_origin": "ws",
+          "probed": 1797219074759,
+          "repaired": 0,
+          "partial": 0,
+          "excluded": 1,
+          "rejected": 0,
+          "backlog": 0,
+          "at": 1797219074772
+        }
+      }
+    },
+    "backup": {
+      "mode": "baseline",
+      "taken": 1797218966625,
+      "db": {
+        "record.sqlite": {
+          "ino": 655419,
+          "dev": 64771,
+          "backup_sha256": "44190d34bc3b743b732b7ccc3ba9b9cb26f47e799c010ed40471ee494a35e167",
+          "backup_bytes": 39985152
+        },
+        "trades.sqlite": {
+          "ino": 657499,
+          "dev": 64771,
+          "backup_sha256": "12c198697733b828b0e9dfaed5024e96338223e56d07a563bc97c1a4d832bd01",
+          "backup_bytes": 95956992
+        }
+      },
+      "tables": {
+        "bars": 9446,
+        "seconds": 73086,
+        "issues": 547,
+        "market": 20205,
+        "decisions": 243,
+        "labels": 7,
+        "files": 190,
+        "blocks": 138704,
+        "holes": 395
+      },
+      "runs": [
+        [
+          7,
+          1797151937650,
+          1797153806167
+        ],
+        [
+          8,
+          1797153806614,
+          null
+        ]
+      ],
+      "segment_count": 191,
+      "depth_bytes": 359611758,
+      "free": 25466990592,
+      "fills": [
+        [
+          "perp",
+          3167316,
+          8515259753
+        ],
+        [
+          "spot",
+          2869662,
+          7025020489
+        ]
+      ],
+      "transition_ms": null
+    },
+    "switched": [
+      "2026-12-14T03:31:25.285Z",
+      "activated 2026-12-14T03:31:25.375Z",
+      "active",
+      "enabled",
+      "MainPID=4051170",
+      "NRestarts=0",
+      "ActiveState=active",
+      "ActiveEnterTimestamp=Mon 2026-12-14 11:31:25 CST",
+      "switch_ok"
+    ],
+    "preservation": {
+      "mode": "post",
+      "taken": 1797219095202,
+      "db": {
+        "record.sqlite": {
+          "ino": 655419,
+          "dev": 64771
+        },
+        "trades.sqlite": {
+          "ino": 657499,
+          "dev": 64771
+        }
+      },
+      "tables": {
+        "bars": 9446,
+        "seconds": 73086,
+        "issues": 547,
+        "market": 20205,
+        "decisions": 243,
+        "labels": 7,
+        "files": 190,
+        "blocks": 138704,
+        "holes": 395
+      },
+      "runs": [
+        [
+          8,
+          1797153806614,
+          1797219085311
+        ],
+        [
+          9,
+          1797219085764,
+          null
+        ]
+      ],
+      "segment_count": 191,
+      "depth_bytes": 359611758,
+      "free": 25335984128,
+      "fills": [
+        [
+          "perp",
+          3175972,
+          8515268411
+        ],
+        [
+          "spot",
+          2877170,
+          7025027997
+        ]
+      ],
+      "transition_ms": 453
+    },
+    "startup_sources": {
+      "spot_history": 240,
+      "perp_rest_bridge": 255
+    },
+    "page_sha256": "8c5de17ba6bdf9a35835c5568cf470b28be600a5d55b03bd810b816066c0b0e8",
+    "minutes": [
+      {
+        "market": "perp",
+        "t": 1797219060000,
+        "official": 3847,
+        "actual": 3847,
+        "delta": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ],
+        "jump": true
+      },
+      {
+        "market": "perp",
+        "t": 1797219120000,
+        "official": 3624,
+        "actual": 3624,
+        "delta": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ],
+        "jump": false
+      },
+      {
+        "market": "perp",
+        "t": 1797219180000,
+        "official": 3311,
+        "actual": 3311,
+        "delta": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ],
+        "jump": true
+      },
+      {
+        "market": "perp",
+        "t": 1797219240000,
+        "official": 2312,
+        "actual": 2312,
+        "delta": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ],
+        "jump": true
+      },
+      {
+        "market": "perp",
+        "t": 1797219300000,
+        "official": 4063,
+        "actual": 4063,
+        "delta": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ],
+        "jump": true
+      },
+      {
+        "market": "spot",
+        "t": 1797219060000,
+        "official": 2773,
+        "actual": 2773,
+        "delta": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ],
+        "jump": false
+      },
+      {
+        "market": "spot",
+        "t": 1797219120000,
+        "official": 2920,
+        "actual": 2920,
+        "delta": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ],
+        "jump": false
+      },
+      {
+        "market": "spot",
+        "t": 1797219180000,
+        "official": 3664,
+        "actual": 3664,
+        "delta": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ],
+        "jump": false
+      },
+      {
+        "market": "spot",
+        "t": 1797219240000,
+        "official": 1880,
+        "actual": 1880,
+        "delta": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ],
+        "jump": false
+      },
+      {
+        "market": "spot",
+        "t": 1797219300000,
+        "official": 4521,
+        "actual": 4521,
+        "delta": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ],
+        "jump": false
+      }
+    ],
+    "health": {
+      "ticks_perp": {
+        "state": "ok",
+        "age": 290,
+        "source": "ws",
+        "backlog": 0,
+        "rejected": 0,
+        "bytes": 97144832,
+        "cap": 4294967296
+      },
+      "ticks_spot": {
+        "state": "ok",
+        "age": 121,
+        "source": "ws",
+        "backlog": 0,
+        "rejected": 0,
+        "bytes": 97144832,
+        "cap": 4294967296
+      },
+      "archive": {
+        "state": "ok",
+        "age": 3469,
+        "source": null,
+        "backlog": null,
+        "rejected": null,
+        "bytes": 362227041,
+        "cap": 8589934592
+      },
+      "clock": {
+        "state": "ok",
+        "age": 51721,
+        "source": null,
+        "backlog": null,
+        "rejected": null,
+        "bytes": null,
+        "cap": null
+      },
+      "book": {
+        "state": "ok",
+        "age": 1453,
+        "source": null,
+        "backlog": null,
+        "rejected": null,
+        "bytes": null,
+        "cap": null
+      },
+      "mark": {
+        "state": "ok",
+        "age": 467,
+        "source": null,
+        "backlog": null,
+        "rejected": null,
+        "bytes": null,
+        "cap": null
+      },
+      "oi": {
+        "state": "ok",
+        "age": 51619,
+        "source": null,
+        "backlog": null,
+        "rejected": null,
+        "bytes": null,
+        "cap": null
+      },
+      "spot": {
+        "state": "ok",
+        "age": 2507,
+        "source": null,
+        "backlog": null,
+        "rejected": null,
+        "bytes": null,
+        "cap": null
+      },
+      "perp": {
+        "state": "ok",
+        "age": 208,
+        "source": null,
+        "backlog": null,
+        "rejected": null,
+        "bytes": null,
+        "cap": null
+      },
+      "run": {
+        "state": "active",
+        "age": 3468,
+        "source": null,
+        "backlog": null,
+        "rejected": null,
+        "bytes": null,
+        "cap": null
+      }
+    },
+    "read_at": 1797219378573,
+    "decisions": [
+      {
+        "t": 1797219300000,
+        "result": "quiet",
+        "book_seconds": 60,
+        "book_complete": true,
+        "both": true,
+        "delay": 10253
+      }
+    ],
+    "disk_free_GiB": 23.59,
+    "bars": [
+      {
+        "market": "perp",
+        "ts": 1797219300000,
+        "delay": 438,
+        "match": true
+      },
+      {
+        "market": "spot",
+        "ts": 1797219300000,
+        "delay": 76,
+        "match": true
+      }
+    ],
+    "probes": [
+      "MainPID=4051170",
+      "NRestarts=0",
+      "MemoryPeak=85221376",
+      "ActiveState=active",
+      "run 9 1797219085764 2026-12-14 11:31:25 now 2026-12-14 11:36:17",
+      "book_start [('2026-12-14 11:31:23', 1, None), ('2026-12-14 11:31:24', 1, None), ('2026-12-14 11:31:25', 1, None), ('2026-12-14 11:31:26', 0, 'clock'), ('2026-12-14 11:31:27', 1, None), ('2026-12-14 11:31:28', 1, None), ('2026-12-14 11:31:29', 1, None)]",
+      "book 291 (291, 290)",
+      "new_issues [('ticks_perp', 'id_gap:1', 7), ('verified_perp', 'candle_mismatch', 1)]",
+      "batch_latency [('perp', 'rest_bridge', 1, 255, 255, 18, 1296, 18), ('perp', 'ws', 393, 16316, 721, 605, 667, 3), ('spot', 'spot_history', 1, 240, 240, 5, 1245, 5), ('spot', 'ws', 268, 15817, 567, 719, 770, 4)]",
+      "issue_id_ranges [('perp', 1, 1797219092662, 1797219092833), ('perp', 1, 1797219111801, 1797219112438), ('perp', 1, 1797219228335, 1797219228667), ('perp', 1, 1797219267360, 1797219267581), ('perp', 1, 1797219286770, 1797219287054), ('perp', 1, 1797219306139, 1797219306323), ('perp', 1, 1797219334405, 1797219334677)]",
+      "roll_old_only [('perp', [('2026-12-14 11:04:00', -173), ('2026-12-14 11:24:00', -190)]), ('spot', [])]"
+    ]
+  },
+  "crosscheck": {
+    "old": [
+      {
+        "market": "perp",
+        "t": 1797218520000,
+        "official": 2918,
+        "actual": 2918,
+        "delta": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ],
+        "jump": false
+      },
+      {
+        "market": "perp",
+        "t": 1797218580000,
+        "official": 4582,
+        "actual": 4582,
+        "delta": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ],
+        "jump": false
+      },
+      {
+        "market": "perp",
+        "t": 1797218640000,
+        "official": 4628,
+        "actual": 4438,
+        "delta": [
+          "-190",
+          "-358759.73890",
+          "0.00000",
+          "-7.566",
+          "0.000"
+        ],
+        "jump": true
+      },
+      {
+        "market": "spot",
+        "t": 1797218520000,
+        "official": 3686,
+        "actual": 3686,
+        "delta": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ],
+        "jump": false
+      },
+      {
+        "market": "spot",
+        "t": 1797218580000,
+        "official": 2504,
+        "actual": 2504,
+        "delta": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ],
+        "jump": false
+      },
+      {
+        "market": "spot",
+        "t": 1797218640000,
+        "official": 3291,
+        "actual": 3291,
+        "delta": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ],
+        "jump": false
+      }
+    ],
+    "development": [
+      {
+        "market": "spot",
+        "t": 1797218520000,
+        "official": 3686,
+        "actual": 3686,
+        "delta": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      },
+      {
+        "market": "spot",
+        "t": 1797218580000,
+        "official": 2504,
+        "actual": 2504,
+        "delta": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      },
+      {
+        "market": "spot",
+        "t": 1797218640000,
+        "official": 3291,
+        "actual": 3291,
+        "delta": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      },
+      {
+        "market": "perp",
+        "t": 1797218520000,
+        "official": 2918,
+        "actual": 2918,
+        "delta": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ]
+      },
+      {
+        "market": "perp",
+        "t": 1797218580000,
+        "official": 4582,
+        "actual": 4582,
+        "delta": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ]
+      },
+      {
+        "market": "perp",
+        "t": 1797218640000,
+        "official": 4628,
+        "actual": 4628,
+        "delta": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ]
+      }
+    ],
+    "perp_isolated": {
+      "file": "runtime/backfill/perp-1797219261326-e9244c0904.json.gz",
+      "sha256": "4606bdd09508a016e7a94a65558b311046124c3394d6793d65366a62aa085db9",
+      "snapshot": 1797219245092,
+      "plan_sha256": "e9244c0904857f67617f3a8199ca62d0eba11dd7be70d82a4345d2c3ded2bb67",
+      "verified": 1797219261326,
+      "count": 190,
+      "amounts": [
+        "190",
+        "358759.7389",
+        "0",
+        "7.566",
+        "0"
+      ],
+      "first": 8515234006,
+      "last": 8515234195
+    }
+  },
+  "local_trials": [
+    {
+      "name": "trial01",
+      "window": [
+        1797218116282,
+        1797218364292
+      ],
+      "issues": [],
+      "spot": [
+        {
+          "end": 1797218220000,
+          "state": "matched",
+          "count": 1755,
+          "expected": 1755,
+          "skipped": 0,
+          "received_by": 1797218347487,
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ]
+        },
+        {
+          "end": 1797218280000,
+          "state": "matched",
+          "count": 1595,
+          "expected": 1595,
+          "skipped": 0,
+          "received_by": 1797218347487,
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ]
+        },
+        {
+          "end": 1797218340000,
+          "state": "matched",
+          "count": 1902,
+          "expected": 1902,
+          "skipped": 0,
+          "received_by": 1797218347487,
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ]
+        }
+      ],
+      "perp": [
+        {
+          "end": 1797218220000,
+          "state": "matched",
+          "count": 3059,
+          "expected": 3059,
+          "skipped": 0,
+          "received_by": 1797218347491,
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ]
+        },
+        {
+          "end": 1797218280000,
+          "state": "matched",
+          "count": 2978,
+          "expected": 2978,
+          "skipped": 0,
+          "received_by": 1797218347491,
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ]
+        },
+        {
+          "end": 1797218340000,
+          "state": "matched",
+          "count": 2139,
+          "expected": 2139,
+          "skipped": 0,
+          "received_by": 1797218347491,
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ]
+        }
+      ],
+      "blocks": [
+        [
+          "perp",
+          "ws",
+          303,
+          10873,
+          608
+        ],
+        [
+          "spot",
+          "ws",
+          212,
+          7224,
+          607
+        ]
+      ]
+    },
+    {
+      "name": "trial02",
+      "window": [
+        1797218499569,
+        1797218708572
+      ],
+      "issues": [
+        [
+          "ticks_perp",
+          "id_gap:1"
+        ]
+      ],
+      "spot": [
+        {
+          "end": 1797218580000,
+          "state": "matched",
+          "count": 3686,
+          "expected": 3686,
+          "skipped": 0,
+          "received_by": 1797218706921,
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ]
+        },
+        {
+          "end": 1797218640000,
+          "state": "matched",
+          "count": 2504,
+          "expected": 2504,
+          "skipped": 0,
+          "received_by": 1797218706921,
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ]
+        },
+        {
+          "end": 1797218700000,
+          "state": "matched",
+          "count": 3291,
+          "expected": 3291,
+          "skipped": 0,
+          "received_by": 1797218706921,
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ]
+        }
+      ],
+      "perp": [
+        {
+          "end": 1797218580000,
+          "state": "matched",
+          "count": 2918,
+          "expected": 2918,
+          "skipped": 0,
+          "received_by": 1797218706911,
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ]
+        },
+        {
+          "end": 1797218640000,
+          "state": "matched",
+          "count": 4582,
+          "expected": 4582,
+          "skipped": 0,
+          "received_by": 1797218706911,
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ]
+        },
+        {
+          "end": 1797218700000,
+          "state": "matched",
+          "count": 4628,
+          "expected": 4628,
+          "skipped": 0,
+          "received_by": 1797218706911,
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ]
+        }
+      ],
+      "blocks": [
+        [
+          "perp",
+          "ws",
+          278,
+          13856,
+          605
+        ],
+        [
+          "spot",
+          "ws",
+          198,
+          10883,
+          606
+        ]
+      ]
+    },
+    {
+      "name": "trial03",
+      "window": [
+        1797218721489,
+        1797218849497
+      ],
+      "issues": [
+        [
+          "ticks_perp",
+          "id_gap:1"
+        ]
+      ],
+      "spot": [
+        {
+          "end": 1797218820000,
+          "state": "matched",
+          "count": 2948,
+          "expected": 2948,
+          "skipped": 0,
+          "received_by": 1797218832876,
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ]
+        }
+      ],
+      "perp": [
+        {
+          "end": 1797218820000,
+          "state": "jump_equal",
+          "count": 4435,
+          "expected": 4435,
+          "skipped": 1,
+          "received_by": 1797218832822,
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ]
+        }
+      ],
+      "blocks": [
+        [
+          "perp",
+          "ws",
+          171,
+          13004,
+          607
+        ],
+        [
+          "spot",
+          "ws",
+          119,
+          7590,
+          610
+        ]
+      ]
+    }
+  ]
+}

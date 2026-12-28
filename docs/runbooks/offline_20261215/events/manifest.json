@@ -1,0 +1,8 @@
+{
+  "version": "btc-after-minute-v1",
+  "asof": 1797320700000,
+  "files": {
+    "observations.json": "3f6f63fa64c753d5f6948aed100d6b818402f48381ea00f485f5b03ddfd014ba",
+    "review.html": "b6cb89a3b1508db052fe8cd1bedce614414961eedee2d36b9729f7d6395687a0"
+  }
+}

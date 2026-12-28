@@ -1,0 +1,29 @@
+[
+  {
+    "info": [
+      "1797287613068-07e9b7a8c13b.ndjson.gz",
+      72681,
+      "44b438e5c17c3c06daf809a3b9f1afc65ec52343e94f8ad13a65be66b1141593"
+    ],
+    "samples": 1,
+    "sample_sha256": "ec9d4661f7a6d09c9a066917ed95c0f2a806aa7f6f57152f250123e7713a4115"
+  },
+  {
+    "info": [
+      "1797287618764-1cc63cf88820.ndjson.gz",
+      658316,
+      "ece2e92dc681c5f42f5e3a8e4c09eb5bb838dfb0197b3090c385431446043553"
+    ],
+    "samples": 11,
+    "sample_sha256": "856e24739d9ae7cc0c6ff198a6237ef879740fd83a8bb0092562559e697b03a1"
+  },
+  {
+    "info": [
+      "1797287638934-d843a60db66a.ndjson.gz",
+      804948,
+      "a4475f4eb40000439b4fc7b1d139ebe53495500beb4431abd8ed9667cbe69875"
+    ],
+    "samples": 19,
+    "sample_sha256": "2734b62d435cbb7abbd883ced579d01f552e1ccc66d6883548b3f26dd17efcd4"
+  }
+]

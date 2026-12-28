@@ -1,0 +1,28 @@
+set -euo pipefail
+umask 077
+work=$(mktemp -d)
+cd "$work"
+test "$(id -u)" -ne 0
+test ! -r /var/lib/btc-intraday/live/record.sqlite
+cat > trial.tgz
+echo "1b43b7b09819f8da536a25da94eae80618726d184bc2e9db2b4df52885214fa2  trial.tgz" | sha256sum -c -
+tar --no-same-owner -xzf trial.tgz
+sha256sum --quiet -c SHA256SUMS
+sha256sum CANDIDATE.sha256
+release=/opt/btc-intraday-monitor/releases/20261214T054740Z-minute5a
+py="$release/venv/bin/python"
+echo "ea0d840d8295be0370e49ce20f7039b5bb78c8346cc0e90117ecf789f37d051c  $release/SHA256SUMS" | sha256sum -c -
+cg=/sys/fs/cgroup$(cut -d: -f3 /proc/self/cgroup)
+report(){
+  date -u
+  for f in cpu.max memory.high memory.max memory.peak memory.events pids.peak cpu.stat; do
+    if [ -r "$cg/$f" ]; then echo "-- $f"; cat "$cg/$f"; fi
+  done
+}
+trap report EXIT
+date -u
+"$py" -E -s -B -c 'import sys, monitor,os; print(sys.version.split()[0]); assert os.path.realpath(monitor.__file__)==os.path.join(os.getcwd(),"monitor/__init__.py")'
+echo '--- dual'
+"$py" -E -s -B -u -m docs.runbooks.acceptance_20261215.dual
+sha256sum --quiet -c SHA256SUMS
+echo "ISOLATED_DUAL_OK"

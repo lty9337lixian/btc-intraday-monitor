@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "detail_version": "btc-review-5s-v1",
+  "card_version": "btc-review-1m-v1",
+  "status": "local_only",
+  "server_version": "5A",
+  "live_trading": false,
+  "checks": {
+    "tests": 234,
+    "detail_tests": 33,
+    "geometry": {
+      "grids": 80,
+      "cells": 554112
+    },
+    "javascript_syntax": true,
+    "manifest_sha256": "53cd0aa8075505ca931f0f44bbca41794a01a5b9a49614dacb41a87939d70e39",
+    "offline_sample_test_sha256": "4b26ad880c90e2ffbfe82f0ef5ae0075defd4d0a09b6dfe3db1596273f3febb4"
+  },
+  "independent": {
+    "first": [
+      "context_after_commit",
+      "backlog",
+      "previous_minute_deadline",
+      "settlement_at_end",
+      "decimal_abs"
+    ],
+    "second": [
+      "clock_rollback_prefix"
+    ],
+    "final": "passed",
+    "tests": 234,
+    "open_blockers": []
+  },
+  "evidence_notes": [
+    "Pre-5A and peak reference OHLC reconstructed from archived trades. Original 4.5 official comparison checked separately for the old three minutes.",
+    "field01 before final small clock rollback fix. field02 on final code. Both re-read on final code. No trial entered production.",
+    "The 5B status, trial and UI checks are separate from the server running only 5A."
+  ],
+  "offline": {
+    "trial": [
+      {
+        "count": 3686,
+        "skips": 0,
+        "grade": "matched",
+        "elapsed_ms": 8.34,
+        "peak": 7,
+        "market": "spot",
+        "end": 1797218580000
+      },
+      {
+        "count": 2918,
+        "skips": 0,
+        "grade": "matched",
+        "elapsed_ms": 6.55,
+        "peak": 7,
+        "market": "perp",
+        "end": 1797218580000
+      },
+      {
+        "count": 2504,
+        "skips": 0,
+        "grade": "matched",
+        "elapsed_ms": 5.67,
+        "peak": 5,
+        "market": "spot",
+        "end": 1797218640000
+      },
+      {
+        "count": 4582,
+        "skips": 0,
+        "grade": "matched",
+        "elapsed_ms": 13.69,
+        "peak": 11,
+        "market": "perp",
+        "end": 1797218640000
+      },
+      {
+        "count": 3291,
+        "skips": 0,
+        "grade": "matched",
+        "elapsed_ms": 7.68,
+        "peak": 1,
+        "market": "spot",
+        "end": 1797218700000
+      },
+      {
+        "count": 4628,
+        "skips": 0,
+        "grade": "matched",
+        "elapsed_ms": 10.44,
+        "peak": 3,
+        "market": "perp",
+        "end": 1797218700000,
+        "peak_net": "4505743.3743",
+        "max_fill": "3277473.000",
+        "later_net": "-3279355.0669",
+        "later_max": "96118.4796",
+        "lost_190": {
+          "count": 4438,
+          "skips": 190,
+          "grade": "different",
+          "elapsed_ms": 0.01,
+          "peak": null
+        }
+      }
+    ],
+    "field": [
+      {
+        "end": 1797226320000,
+        "peak": null,
+        "book_seconds": 0,
+        "sealed_images": 0,
+        "sha256": "b22df19698da4d585366241c755a308d2923cfd7cd9c9bb483f1f4f164e406fc"
+      },
+      {
+        "end": 1797226380000,
+        "peak": 10,
+        "book_seconds": 60,
+        "sealed_images": 11,
+        "sha256": "9db0679390ddc3b67da9174fa40627432ffc51fbb421ecff75c780c4d98a7a4d",
+        "perp": 2152,
+        "spot": 2364
+      },
+      {
+        "end": 1797226440000,
+        "peak": 3,
+        "book_seconds": 60,
+        "sealed_images": 12,
+        "sha256": "bbe61ca32c60cb0647e8d2dc71ea822375374d1725a3652ad748af843e281b29",
+        "perp": 2803,
+        "spot": 2613
+      }
+    ],
+    "peaks": [
+      {
+        "count": 17339,
+        "skips": 0,
+        "grade": "matched",
+        "elapsed_ms": 38.21,
+        "peak": 4,
+        "market": "spot",
+        "end": 1797202980000
+      },
+      {
+        "count": 50450,
+        "skips": 3,
+        "grade": "jump_equal",
+        "elapsed_ms": 0.01,
+        "peak": null,
+        "market": "perp",
+        "end": 1797004440000
+      }
+    ]
+  },
+  "trials": [
+    {
+      "path": "field01",
+      "checks": {
+        "record": "ok",
+        "trades": "ok",
+        "review": "ok"
+      },
+      "minutes": [
+        {
+          "start": "2026-12-14T14:03:00.000+08:00",
+          "peak_index": null,
+          "book": 0,
+          "frames": 0,
+          "archive_ms": 0.89,
+          "archive_frames": 0,
+          "proof": false,
+          "visible_ms": 15003,
+          "digest": "ca2f75e1e301a062e4973f37dbeb535166c0ae272dbf1a5e3233a5dbc6578573",
+          "spot": {
+            "grade": "unknown",
+            "reason": "startup",
+            "count": null,
+            "skipped": null,
+            "differences": null
+          },
+          "perp": {
+            "grade": "unknown",
+            "reason": "startup",
+            "count": null,
+            "skipped": null,
+            "differences": null
+          }
+        },
+        {
+          "start": "2026-12-14T14:04:00.000+08:00",
+          "peak_index": null,
+          "book": 60,
+          "frames": 11,
+          "archive_ms": 409.3,
+          "archive_frames": 11,
+          "proof": true,
+          "visible_ms": 15004,
+          "digest": "47270c01809b37c34b4e2f200d9ee2cf377bf7cc42a3d7c25f7fe2e658c0debe",
+          "spot": {
+            "grade": "verified",
+            "reason": "matched",
+            "count": 1646,
+            "skipped": 0,
+            "differences": [
+              "0",
+              "0E-8",
+              "0E-8",
+              "0E-8",
+              "0E-8"
+            ]
+          },
+          "perp": {
+            "grade": "aggregate",
+            "reason": "jump_equal",
+            "count": 3062,
+            "skipped": 1,
+            "differences": [
+              "0",
+              "0.00000",
+              "0.00000",
+              "0.000",
+              "0.000"
+            ]
+          }
+        },
+        {
+          "start": "2026-12-14T14:05:00.000+08:00",
+          "peak_index": 2,
+          "book": 60,
+          "frames": 12,
+          "archive_ms": 402,
+          "archive_frames": 12,
+          "proof": true,
+          "visible_ms": 15003,
+          "digest": "acd212638392ba12e7239c218a789f278f38fa0a17956293af8ef1cad2eec676",
+          "spot": {
+            "grade": "verified",
+            "reason": "matched",
+            "count": 1732,
+            "skipped": 0,
+            "differences": [
+              "0",
+              "0E-8",
+              "0E-8",
+              "0E-8",
+              "0E-8"
+            ]
+          },
+          "perp": {
+            "grade": "verified",
+            "reason": "matched",
+            "count": 3079,
+            "skipped": 0,
+            "differences": [
+              "0",
+              "0.00000",
+              "0.00000",
+              "0.000",
+              "0.000"
+            ],
+            "peak_amount": "1251884.1221",
+            "peak_largest": "349757.2215"
+          }
+        }
+      ],
+      "run": [
+        "2026-12-14T14:03:45.643+08:00",
+        "2026-12-14T14:06:49.794+08:00"
+      ],
+      "issues": [
+        [
+          "ticks_perp",
+          "id_gap:1",
+          1
+        ]
+      ],
+      "decisions": [
+        [
+          "btc-5m-v1",
+          1797228300000,
+          "quiet"
+        ]
+      ],
+      "seconds": [
+        185,
+        183
+      ],
+      "replay": {
+        "version": "btc-review-1m-v1",
+        "records": 3,
+        "mismatches": [],
+        "sha256": "21af790843a23980b9c5b300925d98cc7ce7d6d1dc801947458d63f3b03095d6"
+      }
+    },
+    {
+      "path": "field02",
+      "checks": {
+        "record": "ok",
+        "trades": "ok",
+        "review": "ok"
+      },
+      "minutes": [
+        {
+          "start": "2026-12-14T14:06:00.000+08:00",
+          "peak_index": null,
+          "book": 0,
+          "frames": 0,
+          "archive_ms": 0.73,
+          "archive_frames": 0,
+          "proof": false,
+          "visible_ms": 15003,
+          "digest": "1cd1240cfaa10bcbd3539ab0d2dc8e19c5933b28a5a4a8b8ae5599278aaf194a",
+          "spot": {
+            "grade": "unknown",
+            "reason": "startup",
+            "count": null,
+            "skipped": null,
+            "differences": null
+          },
+          "perp": {
+            "grade": "unknown",
+            "reason": "startup",
+            "count": null,
+            "skipped": null,
+            "differences": null
+          }
+        },
+        {
+          "start": "2026-12-14T14:07:00.000+08:00",
+          "peak_index": null,
+          "book": 0,
+          "frames": 0,
+          "archive_ms": 0.9,
+          "archive_frames": 0,
+          "proof": false,
+          "visible_ms": 15003,
+          "digest": "93589a6931d95794466e480621c88e20d13029804b786f0e618714d790871800",
+          "spot": {
+            "grade": "unknown",
+            "reason": "startup",
+            "count": null,
+            "skipped": null,
+            "differences": null
+          },
+          "perp": {
+            "grade": "unknown",
+            "reason": "startup",
+            "count": null,
+            "skipped": null,
+            "differences": null
+          }
+        },
+        {
+          "start": "2026-12-14T14:08:00.000+08:00",
+          "peak_index": null,
+          "book": 60,
+          "frames": 11,
+          "archive_ms": 378.13,
+          "archive_frames": 11,
+          "proof": true,
+          "visible_ms": 15005,
+          "digest": "f7a384bc711bd107ba887de95255046335b38d40aee71dd2c5c46cd3f6b17980",
+          "spot": {
+            "grade": "verified",
+            "reason": "matched",
+            "count": 2316,
+            "skipped": 0,
+            "differences": [
+              "0",
+              "0E-8",
+              "0E-8",
+              "0E-8",
+              "0E-8"
+            ]
+          },
+          "perp": {
+            "grade": "aggregate",
+            "reason": "jump_equal",
+            "count": 3836,
+            "skipped": 1,
+            "differences": [
+              "0",
+              "0.00000",
+              "0.00000",
+              "0.000",
+              "0.000"
+            ]
+          }
+        }
+      ],
+      "run": [
+        "2026-12-14T14:07:03.726+08:00",
+        "2026-12-14T14:09:41.833+08:00"
+      ],
+      "issues": [
+        [
+          "ticks_perp",
+          "id_gap:1",
+          1
+        ]
+      ],
+      "decisions": [],
+      "seconds": [
+        159,
+        156
+      ],
+      "replay": {
+        "version": "btc-review-1m-v1",
+        "records": 3,
+        "mismatches": [],
+        "sha256": "fb844f17f222d9866217b9e24306a9036395e9e96179b48cc6afeef852d00a20"
+      }
+    }
+  ],
+  "live_read_ms": [
+    [
+      1.6,
+      17.4,
+      34.4
+    ],
+    [
+      1.7,
+      2.6,
+      19.8
+    ]
+  ],
+  "browser": {
+    "viewport_widths": [
+      1265,
+      390
+    ],
+    "checked": [
+      "5s selection",
+      "archive heatmap",
+      "14:05:10.105 cached frame",
+      "legacy background gated until explicit later view",
+      "13:32:50 -> 13:33:15 return to latest"
+    ]
+  }
+}

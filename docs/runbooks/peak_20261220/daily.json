@@ -1,0 +1,164 @@
+{
+  "version": "btc-public-trade-crosscheck-v1",
+  "cache_sha256": "dcb16765310860abec3632f1e1d0e719863f571ef8079fade913845564ba5262",
+  "sources": [
+    {
+      "day": "14",
+      "rows": 5594366,
+      "sha256": "38bf2d3b0fb504abb8a48d12cd4737189c5ebbb492693c9c28b49a8bef3d7c09"
+    },
+    {
+      "day": "15",
+      "rows": 8217661,
+      "sha256": "10ab6cf5fb9c1e3b4f0bc32272115ffa4a4efa1cd5fa91f0f1792af9cd665642"
+    },
+    {
+      "day": "16",
+      "rows": 8114335,
+      "sha256": "38bc00ffa3beed31055050d1d49770986ddb42cc2835ae77eef2a701b6cb2f21"
+    },
+    {
+      "day": "17",
+      "rows": 6806019,
+      "sha256": "5de662c838bf77b9f9d63f8f83a2f3055ae81ee92748b23c09b8d37714cdd578"
+    },
+    {
+      "day": "18",
+      "rows": 6713587,
+      "sha256": "c35629321a204248a38ccdd69a63b3fa92bcb44e7ec5ca0b6ee949af7f5c645f"
+    }
+  ],
+  "original_manifest": "1c6541c6b8db29a0cc4fde85bfaa5805a4d4e3d505648c84ba47f8154b9eacdb",
+  "start": 1797227520000,
+  "stop": 1797638340000,
+  "comparable": {
+    "minutes": 6847,
+    "trades": 34188288,
+    "with_skips": 2137,
+    "peak_minutes": 569,
+    "peak_with_skips": 334,
+    "peak_trades": 9543560,
+    "first_published_peak_count": 9542985,
+    "daily_peak_minutes": 570,
+    "daily_peak_with_skips": 334,
+    "daily_peak_trades": 9553610,
+    "outside_anchor_grid": 1906,
+    "peak_outside": 58
+  },
+  "first_states": {
+    "matched": 4669,
+    "different": 66,
+    "jump_equal": 2110,
+    "unavailable": 2
+  },
+  "boundaries": {
+    "sum_with_boundaries": 3262,
+    "duplicated": 7,
+    "unseen_ids": 3255
+  },
+  "first_states_for_peak_with_later_skips": {
+    "jump_equal": 320,
+    "different": 14
+  },
+  "reclassified": [
+    {
+      "start": 1797376920000,
+      "first_count": 9838,
+      "daily_count": 10050,
+      "skipped": 0
+    }
+  ],
+  "daily_gap_ranges": 3209,
+  "largest_by_trades": {
+    "start": 1797337980000,
+    "count": 86612,
+    "skipped": 2,
+    "first": 8524162291,
+    "last": 8524248904
+  },
+  "largest_by_skips": {
+    "start": 1797412680000,
+    "count": 84383,
+    "skipped": 96,
+    "first": 8530598605,
+    "last": 8530683083
+  },
+  "largest_outside": {
+    "start": 1797643740000,
+    "count": 79615,
+    "skipped": 242
+  },
+  "exact_trades": {
+    "day": "38bf2d3b0fb504abb8a48d12cd4737189c5ebbb492693c9c28b49a8bef3d7c09",
+    "source": "2052d6d053495b32bc897fd12c20cad30170e69e49ed78eaa46a2dda279d5c67",
+    "minutes": [
+      {
+        "start": 1797261420000,
+        "trades": 30536,
+        "anchors": [
+          8517583945,
+          8517614482
+        ],
+        "skipped": 0,
+        "shared_absent_ranges": [],
+        "fields_match": true,
+        "identity_sha256": "56ab9193aeab6bbc7e428b86e2618039a84cf2657b553dd6177265f7125286cf",
+        "original_state": "matched"
+      },
+      {
+        "start": 1797287580000,
+        "trades": 68674,
+        "anchors": [
+          8519144493,
+          8519213179
+        ],
+        "skipped": 11,
+        "shared_absent_ranges": [
+          [
+            8519164459,
+            8519164459
+          ],
+          [
+            8519164472,
+            8519164472
+          ],
+          [
+            8519164477,
+            8519164477
+          ],
+          [
+            8519164511,
+            8519164512
+          ],
+          [
+            8519164625,
+            8519164625
+          ],
+          [
+            8519164696,
+            8519164696
+          ],
+          [
+            8519164743,
+            8519164743
+          ],
+          [
+            8519169416,
+            8519169416
+          ],
+          [
+            8519194057,
+            8519194057
+          ],
+          [
+            8519204249,
+            8519204249
+          ]
+        ],
+        "fields_match": true,
+        "identity_sha256": "4616667cbc94140063743beaf8dcc49218fae11d5fc622ed9375712775f34182",
+        "original_state": "jump_equal"
+      }
+    ]
+  }
+}

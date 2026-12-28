@@ -1,0 +1,44 @@
+{
+  "rejected_sha256": "a0b332f68bd542cf5568f98f27e1a75a4eb1458f9d11528033e8919ec2cb38e6",
+  "rejected_rtt_ms": 1543,
+  "partial_excluded": true,
+  "source": "e6e4c9094bfb18e1b0dc7648bce761bc3c0eacc2ba2f415dd33f550bfd882501",
+  "observed": {
+    "version": "btc-shadow-depth-v2",
+    "mode": "adaptive",
+    "updates": 94,
+    "automatic": 0,
+    "requests": [],
+    "states": {},
+    "invalid": false,
+    "pressure_frames": 0,
+    "guard_frames": {
+      "bootstrap": 2,
+      "closing": 10
+    },
+    "denied": {},
+    "start": 1797762424000,
+    "stop": 1797762446000,
+    "seconds": 22,
+    "samples": {
+      "both": 22,
+      "loss": 0,
+      "gain": 0,
+      "neither": 0,
+      "absent": 0
+    },
+    "bootstrap_ms": 449,
+    "clocks": [
+      {
+        "rtt_ms": 1033,
+        "bound_ms": 835
+      },
+      {
+        "rtt_ms": 974,
+        "bound_ms": 783
+      }
+    ],
+    "cpu_ms": 911,
+    "rss_native": 56639488
+  }
+}

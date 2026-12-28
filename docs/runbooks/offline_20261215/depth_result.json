@@ -1,0 +1,228 @@
+{
+  "version": "btc-depth-lead-v1",
+  "segments": 15,
+  "events": 6187,
+  "below_10bp": 5,
+  "fixed_signals": 5,
+  "adaptive_signals": 5,
+  "rows": [
+    {
+      "cohort": "phase45/trial01",
+      "sha256": "5bfdd3f63d6657ea421e27fd67bd425d55407eb8d61140381ad0b3a1b46f55dd",
+      "name": "1797218117668-9e4182275b76.ndjson.gz",
+      "updates": 978,
+      "starts_below": false,
+      "below_10bp": [],
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "phase45/trial02",
+      "sha256": "bccbc5cfcbf0d584d20f2d05a0ec52cf1da7bbc3fc6149976b3d96ccca99e4b4",
+      "name": "1797218500222-0138e5ebf481.ndjson.gz",
+      "updates": 827,
+      "starts_below": false,
+      "below_10bp": [],
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "phase45/trial03",
+      "sha256": "83b50d9ef8c78a2df9ba40c431dd2b170001257e929411833df10ce6a2e37926",
+      "name": "1797218722854-fbdaccd69527.ndjson.gz",
+      "updates": 274,
+      "starts_below": false,
+      "below_10bp": [],
+      "fixed": [
+        {
+          "at": 1797218790670,
+          "next_observed_loss_ms": null,
+          "state": "censored"
+        }
+      ],
+      "adaptive": [
+        {
+          "at": 1797218790670,
+          "next_observed_loss_ms": null,
+          "state": "censored"
+        }
+      ]
+    },
+    {
+      "cohort": "phase45/trial03",
+      "sha256": "7d4db79c2f718b2486e0f21668cf6931b1ca89641d4ba0b692f01f63223a85d5",
+      "name": "1797218791914-fbdaccd69527.ndjson.gz",
+      "updates": 229,
+      "starts_below": false,
+      "below_10bp": [
+        1797218831805
+      ],
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "phase5a/field01",
+      "sha256": "01708151b53975f06e64c997d76baf5fa60c3f41e34cb1e908ec01f30adc8b83",
+      "name": "1797225689869-c4a0686001e0.ndjson.gz",
+      "updates": 798,
+      "starts_below": false,
+      "below_10bp": [],
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "phase5a/field02",
+      "sha256": "cd52fd678699c343222efcf5ac4aab45bf991d05c092783e79120138ba565bdb",
+      "name": "1797225888057-4c4e96bace7e.ndjson.gz",
+      "updates": 887,
+      "starts_below": false,
+      "below_10bp": [],
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "phase5a/field03",
+      "sha256": "082daba6dfdef5445195ad7cf9a3889e9b0a70c48ee4da4c72f42e462de690bd",
+      "name": "1797226278960-4d8d7498cde3.ndjson.gz",
+      "updates": 595,
+      "starts_below": false,
+      "below_10bp": [],
+      "fixed": [
+        {
+          "at": 1797226424762,
+          "next_observed_loss_ms": null,
+          "state": "no_loss_in_2s"
+        }
+      ],
+      "adaptive": [
+        {
+          "at": 1797226424762,
+          "next_observed_loss_ms": null,
+          "state": "no_loss_in_2s"
+        }
+      ]
+    },
+    {
+      "cohort": "phase5a/field03",
+      "sha256": "f7c9f872b57ba543decb6350fc060d76fdd0c837dcff747bc399cc29c7ec7192",
+      "name": "1797226429014-4d8d7498cde3.ndjson.gz",
+      "updates": 121,
+      "starts_below": false,
+      "below_10bp": [],
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "phase5b/field01",
+      "sha256": "c2f5676339d19d3f4661db25f3414181d62f1f4c0f266144e2ef7e6ccc7a1b9d",
+      "name": "1797228227098-8cb48a187095.ndjson.gz",
+      "updates": 291,
+      "starts_below": false,
+      "below_10bp": [],
+      "fixed": [
+        {
+          "at": 1797228297416,
+          "next_observed_loss_ms": null,
+          "state": "no_loss_in_2s"
+        }
+      ],
+      "adaptive": [
+        {
+          "at": 1797228297416,
+          "next_observed_loss_ms": null,
+          "state": "no_loss_in_2s"
+        }
+      ]
+    },
+    {
+      "cohort": "phase5b/field01",
+      "sha256": "ffc20b0be76e883687703770dea4e482e6dc1f5b93932165645894f69945b944",
+      "name": "1797228300428-8cb48a187095.ndjson.gz",
+      "updates": 434,
+      "starts_below": false,
+      "below_10bp": [],
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "phase5b/field02",
+      "sha256": "b749bf6eaba2262785b84a934d26dc8847b4df7f6207b7fee7c65a5b86ecbbe1",
+      "name": "1797228425242-555d9b5b1791.ndjson.gz",
+      "updates": 439,
+      "starts_below": false,
+      "below_10bp": [],
+      "fixed": [
+        {
+          "at": 1797228532629,
+          "next_observed_loss_ms": null,
+          "state": "no_loss_in_2s"
+        }
+      ],
+      "adaptive": [
+        {
+          "at": 1797228532629,
+          "next_observed_loss_ms": null,
+          "state": "no_loss_in_2s"
+        }
+      ]
+    },
+    {
+      "cohort": "phase5b/field02",
+      "sha256": "855e7200769bf1738611f062d011af7a7e78617dde0dff0d7f5801c06bf9e5ab",
+      "name": "1797228535896-555d9b5b1791.ndjson.gz",
+      "updates": 182,
+      "starts_below": false,
+      "below_10bp": [],
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "peak_0633",
+      "sha256": "44b438e5c17c3c06daf809a3b9f1afc65ec52343e94f8ad13a65be66b1141593",
+      "name": "1797287613068-07e9b7a8c13b.ndjson.gz",
+      "updates": 4,
+      "starts_below": false,
+      "below_10bp": [],
+      "fixed": [],
+      "adaptive": []
+    },
+    {
+      "cohort": "peak_0633",
+      "sha256": "ece2e92dc681c5f42f5e3a8e4c09eb5bb838dfb0197b3090c385431446043553",
+      "name": "1797287618764-1cc63cf88820.ndjson.gz",
+      "updates": 47,
+      "starts_below": false,
+      "below_10bp": [
+        1797287628403,
+        1797287629358
+      ],
+      "fixed": [
+        {
+          "at": 1797287627005,
+          "next_observed_loss_ms": 1398,
+          "state": "within_2s"
+        }
+      ],
+      "adaptive": [
+        {
+          "at": 1797287626287,
+          "next_observed_loss_ms": 2116,
+          "state": "no_loss_in_2s"
+        }
+      ]
+    },
+    {
+      "cohort": "peak_0633",
+      "sha256": "a4475f4eb40000439b4fc7b1d139ebe53495500beb4431abd8ed9667cbe69875",
+      "name": "1797287638934-d843a60db66a.ndjson.gz",
+      "updates": 81,
+      "starts_below": false,
+      "below_10bp": [
+        1797287646157,
+        1797287657244
+      ],
+      "fixed": [],
+      "adaptive": []
+    }
+  ]
+}

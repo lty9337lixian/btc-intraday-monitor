@@ -1,0 +1,361 @@
+{
+  "first_window": {
+    "now": "2026-12-13T15:26:23+08:00",
+    "start": "2026-12-13T15:11:21+08:00",
+    "elapsed": 902.407,
+    "free_gib": 24.221298217773438,
+    "free_bytes": 26007420928,
+    "raw": 3235865,
+    "raw_mib": 3.08596134185791,
+    "db": 5856760,
+    "rate_mib_per_day": 295.46209186821847,
+    "days3": 10.397272897432028,
+    "days8": 27.726061059818743,
+    "cap": {
+      "state": "ok",
+      "bytes": 3224668,
+      "cap": 3221225472
+    },
+    "feed_state": {
+      "spot_rest": "ok",
+      "perp_rest": "ok",
+      "clock": "ok",
+      "oi": "ok",
+      "archive": "ok",
+      "run": "active",
+      "spot": "ok",
+      "book": "ok",
+      "perp": "ok",
+      "mark": "ok"
+    },
+    "intervals": [
+      903,
+      900,
+      1797145881000,
+      1797146783000
+    ],
+    "closed_segments": [
+      2,
+      1773952
+    ],
+    "bar_counts": [
+      [
+        "perp",
+        "rest",
+        8670
+      ],
+      [
+        "perp",
+        "ws",
+        3
+      ],
+      [
+        "spot",
+        "rest",
+        290
+      ],
+      [
+        "spot",
+        "ws",
+        3
+      ]
+    ],
+    "alerts": 0,
+    "issues": [
+      [
+        "book",
+        "Gap:refresh_coverage",
+        1
+      ]
+    ],
+    "observations": [
+      [
+        "2026-12-13T15:25:00+08:00",
+        "cooldown",
+        "2026-12-13T16:00:00+08:00",
+        0.2029338281945528,
+        0.09780569641877107,
+        0.27994285915562156,
+        60,
+        0.24407652034390354
+      ],
+      [
+        "2026-12-13T15:20:00+08:00",
+        "cooldown",
+        "2026-12-13T16:00:00+08:00",
+        0.3018787370901788,
+        0.1252899690828764,
+        0.27994285915562156,
+        59,
+        null
+      ],
+      [
+        "2026-12-13T15:15:00+08:00",
+        "cooldown",
+        "2026-12-13T16:00:00+08:00",
+        0.004492025343849636,
+        -0.16318643421070686,
+        0.27994285915562156,
+        59,
+        null
+      ]
+    ],
+    "missing_seconds": [
+      [
+        "2026-12-13T15:19:16+08:00",
+        "sync"
+      ],
+      [
+        "2026-12-13T15:14:29+08:00",
+        "clock"
+      ],
+      [
+        "2026-12-13T15:11:21+08:00",
+        "clock"
+      ]
+    ],
+    "paper_labels": 0,
+    "summary_fields": [
+      "bid",
+      "ask",
+      "mid",
+      "spread",
+      "coverage",
+      "u",
+      "generation",
+      "exchange",
+      "received",
+      "bid5",
+      "ask5",
+      "i5",
+      "bid10",
+      "ask10",
+      "i10",
+      "sampled"
+    ]
+  },
+  "cutover": {
+    "time_pre": 1797147029885,
+    "time_post": 1797147035166,
+    "before": {
+      "now": 1797147029885,
+      "db_inode": 655419,
+      "free": 26006347776,
+      "tables": {
+        "seconds": [
+          1149,
+          "ef3087be558c7546f98ee473a6a35a0ff093bc3fd7b1c095245f3796399ec88b"
+        ],
+        "bars": [
+          8968,
+          "bd577fc3d198d185edfc98eeae2d28fc50399d663db353d204d0ab64812eeebe"
+        ],
+        "decisions": [
+          4,
+          "3ea1b7044be721eab80e09d87fb6918a026d5238bc78d4654eddf4e5353ec025"
+        ],
+        "issues": [
+          1,
+          "3d3196662c0b222ed8a2d3becc7b45f036422bf6a82bf625434ac1debd5ac32a"
+        ],
+        "labels": [
+          0,
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "outbox": [
+          0,
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "files": [
+          2,
+          "a529ecd9eb61aee1f3b1256bbae7ebc4f894e0a8f85a43a818643f5921020aeb"
+        ]
+      },
+      "files": {
+        "1797145881599-0f083dcbe311.ndjson.gz": [
+          631562,
+          "ca12e3d3e866d9ae6289116699110e2d135d891891e5c79ef658fb97262aa7bf"
+        ],
+        "1797146356515-d18008e620a8.ndjson.gz": [
+          2201746,
+          "2fc83ec2e4525d13d60c714297f2aadb775c1664e7d77db24dc5f2c5d6c9c93b"
+        ],
+        "1797146069519-3b99744d8c15.ndjson.gz": [
+          1142390,
+          "d2658753d217506b47d60b1464db99d6ca0f855a6417165718203133e6f3950f"
+        ]
+      },
+      "counts": {
+        "seconds": 1149,
+        "bars": 8968,
+        "decisions": 4,
+        "issues": 1,
+        "labels": 0,
+        "outbox": 0,
+        "files": 2
+      },
+      "disk_bytes": 3975698,
+      "archives": 3,
+      "latest": [
+        1797147000000,
+        "cooldown",
+        1797148800000
+      ],
+      "valid_seconds": [
+        1146,
+        1149,
+        1797147029000
+      ],
+      "archive": {
+        "state": "ok",
+        "bytes": 3975698,
+        "cap": 3221225472
+      },
+      "run": {
+        "state": "active",
+        "start": 1797146069037,
+        "end": null,
+        "next": 1797147300000,
+        "continuous": true
+      },
+      "states": {
+        "spot_rest": "ok",
+        "perp_rest": "ok",
+        "clock": "ok",
+        "oi": "ok",
+        "book": "ok",
+        "archive": "ok",
+        "run": "active",
+        "perp": "ok",
+        "spot": "ok",
+        "mark": "ok"
+      },
+      "integrity": "ok"
+    },
+    "after": {
+      "now": 1797147035166,
+      "db_inode": 655419,
+      "free": 26010247168,
+      "tables": {
+        "seconds": [
+          1149,
+          "ef3087be558c7546f98ee473a6a35a0ff093bc3fd7b1c095245f3796399ec88b"
+        ],
+        "bars": [
+          8968,
+          "bd577fc3d198d185edfc98eeae2d28fc50399d663db353d204d0ab64812eeebe"
+        ],
+        "decisions": [
+          4,
+          "3ea1b7044be721eab80e09d87fb6918a026d5238bc78d4654eddf4e5353ec025"
+        ],
+        "issues": [
+          1,
+          "3d3196662c0b222ed8a2d3becc7b45f036422bf6a82bf625434ac1debd5ac32a"
+        ],
+        "labels": [
+          0,
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "outbox": [
+          0,
+          "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        ],
+        "files": [
+          2,
+          "a529ecd9eb61aee1f3b1256bbae7ebc4f894e0a8f85a43a818643f5921020aeb"
+        ]
+      },
+      "files": {
+        "1797145881599-0f083dcbe311.ndjson.gz": [
+          631562,
+          "ca12e3d3e866d9ae6289116699110e2d135d891891e5c79ef658fb97262aa7bf"
+        ],
+        "1797146356515-d18008e620a8.ndjson.gz": [
+          2201746,
+          "2fc83ec2e4525d13d60c714297f2aadb775c1664e7d77db24dc5f2c5d6c9c93b"
+        ],
+        "1797146069519-3b99744d8c15.ndjson.gz": [
+          1142390,
+          "d2658753d217506b47d60b1464db99d6ca0f855a6417165718203133e6f3950f"
+        ]
+      },
+      "old_content_unchanged": true,
+      "counts": {
+        "seconds": 1155,
+        "bars": 8968,
+        "decisions": 4,
+        "issues": 1,
+        "labels": 0,
+        "outbox": 0,
+        "files": 3
+      },
+      "disk_bytes": 3981998,
+      "archives": 4,
+      "latest": [
+        1797147000000,
+        "cooldown",
+        1797148800000
+      ],
+      "valid_seconds": [
+        1151,
+        1155,
+        1797147035000
+      ],
+      "archive": {
+        "state": "ok",
+        "bytes": 3981998,
+        "cap": 8589934592
+      },
+      "run": {
+        "state": "active",
+        "start": 1797147030350,
+        "end": null,
+        "next": 1797147300000,
+        "continuous": true
+      },
+      "states": {
+        "archive": "ok",
+        "run": "active",
+        "oi": "ok",
+        "clock": "ok",
+        "spot_rest": "ok",
+        "spot": "ok",
+        "perp_rest": "ok",
+        "perp": "ok",
+        "book": "ok",
+        "mark": "ok"
+      },
+      "integrity": "ok"
+    },
+    "release": "20261213T072914Z-cap8",
+    "published_manifest_sha": "9e054b001f4b557dd28e3bdd5cd2366ed5c4422762cd4667bb1a3d54f13c8516",
+    "checks": [
+      "/opt/btc-intraday-monitor/releases/20261213T072914Z-cap8",
+      "/opt/btc-intraday-monitor/releases/20261213T072914Z-cap8",
+      "isolated BTC release",
+      "SHA256SUMS: OK",
+      "MainPID=3966234",
+      "NRestarts=0",
+      "Id=btc-intraday.service",
+      "ActiveState=active",
+      "ActiveEnterTimestamp=Sun 2026-12-13 15:30:30 CST",
+      "",
+      "MainPID=3650352",
+      "NRestarts=0",
+      "Id=theclues-paper.service",
+      "ActiveState=active",
+      "ActiveEnterTimestamp=Thu 2026-12-10 06:00:33 CST",
+      "",
+      "MainPID=3650353",
+      "NRestarts=0",
+      "Id=theclues-comparison-paper.service",
+      "ActiveState=active",
+      "ActiveEnterTimestamp=Thu 2026-12-10 06:00:33 CST",
+      "enabled",
+      "RETENTION_AND_GROWTH_OK",
+      "2026-12-13T07:30:35Z",
+      ""
+    ]
+  }
+}

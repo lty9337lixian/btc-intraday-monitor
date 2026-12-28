@@ -1,0 +1,216 @@
+{
+  "server": {
+    "observed": "2026-12-15T09:16:53+08:00",
+    "release": "20261214T054740Z-minute5a",
+    "sha256": "ea0d840d8295be0370e49ce20f7039b5bb78c8346cc0e90117ecf789f37d051c",
+    "verified": true,
+    "active": true,
+    "live": true,
+    "pid": 4061279,
+    "restarts": 0,
+    "started": "2026-12-14T13:51:25+08:00",
+    "clock": true,
+    "primed": true,
+    "spot": true,
+    "perp": true,
+    "book": true,
+    "oi": true,
+    "mark": true,
+    "free": 24458952704,
+    "memory_current": 234225664,
+    "memory_peak": 235393024,
+    "memory_max": 335544320,
+    "all_cards_including_handoff": 1165,
+    "visible_including_handoff": 1165,
+    "last_end": 1797297360000
+  },
+  "frozen": {
+    "start": 1797227520000,
+    "stop": 1797296400000,
+    "observed": 1797296754543,
+    "cards": 1148,
+    "expected": 1148,
+    "runs": 1,
+    "max_visible_ms": 15042,
+    "grades": {
+      "spot": {
+        "matched": 1148
+      },
+      "perp": {
+        "matched": 843,
+        "different": 8,
+        "jump_equal": 297
+      }
+    },
+    "counts": {
+      "spot": 4433314,
+      "perp": 4579968
+    },
+    "bands": {
+      "all": {
+        "minutes": 1148,
+        "trades": 843,
+        "book": 1043,
+        "both": 775,
+        "good_seconds": 68371,
+        "book_bins": 13573,
+        "joint_bins": 9997
+      },
+      "peak": {
+        "minutes": 55,
+        "trades": 26,
+        "book": 22,
+        "both": 11,
+        "good_seconds": 3049,
+        "book_bins": 570,
+        "joint_bins": 272
+      },
+      "other": {
+        "minutes": 1093,
+        "trades": 817,
+        "book": 1021,
+        "both": 764,
+        "good_seconds": 65322,
+        "book_bins": 13003,
+        "joint_bins": 9725
+      },
+      "top5pct_abs_net": {
+        "minutes": 58,
+        "trades": 32,
+        "book": 30,
+        "both": 18,
+        "good_seconds": 3290,
+        "book_bins": 624,
+        "joint_bins": 355
+      }
+    },
+    "top_cut": 7318642.9128,
+    "issues": {
+      "Gap:crossed_boundary": 19,
+      "Gap:refresh_coverage": 70
+    },
+    "decisions": {
+      "cooldown": 22,
+      "quiet": 206,
+      "same": 2
+    },
+    "expected_decisions": 230,
+    "footprint": {
+      "review": 23605248,
+      "trades": 214331392,
+      "record": 82017904
+    },
+    "raw": {
+      "state": "ok",
+      "bytes": 872985239,
+      "cap": 8589934592
+    },
+    "free": 24465489920,
+    "excluded_at_check": {
+      "spot": 0,
+      "perp": 395
+    }
+  },
+  "latest": {
+    "spot": {
+      "matched": 1148,
+      "total": 4433314,
+      "skipped": 0,
+      "missing": 0,
+      "extra": 0,
+      "any_delta": 0,
+      "changed_digest": 0,
+      "official_count_change": 0,
+      "checked_minutes": 1148
+    },
+    "perp": {
+      "matched": 848,
+      "total": 4580234,
+      "skipped": 392,
+      "missing": 0,
+      "extra": 0,
+      "any_delta": 0,
+      "changed_digest": 0,
+      "official_count_change": 266,
+      "different to matched": 5,
+      "jump_equal": 300,
+      "different to jump_equal": 3,
+      "checked_minutes": 1148
+    },
+    "both_usable": 230,
+    "book60_valid": 218,
+    "observed": 1797297335107
+  },
+  "depth": {
+    "reasons": {
+      "coverage": 389,
+      "sync": 120
+    },
+    "runs": 100,
+    "lengths": {
+      "2": 20,
+      "4": 3,
+      "1": 45,
+      "32": 1,
+      "5": 3,
+      "3": 13,
+      "13": 1,
+      "6": 1,
+      "38": 1,
+      "19": 1,
+      "8": 2,
+      "7": 1,
+      "14": 1,
+      "22": 1,
+      "9": 3,
+      "23": 1,
+      "11": 1,
+      "10": 1
+    },
+    "max_streak": 38,
+    "boundary_count_ge5": 19,
+    "seconds_in_streaks_ge5": 253,
+    "after": {
+      "('sync', False)": 37,
+      "('ok', True)": 43,
+      "('ok', False)": 20
+    },
+    "short_same_book": 54,
+    "before_12to15": 28,
+    "before_ge15": 10
+  },
+  "projection": {
+    "record": {
+      "base_time": "2026-12-14T13:55:21+08:00",
+      "base_bytes": 48442872,
+      "bytes": 82017904,
+      "mib_day": 40.07,
+      "days_to_cap": null,
+      "gib_if_120d": 4.7
+    },
+    "trades": {
+      "base_time": "2026-12-14T13:55:21+08:00",
+      "base_bytes": 106029056,
+      "bytes": 214331392,
+      "mib_day": 129.27,
+      "days_to_cap": 30.1,
+      "gib_if_120d": 15.15
+    },
+    "review": {
+      "base_time": "2026-12-14T13:55:21+08:00",
+      "base_bytes": 655360,
+      "bytes": 23605248,
+      "mib_day": 27.39,
+      "days_to_cap": 36.56,
+      "gib_if_120d": 3.21
+    },
+    "raw": {
+      "base_time": "2026-12-14T13:50:12+08:00",
+      "base_bytes": 404414750,
+      "bytes": 872985239,
+      "mib_day": 556.79,
+      "days_to_cap": 13.22,
+      "gib_if_120d": 65.25
+    }
+  }
+}

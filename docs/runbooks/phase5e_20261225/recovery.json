@@ -1,0 +1,542 @@
+{
+  "scope": "isolated WALS on copies",
+  "started": 1798155627,
+  "captures": [
+    {
+      "name": "field01",
+      "source": "31538f362b4c04fc474b46857fa81b7081a3d2f234322204ba3c10d363919452",
+      "source_unchanged": true,
+      "concurrent_commit": true,
+      "later_appended": {
+        "files": 1,
+        "seconds": 110,
+        "cards": 1,
+        "evidence": 4,
+        "blocks": 186
+      },
+      "generations": [
+        {
+          "anchor": "2c9cf662a3a32674451a23a9913dd6f41b101cbca847b7f7fd1346d5feee8c44",
+          "previous": null,
+          "total": 5141724,
+          "new_bytes": 5141724,
+          "reused_bytes": 0,
+          "registered": 1,
+          "views": {
+            "review.sqlite": {
+              "view_begin_ms": 1798155628009,
+              "view_end_ms": 1798155628009,
+              "elapsed_ms": 1,
+              "pages": 17,
+              "bytes": 69632
+            },
+            "record.sqlite": {
+              "view_begin_ms": 1798155628010,
+              "view_end_ms": 1798155628022,
+              "elapsed_ms": 12,
+              "pages": 1049,
+              "bytes": 4296704
+            },
+            "trades.sqlite": {
+              "view_begin_ms": 1798155628023,
+              "view_end_ms": 1798155628024,
+              "elapsed_ms": 1,
+              "pages": 59,
+              "bytes": 241664
+            }
+          },
+          "report": {
+            "grade": "partial",
+            "window": {
+              "start": 1797228240000,
+              "stop": 1797228300000,
+              "minutes": 1,
+              "proof_type": {
+                "spot": {
+                  "legacy": 1,
+                  "nine_equal": 1
+                },
+                "perp": {
+                  "legacy": 1,
+                  "nine_equal": 1
+                }
+              },
+              "tape_proofs": {
+                "spot": {
+                  "matched": 1
+                },
+                "perp": {
+                  "jump_equal": 1
+                }
+              },
+              "reconstructed_minutes": [],
+              "replayed_with_any_grade": [
+                1797228300000
+              ],
+              "missing_or_late": {},
+              "valid_seconds": 60,
+              "decisions": {
+                "points": 1,
+                "gaps": 0,
+                "labels": 0,
+                "legacy": 1
+              },
+              "card_run_count": 1
+            },
+            "watermarks": {
+              "runs": [
+                [
+                  1,
+                  1797228225643,
+                  null
+                ]
+              ],
+              "last_second": 1797228299000,
+              "last_decision": 1797228300000,
+              "last_card": [
+                1797228300000,
+                1797228315004
+              ],
+              "blocks": {
+                "spot": {
+                  "sources": {
+                    "ws": 2821
+                  },
+                  "blocks": 81,
+                  "trades": 2821,
+                  "last_id": 7025420163,
+                  "last_ms": 1797228313899,
+                  "unpublished": 0
+                },
+                "perp": {
+                  "sources": {
+                    "ws": 5516
+                  },
+                  "blocks": 116,
+                  "trades": 5516,
+                  "last_id": 8515647449,
+                  "last_ms": 1797228313500,
+                  "unpublished": 0
+                }
+              },
+              "exclusions": {
+                "present": false
+              },
+              "holes": 1,
+              "last_published_blocks": {
+                "spot": [
+                  197,
+                  1797228313899,
+                  1797228314166
+                ],
+                "perp": [
+                  196,
+                  1797228313500,
+                  1797228313627
+                ]
+              },
+              "evidence": 24,
+              "previous_runs_without_stop": []
+            },
+            "segments": 1,
+            "updates": 291
+          }
+        },
+        {
+          "anchor": "c84441148ea74d650c86cfe9ed6d531fb9652a2dc117302e40291bbbe1f0589b",
+          "previous": "2c9cf662a3a32674451a23a9913dd6f41b101cbca847b7f7fd1346d5feee8c44",
+          "total": 5856062,
+          "new_bytes": 1390178,
+          "reused_bytes": 4465884,
+          "registered": 2,
+          "views": {
+            "review.sqlite": {
+              "view_begin_ms": 1798155628649,
+              "view_end_ms": 1798155628649,
+              "elapsed_ms": 1,
+              "pages": 17,
+              "bytes": 69632
+            },
+            "record.sqlite": {
+              "view_begin_ms": 1798155628650,
+              "view_end_ms": 1798155628661,
+              "elapsed_ms": 12,
+              "pages": 1049,
+              "bytes": 4296704
+            },
+            "trades.sqlite": {
+              "view_begin_ms": 1798155628662,
+              "view_end_ms": 1798155628663,
+              "elapsed_ms": 1,
+              "pages": 59,
+              "bytes": 241664
+            }
+          },
+          "report": {
+            "grade": "partial",
+            "window": {
+              "start": 1797228240000,
+              "stop": 1797228360000,
+              "minutes": 2,
+              "proof_type": {
+                "spot": {
+                  "legacy": 2,
+                  "nine_equal": 2
+                },
+                "perp": {
+                  "legacy": 2,
+                  "nine_equal": 2
+                }
+              },
+              "tape_proofs": {
+                "spot": {
+                  "matched": 2
+                },
+                "perp": {
+                  "jump_equal": 1,
+                  "matched": 1
+                }
+              },
+              "reconstructed_minutes": [
+                1797228360000
+              ],
+              "replayed_with_any_grade": [
+                1797228300000,
+                1797228360000
+              ],
+              "missing_or_late": {},
+              "valid_seconds": 120,
+              "decisions": {
+                "points": 1,
+                "gaps": 0,
+                "labels": 0,
+                "legacy": 1
+              },
+              "card_run_count": 1
+            },
+            "watermarks": {
+              "runs": [
+                [
+                  1,
+                  1797228225643,
+                  null
+                ]
+              ],
+              "last_second": 1797228409000,
+              "last_decision": 1797228300000,
+              "last_card": [
+                1797228360000,
+                1797228375003
+              ],
+              "blocks": {
+                "spot": {
+                  "sources": {
+                    "ws": 5478
+                  },
+                  "blocks": 151,
+                  "trades": 5478,
+                  "last_id": 7025422820,
+                  "last_ms": 1797228407594,
+                  "unpublished": 0
+                },
+                "perp": {
+                  "sources": {
+                    "ws": 9585
+                  },
+                  "blocks": 232,
+                  "trades": 9585,
+                  "last_id": 8515651518,
+                  "last_ms": 1797228409330,
+                  "unpublished": 0
+                }
+              },
+              "exclusions": {
+                "present": false
+              },
+              "holes": 1,
+              "last_published_blocks": {
+                "spot": [
+                  381,
+                  1797228407594,
+                  1797228408266
+                ],
+                "perp": [
+                  383,
+                  1797228409330,
+                  1797228409406
+                ]
+              },
+              "evidence": 28,
+              "previous_runs_without_stop": []
+            },
+            "segments": 2,
+            "updates": 725
+          }
+        }
+      ]
+    },
+    {
+      "name": "field02",
+      "source": "73cda02965a1ed5fd596abb3ec55751eccaee5b5782f47f7b49ab95d88405f03",
+      "source_unchanged": true,
+      "concurrent_commit": true,
+      "later_appended": {},
+      "generations": [
+        {
+          "anchor": "c462cd48f49e9a5531d82fea621266c3a0e3390c569749b72661e498ac9bf5cb",
+          "previous": null,
+          "total": 5771981,
+          "new_bytes": 5771981,
+          "reused_bytes": 0,
+          "registered": 2,
+          "views": {
+            "review.sqlite": {
+              "view_begin_ms": 1798155631574,
+              "view_end_ms": 1798155631574,
+              "elapsed_ms": 1,
+              "pages": 16,
+              "bytes": 65536
+            },
+            "record.sqlite": {
+              "view_begin_ms": 1798155631575,
+              "view_end_ms": 1798155631588,
+              "elapsed_ms": 13,
+              "pages": 1047,
+              "bytes": 4288512
+            },
+            "trades.sqlite": {
+              "view_begin_ms": 1798155631589,
+              "view_end_ms": 1798155631590,
+              "elapsed_ms": 1,
+              "pages": 60,
+              "bytes": 245760
+            }
+          },
+          "report": {
+            "grade": "partial",
+            "window": {
+              "start": 1797228480000,
+              "stop": 1797228540000,
+              "minutes": 1,
+              "proof_type": {
+                "spot": {
+                  "legacy": 1,
+                  "nine_equal": 1
+                },
+                "perp": {
+                  "legacy": 1,
+                  "nine_equal": 1
+                }
+              },
+              "tape_proofs": {
+                "spot": {
+                  "matched": 1
+                },
+                "perp": {
+                  "jump_equal": 1
+                }
+              },
+              "reconstructed_minutes": [],
+              "replayed_with_any_grade": [
+                1797228540000
+              ],
+              "missing_or_late": {},
+              "valid_seconds": 60,
+              "decisions": {
+                "points": 0,
+                "gaps": 0,
+                "labels": 0,
+                "legacy": 0
+              },
+              "card_run_count": 1
+            },
+            "watermarks": {
+              "runs": [
+                [
+                  1,
+                  1797228423726,
+                  null
+                ]
+              ],
+              "last_second": 1797228581000,
+              "last_decision": null,
+              "last_card": [
+                1797228540000,
+                1797228555005
+              ],
+              "blocks": {
+                "spot": {
+                  "sources": {
+                    "ws": 5612
+                  },
+                  "blocks": 150,
+                  "trades": 5612,
+                  "last_id": 7025429511,
+                  "last_ms": 1797228581028,
+                  "unpublished": 0
+                },
+                "perp": {
+                  "sources": {
+                    "ws": 10203
+                  },
+                  "blocks": 209,
+                  "trades": 10203,
+                  "last_id": 8515663608,
+                  "last_ms": 1797228581131,
+                  "unpublished": 0
+                }
+              },
+              "exclusions": {
+                "present": false
+              },
+              "holes": 1,
+              "last_published_blocks": {
+                "spot": [
+                  358,
+                  1797228581028,
+                  1797228581121
+                ],
+                "perp": [
+                  359,
+                  1797228581131,
+                  1797228581427
+                ]
+              },
+              "evidence": 36,
+              "previous_runs_without_stop": []
+            },
+            "segments": 2,
+            "updates": 621
+          }
+        },
+        {
+          "anchor": "d7ede80833bb3638c3fe50ceb89d6165144c9a92b69e078c58b57957867bc1a6",
+          "previous": "c462cd48f49e9a5531d82fea621266c3a0e3390c569749b72661e498ac9bf5cb",
+          "total": 5771981,
+          "new_bytes": 262144,
+          "reused_bytes": 5509837,
+          "registered": 2,
+          "views": {
+            "review.sqlite": {
+              "view_begin_ms": 1798155632556,
+              "view_end_ms": 1798155632557,
+              "elapsed_ms": 1,
+              "pages": 16,
+              "bytes": 65536
+            },
+            "record.sqlite": {
+              "view_begin_ms": 1798155632558,
+              "view_end_ms": 1798155632569,
+              "elapsed_ms": 12,
+              "pages": 1047,
+              "bytes": 4288512
+            },
+            "trades.sqlite": {
+              "view_begin_ms": 1798155632570,
+              "view_end_ms": 1798155632571,
+              "elapsed_ms": 1,
+              "pages": 60,
+              "bytes": 245760
+            }
+          },
+          "report": {
+            "grade": "partial",
+            "window": {
+              "start": 1797228480000,
+              "stop": 1797228540000,
+              "minutes": 1,
+              "proof_type": {
+                "spot": {
+                  "legacy": 1,
+                  "nine_equal": 1
+                },
+                "perp": {
+                  "legacy": 1,
+                  "nine_equal": 1
+                }
+              },
+              "tape_proofs": {
+                "spot": {
+                  "matched": 1
+                },
+                "perp": {
+                  "jump_equal": 1
+                }
+              },
+              "reconstructed_minutes": [],
+              "replayed_with_any_grade": [
+                1797228540000
+              ],
+              "missing_or_late": {},
+              "valid_seconds": 60,
+              "decisions": {
+                "points": 0,
+                "gaps": 0,
+                "labels": 0,
+                "legacy": 0
+              },
+              "card_run_count": 1
+            },
+            "watermarks": {
+              "runs": [
+                [
+                  1,
+                  1797228423726,
+                  null
+                ]
+              ],
+              "last_second": 1797228581000,
+              "last_decision": null,
+              "last_card": [
+                1797228540000,
+                1797228555005
+              ],
+              "blocks": {
+                "spot": {
+                  "sources": {
+                    "ws": 5612
+                  },
+                  "blocks": 150,
+                  "trades": 5612,
+                  "last_id": 7025429511,
+                  "last_ms": 1797228581028,
+                  "unpublished": 0
+                },
+                "perp": {
+                  "sources": {
+                    "ws": 10203
+                  },
+                  "blocks": 209,
+                  "trades": 10203,
+                  "last_id": 8515663608,
+                  "last_ms": 1797228581131,
+                  "unpublished": 0
+                }
+              },
+              "exclusions": {
+                "present": false
+              },
+              "holes": 1,
+              "last_published_blocks": {
+                "spot": [
+                  358,
+                  1797228581028,
+                  1797228581121
+                ],
+                "perp": [
+                  359,
+                  1797228581131,
+                  1797228581427
+                ]
+              },
+              "evidence": 36,
+              "previous_runs_without_stop": []
+            },
+            "segments": 2,
+            "updates": 621
+          }
+        }
+      ]
+    }
+  ]
+}

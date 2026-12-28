@@ -1,0 +1,23 @@
+{
+  "start": 1797144131815,
+  "stop": 1797144346825,
+  "budget_seconds": 215,
+  "observed_seconds": 215,
+  "full_duration": true,
+  "expected_points": 1,
+  "written_points": 1,
+  "both_usable": 1,
+  "missing_points": 0,
+  "alerts": 0,
+  "seconds_recorded": 215,
+  "book_ok": 213,
+  "book_fraction": 0.9906976744186047,
+  "issues": [],
+  "raw_bytes_directory": 779297,
+  "verification": {
+    "sealed_segments": 1,
+    "replayed_updates": 850,
+    "recomputed_inputs": 1,
+    "integrity": "ok"
+  }
+}

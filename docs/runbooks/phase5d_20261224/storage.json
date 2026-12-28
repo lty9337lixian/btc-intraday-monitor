@@ -1,0 +1,66 @@
+{
+  "version": "btc-5d2-sealed-v1",
+  "segments": [
+    {
+      "anchor": "b7aa931966545e79b15fc2db67561c8de046b09eafdb699f8f45904a8762b876",
+      "previous": null,
+      "batch": 1,
+      "added": 533724,
+      "checked_updates": 291,
+      "registered": 2,
+      "pending": 1,
+      "scope": "new segments only",
+      "full_chain_verified": false,
+      "quota_released": 0
+    },
+    {
+      "anchor": "68d5aa56364407a728e03f07ca662c5713d358c144fd13a4a8ab26718883968b",
+      "previous": "b7aa931966545e79b15fc2db67561c8de046b09eafdb699f8f45904a8762b876",
+      "batch": 1,
+      "added": 714338,
+      "checked_updates": 434,
+      "registered": 2,
+      "pending": 0,
+      "scope": "new segments only",
+      "full_chain_verified": false,
+      "quota_released": 0
+    },
+    {
+      "anchor": "68d5aa56364407a728e03f07ca662c5713d358c144fd13a4a8ab26718883968b",
+      "previous": "68d5aa56364407a728e03f07ca662c5713d358c144fd13a4a8ab26718883968b",
+      "batch": 0,
+      "added": 0,
+      "checked_updates": 0,
+      "registered": 2,
+      "pending": 0,
+      "scope": "new segments only",
+      "full_chain_verified": false,
+      "quota_released": 0
+    }
+  ],
+  "original_unchanged": true,
+  "wal": {
+    "copy": {
+      "view_begin_ms": 1798103206515,
+      "view_end_ms": 1798103210347,
+      "elapsed_ms": 3834,
+      "pages": 262441,
+      "bytes": 1074958336,
+      "sha256": "b18a3fff525e0b6092fb491c4bf1712e43f0cc774e39229a651e1abda37b152b"
+    },
+    "commits": 3,
+    "pressure_cancelled": true,
+    "synthetic_payload": 1073741824
+  },
+  "sizes_at_20261224_1651": {
+    "remaining_bytes": 2714854580,
+    "days_to_limit": 5.4735024671405075,
+    "single_copy_with_25pct": {
+      "1": 113779349115,
+      "1.5": 165608029965,
+      "2": 217436710815
+    }
+  },
+  "raw_bytes_per_day": 495999517,
+  "total_bytes_per_day": 691049078
+}

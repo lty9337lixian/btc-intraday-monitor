@@ -1,0 +1,30 @@
+[
+  {
+    "beijing": "2026-12-23T23:00:00+08:00",
+    "utc_archive_day": "2026-12-23",
+    "reported_local_count": 28220,
+    "archive_count": 30367,
+    "id_start": 8574732324,
+    "id_end": 8574734470,
+    "missing": 2147,
+    "btc": "104.551",
+    "usdt": "4874496.1758",
+    "aggressive_buy_btc": "82.767",
+    "between_adjacent_anchors_ms": 6661,
+    "archive_and_minute_totals_agree": true
+  },
+  {
+    "beijing": "2026-12-25T06:52:00+08:00",
+    "utc_archive_day": "2026-12-24",
+    "reported_local_count": 4819,
+    "archive_count": 4907,
+    "id_start": 8582914981,
+    "id_end": 8582915068,
+    "missing": 88,
+    "btc": "2.982",
+    "usdt": "146477.0570",
+    "aggressive_buy_btc": "1.064",
+    "between_adjacent_anchors_ms": 969,
+    "archive_and_minute_totals_agree": true
+  }
+]

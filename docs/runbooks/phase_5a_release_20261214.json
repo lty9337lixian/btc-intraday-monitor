@@ -1,0 +1,742 @@
+{
+  "ts": "2026-12-14T13:55:21.167+08:00",
+  "trial": {
+    "name": "runtime/smoke",
+    "replay": {
+      "version": "btc-review-1m-v1",
+      "records": 3,
+      "mismatches": [],
+      "sha256": "795859e6949d3bb0542b140c001a29cf97b0de2d6aacde2d3988fd370c45fa72"
+    },
+    "integrity": {
+      "record": "ok",
+      "trades": "ok",
+      "review": "ok"
+    },
+    "cards": [
+      {
+        "start": "2026-12-14T13:47:00.000+08:00",
+        "result": "unknown",
+        "visible_ms": 15002,
+        "book_markers": 0,
+        "spot": {
+          "grade": "unknown",
+          "reason": "startup",
+          "n": null,
+          "skipped": null,
+          "net": null,
+          "differences": null
+        },
+        "perp": {
+          "grade": "unknown",
+          "reason": "startup",
+          "n": null,
+          "skipped": null,
+          "net": null,
+          "differences": null
+        }
+      },
+      {
+        "start": "2026-12-14T13:48:00.000+08:00",
+        "result": "unknown",
+        "visible_ms": 15003,
+        "book_markers": 56,
+        "spot": {
+          "grade": "unknown",
+          "reason": "startup",
+          "n": null,
+          "skipped": null,
+          "net": null,
+          "differences": null
+        },
+        "perp": {
+          "grade": "unknown",
+          "reason": "startup",
+          "n": null,
+          "skipped": null,
+          "net": null,
+          "differences": null
+        }
+      },
+      {
+        "start": "2026-12-14T13:49:00.000+08:00",
+        "result": "warming",
+        "visible_ms": 15004,
+        "book_markers": 60,
+        "spot": {
+          "grade": "verified",
+          "reason": "matched",
+          "n": 1498,
+          "skipped": 0,
+          "net": "-78489.41195350",
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ],
+          "bar_ms": 6593,
+          "check_ms": 6600
+        },
+        "perp": {
+          "grade": "verified",
+          "reason": "matched",
+          "n": 1062,
+          "skipped": 0,
+          "net": "-34975.76730",
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ],
+          "bar_ms": 6598,
+          "check_ms": 6603
+        }
+      }
+    ],
+    "issues": [],
+    "run": [
+      "2026-12-14T13:48:04.638+08:00",
+      "2026-12-14T13:51:08.661+08:00"
+    ],
+    "seconds": [
+      185,
+      183
+    ],
+    "oi_state": "pending",
+    "decisions": [
+      [
+        "btc-5m-v1",
+        1797227400000,
+        "quiet"
+      ]
+    ],
+    "n_evidence": 40,
+    "storage_bytes": 65536
+  },
+  "backup": {
+    "record": {
+      "start": 1797227392341,
+      "completed": 1797227392474,
+      "bytes": 44134400,
+      "ino": 655419,
+      "tables": {
+        "bars": 9502,
+        "market": 20542,
+        "seconds": 81512,
+        "decisions": 271,
+        "labels": 8,
+        "outbox": 0,
+        "runs": 9,
+        "files": 208
+      },
+      "quick": "ok"
+    },
+    "trades": {
+      "start": 1797227392486,
+      "completed": 1797227392867,
+      "bytes": 105193472,
+      "ino": 657499,
+      "tables": {
+        "blocks": 155822,
+        "holes": 417
+      },
+      "quick": "ok"
+    }
+  },
+  "hashes": {
+    "previous-target": "5f8b68f63adbfa6aaa7d7ed1d640cb3925cd553cb9d595603fb3997caa5da33c",
+    "btc-intraday.service": "3ad66bcdd973f63a9ad9f8109d6e703eaabc045a27bb4fd2f590e9056249b2a8",
+    "release.tar.gz": "29a1475b03d27e6a0b061f79d4e02c0dbeaa9398e90d6e205537a9c1bf440175",
+    "record.sqlite": "c99e8b022f0a36232e2e3b3d3bc54b2d879a0ced1685c49479197bd0ca92fe18",
+    "trades.sqlite": "1214e373a131743dd73f03e8ed34a3558a60489dc9c273b2d1ee102ac7e748d8",
+    "db-check.json": "5449fba1e9451108cd54519f7b8865c681e34c803ab1df0bccf431d5f6836664"
+  },
+  "before": {
+    "stamp": 1797227412220,
+    "free": 25113686016,
+    "db": {
+      "record": {
+        "ino": 655419,
+        "counts": {
+          "bars": 9504,
+          "market": 20544,
+          "seconds": 81532,
+          "decisions": 272,
+          "labels": 8,
+          "runs": 9,
+          "files": 208
+        },
+        "recent": [
+          [
+            1797227400000,
+            "quiet",
+            1797225600000,
+            0
+          ],
+          [
+            1797227100000,
+            "quiet",
+            1797225600000,
+            0
+          ],
+          [
+            1797226800000,
+            "quiet",
+            1797225600000,
+            0
+          ]
+        ],
+        "runs": [
+          [
+            1797219085764,
+            null
+          ],
+          [
+            1797153806614,
+            1797219085311
+          ]
+        ],
+        "last_second": 1797227412000
+      },
+      "trades": {
+        "ino": 657499,
+        "counts": {
+          "blocks": 155857,
+          "holes": 417
+        },
+        "last": {
+          "spot": [
+            7025382583,
+            1797227411777,
+            1797227411915
+          ],
+          "perp": [
+            8515594927,
+            1797227410558,
+            1797227411206
+          ]
+        }
+      }
+    },
+    "prefixes": 209,
+    "bytes": 404414750,
+    "prefix_hash": "1fa5833bb6222663b36acb05ad467b0058456a7d8832c8988ba51bf77b4ce8a1"
+  },
+  "after": {
+    "stamp": 1797227491501,
+    "free": 25121447936,
+    "db": {
+      "record": {
+        "ino": 655419,
+        "counts": {
+          "bars": 9504,
+          "market": 20547,
+          "seconds": 81611,
+          "decisions": 272,
+          "labels": 8,
+          "runs": 10,
+          "files": 209
+        },
+        "recent": [
+          [
+            1797227400000,
+            "quiet",
+            1797225600000,
+            0
+          ],
+          [
+            1797227100000,
+            "quiet",
+            1797225600000,
+            0
+          ],
+          [
+            1797226800000,
+            "quiet",
+            1797225600000,
+            0
+          ]
+        ],
+        "runs": [
+          [
+            1797227486323,
+            null
+          ],
+          [
+            1797219085764,
+            1797227485909
+          ]
+        ],
+        "last_second": 1797227491000
+      },
+      "trades": {
+        "ino": 657499,
+        "counts": {
+          "blocks": 155998,
+          "holes": 417
+        },
+        "last": {
+          "spot": [
+            7025386860,
+            1797227489101,
+            1797227490248
+          ],
+          "perp": [
+            8515598598,
+            1797227490192,
+            1797227491035
+          ]
+        }
+      }
+    },
+    "prefixes": 209,
+    "bytes": 404414750,
+    "prefix_hash": "1fa5833bb6222663b36acb05ad467b0058456a7d8832c8988ba51bf77b4ce8a1"
+  },
+  "unit": {
+    "btc-intraday": {
+      "MainPID": "4061279",
+      "NRestarts": "0",
+      "ExecMainStartTimestamp": "Mon 2026-12-14 13:51:25 CST",
+      "MemoryCurrent": "88150016",
+      "TasksCurrent": "6",
+      "ActiveState": "active"
+    },
+    "theclues-paper": {
+      "MainPID": "3650352",
+      "NRestarts": "0",
+      "ExecMainStartTimestamp": "Thu 2026-12-10 06:00:33 CST",
+      "MemoryCurrent": "58081280",
+      "TasksCurrent": "3",
+      "ActiveState": "active"
+    },
+    "theclues-comparison-paper": {
+      "MainPID": "3650353",
+      "NRestarts": "0",
+      "ExecMainStartTimestamp": "Thu 2026-12-10 06:00:33 CST",
+      "MemoryCurrent": "53792768",
+      "TasksCurrent": "12",
+      "ActiveState": "active"
+    }
+  },
+  "free": 25115348992,
+  "manifest": "ea0d840d8295be0370e49ce20f7039b5bb78c8346cc0e90117ecf789f37d051c",
+  "target": "/opt/btc-intraday-monitor/releases/20261214T054740Z-minute5a",
+  "backup_path": "/home/admin/btc-intraday-backups/20261214T054740Z-minute5a",
+  "started": "2026-12-14T13:51:25.869+0800",
+  "completed": "2026-12-14T13:51:25.986+0800",
+  "historical_rows_verified": {
+    "bars": 9502,
+    "market": 20542,
+    "seconds": 81512,
+    "decisions": 271,
+    "labels": 8,
+    "files": 208,
+    "issues": 576,
+    "runs": 9,
+    "blocks": 155822,
+    "holes": 417
+  },
+  "prior_release": "/opt/btc-intraday-monitor/releases/20261214T032815Z-tape45",
+  "oi5_latest": 1797227400000,
+  "review_quick": "ok",
+  "review_evidence": 20,
+  "review_bytes": 114688,
+  "replay": {
+    "version": "btc-review-1m-v1",
+    "records": 4,
+    "mismatches": [],
+    "sha256": "b573a5d1aebc9ca30ec76ad791bcbc8715383eaf54c8b9aad2fa9bec9de62d47"
+  },
+  "cards": [
+    {
+      "start": "2026-12-14T13:51:00.000+08:00",
+      "result": "unknown",
+      "history": 0,
+      "visible_ms": 15004,
+      "book_markers": 34,
+      "spot": {
+        "grade": "unknown",
+        "reason": "startup",
+        "n": null,
+        "skipped": null,
+        "net": null,
+        "differences": null
+      },
+      "perp": {
+        "grade": "unknown",
+        "reason": "startup",
+        "n": null,
+        "skipped": null,
+        "net": null,
+        "differences": null
+      }
+    },
+    {
+      "start": "2026-12-14T13:52:00.000+08:00",
+      "result": "warming",
+      "history": 0,
+      "visible_ms": 15004,
+      "book_markers": 60,
+      "spot": {
+        "grade": "verified",
+        "reason": "matched",
+        "n": 2001,
+        "skipped": 0,
+        "net": "-57730.76724590",
+        "differences": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ],
+        "bar_ms": 6607,
+        "check_ms": 6709,
+        "tape_proof": true
+      },
+      "perp": {
+        "grade": "verified",
+        "reason": "matched",
+        "n": 1466,
+        "skipped": 0,
+        "net": "-120472.97420",
+        "differences": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ],
+        "bar_ms": 6612,
+        "check_ms": 6730,
+        "tape_proof": true
+      }
+    },
+    {
+      "start": "2026-12-14T13:53:00.000+08:00",
+      "result": "warming",
+      "history": 1,
+      "visible_ms": 15004,
+      "book_markers": 60,
+      "spot": {
+        "grade": "verified",
+        "reason": "matched",
+        "n": 882,
+        "skipped": 0,
+        "net": "17194.04606490",
+        "differences": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ],
+        "bar_ms": 6606,
+        "check_ms": 6705,
+        "tape_proof": true
+      },
+      "perp": {
+        "grade": "verified",
+        "reason": "matched",
+        "n": 803,
+        "skipped": 0,
+        "net": "-110119.79870",
+        "differences": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ],
+        "bar_ms": 6627,
+        "check_ms": 6731,
+        "tape_proof": true
+      }
+    },
+    {
+      "start": "2026-12-14T13:54:00.000+08:00",
+      "result": "warming",
+      "history": 2,
+      "visible_ms": 15003,
+      "book_markers": 60,
+      "spot": {
+        "grade": "verified",
+        "reason": "matched",
+        "n": 1074,
+        "skipped": 0,
+        "net": "103030.51109260",
+        "differences": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ],
+        "bar_ms": 6610,
+        "check_ms": 6719,
+        "tape_proof": true
+      },
+      "perp": {
+        "grade": "verified",
+        "reason": "matched",
+        "n": 743,
+        "skipped": 0,
+        "net": "-668966.40000",
+        "differences": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ],
+        "bar_ms": 6609,
+        "check_ms": 6795,
+        "tape_proof": true
+      }
+    }
+  ],
+  "issues": [],
+  "decisions": [
+    [
+      "btc-5m-v1",
+      1797227400000,
+      "quiet",
+      1797225600000,
+      0
+    ],
+    [
+      "btc-5m-v1",
+      1797227700000,
+      "quiet",
+      1797225600000,
+      0
+    ]
+  ],
+  "labels": 8,
+  "outbox": 0,
+  "seconds": [
+    262,
+    261,
+    1797227460000,
+    1797227721000
+  ],
+  "bad_seconds": [
+    "2026-12-14T13:51:26.000+08:00"
+  ],
+  "status": {
+    "spot_rest": "ok",
+    "funding_settled": "ok",
+    "basis_5m": "ok",
+    "perp_rest": "ok",
+    "oi_5m": "ok",
+    "oi": "ok",
+    "clock": "ok",
+    "verified_spot": null,
+    "verified_perp": null,
+    "perp": "ok",
+    "archive": "ok",
+    "run": "active",
+    "spot": "ok",
+    "ticks_perp": "ok",
+    "ticks_spot": "ok",
+    "book": "ok",
+    "mark": "ok"
+  },
+  "verified_perp": {
+    "counts": {
+      "matched": 59,
+      "jump_equal": 1
+    },
+    "since_change": [
+      {
+        "end": 1797227520000,
+        "state": "matched",
+        "count": 2902,
+        "expected": 2902,
+        "skipped": 0,
+        "received_by": 1797227706602,
+        "differences": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ]
+      },
+      {
+        "end": 1797227580000,
+        "state": "matched",
+        "count": 1466,
+        "expected": 1466,
+        "skipped": 0,
+        "received_by": 1797227706602,
+        "differences": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ]
+      },
+      {
+        "end": 1797227640000,
+        "state": "matched",
+        "count": 803,
+        "expected": 803,
+        "skipped": 0,
+        "received_by": 1797227706602,
+        "differences": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ]
+      },
+      {
+        "end": 1797227700000,
+        "state": "matched",
+        "count": 743,
+        "expected": 743,
+        "skipped": 0,
+        "received_by": 1797227706602,
+        "differences": [
+          "0",
+          "0.00000",
+          "0.00000",
+          "0.000",
+          "0.000"
+        ]
+      }
+    ]
+  },
+  "verified_spot": {
+    "counts": {
+      "matched": 60
+    },
+    "since_change": [
+      {
+        "end": 1797227520000,
+        "state": "matched",
+        "count": 3515,
+        "expected": 3515,
+        "skipped": 0,
+        "received_by": 1797227706608,
+        "differences": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      },
+      {
+        "end": 1797227580000,
+        "state": "matched",
+        "count": 2001,
+        "expected": 2001,
+        "skipped": 0,
+        "received_by": 1797227706608,
+        "differences": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      },
+      {
+        "end": 1797227640000,
+        "state": "matched",
+        "count": 882,
+        "expected": 882,
+        "skipped": 0,
+        "received_by": 1797227706608,
+        "differences": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      },
+      {
+        "end": 1797227700000,
+        "state": "matched",
+        "count": 1074,
+        "expected": 1074,
+        "skipped": 0,
+        "received_by": 1797227706608,
+        "differences": [
+          "0",
+          "0E-8",
+          "0E-8",
+          "0E-8",
+          "0E-8"
+        ]
+      }
+    ]
+  },
+  "raw_count": 209,
+  "live_bytes": {
+    "record": 48442872,
+    "trades": 106029056,
+    "review": 655360
+  },
+  "state": {
+    "now": 1797227721404,
+    "mode": "live",
+    "running": true,
+    "clock": true,
+    "primed": true,
+    "counts": [
+      273,
+      0,
+      0
+    ],
+    "version": "btc-5m-v1",
+    "run": {
+      "state": "active",
+      "start": 1797227486323,
+      "end": null,
+      "next": 1797228000000,
+      "continuous": true,
+      "at": 1797227719102
+    },
+    "spot": true,
+    "perp": true,
+    "oi": true,
+    "book": true,
+    "mark": true
+  },
+  "api": {
+    "flow": "flow-v1",
+    "review": {
+      "60": "ready",
+      "240": "ready",
+      "1440": "ready"
+    }
+  },
+  "prechecks": {
+    "original_pid": 4051170,
+    "original_start": "2026-12-14T11:31:25+08:00",
+    "old_manifest": "81355854336700d624101a49fa2d293e916b3c157d42804c66e278aa555deb8b",
+    "bundle_sha256": "9df7b14525037285e17464050edfd51e96f36680d05d153741aa3f31038501e8",
+    "local_tests": 201,
+    "server_tests": 201,
+    "geometry_grids": 80,
+    "geometry_cells": 554112
+  },
+  "postchecks": {
+    "listener": "127.0.0.1:8769",
+    "page_sha256_via_tunnel": "42a666fb185c9d1b00bc5d075ad2d51295b883efa6f3a4dcaf61818c05f446d1",
+    "service_stops": 1,
+    "service_starts": 1,
+    "log_warnings_or_errors": 0
+  }
+}

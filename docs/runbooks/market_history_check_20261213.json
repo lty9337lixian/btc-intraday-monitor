@@ -1,0 +1,1028 @@
+{
+  "timezone": "Asia/Shanghai",
+  "timestamps": "Unix milliseconds",
+  "scope": "BTCUSDT public market data only",
+  "tests": {
+    "local": 58,
+    "remote": 58,
+    "baseline": {
+      "points": 26208,
+      "events": 526,
+      "pairs": 103,
+      "mismatch": 0
+    }
+  },
+  "isolated": {
+    "oi_5m": [
+      8640,
+      1794556200000,
+      1797147900000
+    ],
+    "oi_live": [
+      2,
+      1797148018651,
+      1797148080211
+    ],
+    "basis_5m": [
+      8640,
+      1794556200000,
+      1797147900000
+    ],
+    "funding_live": [
+      2,
+      1797148025000,
+      1797148081000
+    ],
+    "funding_settled": [
+      90,
+      1794556800000,
+      1797120000001
+    ],
+    "states": {
+      "spot_rest": "ok",
+      "funding_settled": "ok",
+      "perp_rest": "ok",
+      "basis_5m": "ok",
+      "oi_5m": "ok",
+      "oi": "ok",
+      "clock": "ok",
+      "book": "ok",
+      "spot": "ok",
+      "perp": "ok",
+      "archive": "ok",
+      "mark": "ok",
+      "run": "stopped"
+    },
+    "issues": [],
+    "depth": [
+      77,
+      76
+    ],
+    "replay": 300,
+    "db": "ok",
+    "isolated_refresh": [
+      "retained",
+      "expanded",
+      "retained",
+      "expanded"
+    ],
+    "verified": {
+      "sealed_segments": 3,
+      "replayed_updates": 300,
+      "recomputed_inputs": 0,
+      "integrity": "ok"
+    },
+    "trends_30d_gzip_bytes": 288175
+  },
+  "releases": [
+    {
+      "name": "20261213T074613Z-trends",
+      "sha256sums": "ff54e6977d5aaa7fc264b8acbb71afb4be225c571fd9b9678ff9981964e4dc7b",
+      "retention": {
+        "status": "RETENTION_AND_GROWTH_OK",
+        "before": 1797148220765,
+        "after": 1797148228078,
+        "before_counts": {
+          "seconds": 2340,
+          "bars": 8976,
+          "decisions": 8,
+          "issues": 5,
+          "labels": 0,
+          "outbox": 0,
+          "files": 7
+        },
+        "after_counts": {
+          "seconds": 2347,
+          "bars": 8976,
+          "decisions": 8,
+          "issues": 5,
+          "labels": 0,
+          "outbox": 0,
+          "files": 8
+        },
+        "files_preserved": 8,
+        "raw_bytes_before": 8831812,
+        "raw_bytes_after": 8871461,
+        "archive_cap": 8589934592,
+        "old_content_unchanged": true,
+        "latest": [
+          1797148200000,
+          "cooldown",
+          1797148800000
+        ],
+        "states": {
+          "clock": "ok",
+          "funding_settled": "ok",
+          "oi": "ok",
+          "spot_rest": "ok",
+          "perp_rest": "ok",
+          "book": "ok",
+          "spot": "ok",
+          "mark": "ok",
+          "archive": "ok",
+          "run": "active",
+          "perp": "ok"
+        },
+        "integrity": "ok"
+      },
+      "db": {
+        "now": 1797148295726,
+        "stopped": 1797148220915,
+        "start": 1797148221283,
+        "downtime_ms": 368,
+        "gaps": [
+          [
+            1797148221000,
+            "clock"
+          ]
+        ],
+        "gap_count": 1,
+        "recent": [
+          [
+            1797148200000,
+            "cooldown",
+            60,
+            -0.05193987310751657
+          ],
+          [
+            1797147900000,
+            "cooldown",
+            60,
+            -0.029524559462239867
+          ],
+          [
+            1797147600000,
+            "cooldown",
+            60,
+            -0.021321623941370178
+          ]
+        ],
+        "sample_count": 77,
+        "files_preserved": 8,
+        "prior_counts": {
+          "seconds": 2340,
+          "bars": 8976,
+          "decisions": 8,
+          "issues": 5,
+          "labels": 0,
+          "outbox": 0,
+          "files": 7
+        },
+        "latest_counts": {
+          "seconds": 2347,
+          "bars": 8976,
+          "decisions": 8,
+          "issues": 5,
+          "labels": 0,
+          "outbox": 0,
+          "files": 8
+        },
+        "old_verified": true,
+        "cap": 8589934592,
+        "integrity": "ok",
+        "issues": [],
+        "market": [
+          [
+            "basis_5m",
+            "closed_bars",
+            4,
+            4,
+            1797147300000,
+            1797148200000,
+            1797148221307,
+            1797148221307
+          ],
+          [
+            "basis_5m",
+            "history_pair",
+            8636,
+            8636,
+            1794556500000,
+            1797147000000,
+            1797148222045,
+            1797148228700
+          ],
+          [
+            "funding_live",
+            "ws",
+            2,
+            2,
+            1797148220000,
+            1797148261001,
+            1797148221305,
+            1797148261341
+          ],
+          [
+            "funding_settled",
+            "rest_history",
+            90,
+            90,
+            1794556800000,
+            1797120000001,
+            1797148221446,
+            1797148221446
+          ],
+          [
+            "oi_5m",
+            "rest_history",
+            8640,
+            8640,
+            1794556500000,
+            1797148200000,
+            1797148221463,
+            1797148229200
+          ],
+          [
+            "oi_live",
+            "rest_live",
+            3,
+            3,
+            1797148168065,
+            1797148278992,
+            1797148221304,
+            1797148283357
+          ]
+        ],
+        "market_unpublished": 0,
+        "book_ok_last60": 60,
+        "states": {
+          "funding_settled": "ok",
+          "spot_rest": "ok",
+          "perp_rest": "ok",
+          "basis_5m": "ok",
+          "oi_5m": "ok",
+          "oi": "ok",
+          "clock": "ok",
+          "archive": "ok",
+          "run": "active",
+          "spot": "ok",
+          "perp": "ok",
+          "book": "ok",
+          "mark": "ok"
+        },
+        "db_bytes": 4214784,
+        "raw_bytes": 9154098,
+        "invalid_time": 0,
+        "counts": {
+          "basis_5m": 8640,
+          "funding_live": 2,
+          "funding_settled": 90,
+          "oi_5m": 8640,
+          "oi_live": 3
+        },
+        "bars": [
+          [
+            "perp",
+            8678
+          ],
+          [
+            "spot",
+            298
+          ]
+        ],
+        "ten_bp_share_since_restart": 1
+      },
+      "api": {
+        "hours_24": [
+          288,
+          288
+        ],
+        "counts": {
+          "oi_5m": 8640,
+          "oi_live": 3,
+          "basis_5m": 8640,
+          "funding_live": 2,
+          "funding_settled": 90
+        },
+        "range_ms": [
+          1794556295831,
+          1797148200000
+        ],
+        "depth": {
+          "start": 1797145881000,
+          "seconds": 2414,
+          "good": 2398,
+          "missing": 0,
+          "invalid": 16
+        },
+        "decision_counts": [
+          8,
+          0,
+          0
+        ],
+        "version": "btc-5m-v1",
+        "recent_book_avg": -0.0780431701713596,
+        "book_ts": 1797148294980,
+        "archive": {
+          "state": "ok",
+          "bytes": 9126880,
+          "cap": 8589934592,
+          "at": 1797148291102
+        },
+        "max_oi_gap": 300000,
+        "max_basis_gap": 300000,
+        "checked_against_exchange": {
+          "settlements": 90,
+          "oi": 15,
+          "paired_bars": 15
+        },
+        "example_1h": {
+          "start": 1797144600000,
+          "end": 1797148200000,
+          "perp": [
+            48464,
+            48596.7
+          ],
+          "spot": [
+            48488.26,
+            48630.16
+          ],
+          "basis": [
+            -24.26,
+            -33.46
+          ],
+          "oi": [
+            106747.219,
+            107008.256
+          ],
+          "perp_pct": 0.2738,
+          "oi_pct": 0.2445
+        }
+      }
+    },
+    {
+      "name": "20261213T075517Z-trends",
+      "sha256sums": "6d212b913f375496873d6f3ceaef7e8a8b0c888165b0f46b72294187061f47cb",
+      "retention": {
+        "status": "RETENTION_AND_GROWTH_OK",
+        "before": 1797148593044,
+        "after": 1797148599413,
+        "before_counts": {
+          "seconds": 2712,
+          "bars": 8978,
+          "decisions": 9,
+          "issues": 5,
+          "labels": 0,
+          "outbox": 0,
+          "files": 8,
+          "market": 17387
+        },
+        "after_counts": {
+          "seconds": 2719,
+          "bars": 8978,
+          "decisions": 9,
+          "issues": 5,
+          "labels": 0,
+          "outbox": 0,
+          "files": 9,
+          "market": 17388
+        },
+        "files_preserved": 9,
+        "raw_bytes_before": 10100420,
+        "raw_bytes_after": 10130116,
+        "archive_cap": 8589934592,
+        "old_content_unchanged": true,
+        "latest": [
+          1797148500000,
+          "cooldown",
+          1797148800000
+        ],
+        "states": {
+          "oi": "ok",
+          "clock": "ok",
+          "funding_settled": "ok",
+          "spot_rest": "ok",
+          "oi_5m": "ok",
+          "basis_5m": "ok",
+          "perp_rest": "ok",
+          "perp": "ok",
+          "spot": "ok",
+          "book": "ok",
+          "archive": "ok",
+          "run": "active",
+          "mark": "ok"
+        },
+        "integrity": "ok"
+      },
+      "db": {
+        "now": 1797148665451,
+        "stopped": 1797148593285,
+        "start": 1797148593652,
+        "downtime_ms": 367,
+        "gaps": [],
+        "gap_count": 0,
+        "recent": [
+          [
+            1797148500000,
+            "cooldown",
+            60,
+            -0.18073666701958901
+          ],
+          [
+            1797148200000,
+            "cooldown",
+            60,
+            -0.05193987310751657
+          ],
+          [
+            1797147900000,
+            "cooldown",
+            60,
+            -0.029524559462239867
+          ]
+        ],
+        "sample_count": 74,
+        "files_preserved": 9,
+        "prior_counts": {
+          "seconds": 2712,
+          "bars": 8978,
+          "decisions": 9,
+          "issues": 5,
+          "labels": 0,
+          "outbox": 0,
+          "files": 8,
+          "market": 17387
+        },
+        "latest_counts": {
+          "seconds": 2719,
+          "bars": 8978,
+          "decisions": 9,
+          "issues": 5,
+          "labels": 0,
+          "outbox": 0,
+          "files": 9,
+          "market": 17388
+        },
+        "old_verified": true,
+        "cap": 8589934592,
+        "integrity": "ok",
+        "issues": [],
+        "market": [
+          [
+            "basis_5m",
+            "closed_bars",
+            5,
+            5,
+            1797147300000,
+            1797148500000,
+            1797148221307,
+            1797148501523
+          ],
+          [
+            "basis_5m",
+            "history_pair",
+            8636,
+            8636,
+            1794556500000,
+            1797147000000,
+            1797148222045,
+            1797148228700
+          ],
+          [
+            "funding_live",
+            "ws",
+            8,
+            8,
+            1797148220000,
+            1797148621000,
+            1797148221305,
+            1797148621695
+          ],
+          [
+            "funding_settled",
+            "rest_history",
+            90,
+            90,
+            1794556800000,
+            1797120000001,
+            1797148221446,
+            1797148221446
+          ],
+          [
+            "oi_5m",
+            "rest_history",
+            8641,
+            8641,
+            1794556500000,
+            1797148500000,
+            1797148221463,
+            1797148522108
+          ],
+          [
+            "oi_live",
+            "rest_live",
+            10,
+            10,
+            1797148168065,
+            1797148651688,
+            1797148221304,
+            1797148655719
+          ]
+        ],
+        "market_unpublished": 0,
+        "book_ok_last60": 60,
+        "states": {
+          "funding_settled": "ok",
+          "spot_rest": "ok",
+          "oi_5m": "ok",
+          "basis_5m": "ok",
+          "perp_rest": "ok",
+          "oi": "ok",
+          "clock": "ok",
+          "spot": "ok",
+          "book": "ok",
+          "perp": "ok",
+          "archive": "ok",
+          "run": "active",
+          "mark": "ok"
+        },
+        "db_bytes": 5472256,
+        "raw_bytes": 10343618,
+        "invalid_time": 0,
+        "counts": {
+          "basis_5m": 8641,
+          "funding_live": 8,
+          "funding_settled": 90,
+          "oi_5m": 8641,
+          "oi_live": 10
+        },
+        "bars": [
+          [
+            "perp",
+            8679
+          ],
+          [
+            "spot",
+            299
+          ]
+        ],
+        "ten_bp_share_since_restart": 1
+      },
+      "api": {
+        "hours_24": [
+          288,
+          288
+        ],
+        "counts": {
+          "oi_5m": 8640,
+          "oi_live": 10,
+          "basis_5m": 8640,
+          "funding_live": 8,
+          "funding_settled": 90
+        },
+        "range_ms": [
+          1794556665557,
+          1797148500000
+        ],
+        "depth": {
+          "start": 1797145881000,
+          "seconds": 2784,
+          "good": 2768,
+          "missing": 0,
+          "invalid": 16
+        },
+        "decision_counts": [
+          9,
+          0,
+          0
+        ],
+        "version": "btc-5m-v1",
+        "recent_book_avg": 0.05581339533817913,
+        "book_ts": 1797148664940,
+        "archive": {
+          "state": "ok",
+          "bytes": 10343618,
+          "cap": 8589934592,
+          "at": 1797148665103
+        },
+        "max_oi_gap": 300000,
+        "max_basis_gap": 300000,
+        "checked_against_exchange": {
+          "settlements": 90,
+          "oi": 15,
+          "paired_bars": 15
+        },
+        "example_1h": {
+          "start": 1797144900000,
+          "end": 1797148500000,
+          "perp": [
+            48377.4,
+            48603.9
+          ],
+          "spot": [
+            48405,
+            48631.21
+          ],
+          "basis": [
+            -27.6,
+            -27.31
+          ],
+          "oi": [
+            106727.135,
+            107063.304
+          ],
+          "perp_pct": 0.4682,
+          "oi_pct": 0.315
+        },
+        "delta_ok": true,
+        "plotted_30d": 720,
+        "recent_minute_readings": {
+          "oi": [
+            [
+              1797148577360,
+              107067.505
+            ],
+            [
+              1797148587101,
+              107050.551
+            ],
+            [
+              1797148651688,
+              107038.411
+            ]
+          ],
+          "rate": [
+            [
+              1797148501000,
+              -0.00000152
+            ],
+            [
+              1797148561001,
+              -0.00000176
+            ],
+            [
+              1797148621000,
+              -0.00000151
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "mac_chart": {
+    "gzip_bytes": 19426,
+    "seconds": 7.941,
+    "hours": 720,
+    "points_plotted": 720,
+    "actual": 8640
+  },
+  "browser_checks": [
+    "24h",
+    "30d",
+    "30d to 24h"
+  ],
+  "notes": [
+    "本次上线的重启窗口只计对应窗口缺秒，整体覆盖率另算。",
+    "隔离刷新次数不是线上发生次数。"
+  ],
+  "settlement_1600": {
+    "db": {
+      "now": 1797148872418,
+      "stopped": 1797148593285,
+      "start": 1797148593652,
+      "downtime_ms": 367,
+      "gaps": [],
+      "gap_count": 0,
+      "recent": [
+        [
+          1797148800000,
+          "quiet",
+          60,
+          -0.011555465144161758
+        ],
+        [
+          1797148500000,
+          "cooldown",
+          60,
+          -0.18073666701958901
+        ],
+        [
+          1797148200000,
+          "cooldown",
+          60,
+          -0.05193987310751657
+        ]
+      ],
+      "sample_count": 281,
+      "files_preserved": 9,
+      "prior_counts": {
+        "seconds": 2712,
+        "bars": 8978,
+        "decisions": 9,
+        "issues": 5,
+        "labels": 0,
+        "outbox": 0,
+        "files": 8,
+        "market": 17387
+      },
+      "latest_counts": {
+        "seconds": 2719,
+        "bars": 8978,
+        "decisions": 9,
+        "issues": 5,
+        "labels": 0,
+        "outbox": 0,
+        "files": 9,
+        "market": 17388
+      },
+      "old_verified": true,
+      "cap": 8589934592,
+      "integrity": "ok",
+      "issues": [],
+      "market": [
+        [
+          "basis_5m",
+          "closed_bars",
+          6,
+          6,
+          1797147300000,
+          1797148800000,
+          1797148221307,
+          1797148801830
+        ],
+        [
+          "basis_5m",
+          "history_pair",
+          8636,
+          8636,
+          1794556500000,
+          1797147000000,
+          1797148222045,
+          1797148228700
+        ],
+        [
+          "funding_live",
+          "ws",
+          12,
+          12,
+          1797148220000,
+          1797148861000,
+          1797148221305,
+          1797148861874
+        ],
+        [
+          "funding_settled",
+          "rest_history",
+          91,
+          91,
+          1794556800000,
+          1797148800000,
+          1797148221446,
+          1797148822105
+        ],
+        [
+          "oi_5m",
+          "rest_history",
+          8642,
+          8642,
+          1794556500000,
+          1797148800000,
+          1797148221463,
+          1797148822107
+        ],
+        [
+          "oi_live",
+          "rest_live",
+          13,
+          13,
+          1797148168065,
+          1797148826817,
+          1797148221304,
+          1797148835854
+        ]
+      ],
+      "market_unpublished": 0,
+      "book_ok_last60": 60,
+      "states": {
+        "basis_5m": "ok",
+        "funding_settled": "ok",
+        "oi_5m": "ok",
+        "spot_rest": "ok",
+        "perp_rest": "ok",
+        "oi": "ok",
+        "clock": "ok",
+        "archive": "ok",
+        "run": "active",
+        "book": "ok",
+        "perp": "ok",
+        "spot": "ok",
+        "mark": "ok"
+      },
+      "db_bytes": 5558272,
+      "raw_bytes": 11135912,
+      "invalid_time": 0,
+      "counts": {
+        "basis_5m": 8642,
+        "funding_live": 12,
+        "funding_settled": 91,
+        "oi_5m": 8642,
+        "oi_live": 13
+      },
+      "bars": [
+        [
+          "perp",
+          8680
+        ],
+        [
+          "spot",
+          300
+        ]
+      ],
+      "ten_bp_share_since_restart": 1,
+      "settlement_window": [
+        [
+          "funding_live",
+          1797148741000,
+          "-0.00000157",
+          "ws",
+          1797148741102,
+          1797148741781
+        ],
+        [
+          "oi_live",
+          1797148770199,
+          "106999.527",
+          "rest_live",
+          1797148774103,
+          1797148775808
+        ],
+        [
+          "basis_5m",
+          1797148800000,
+          "-28.76000000",
+          "closed_bars",
+          1797148801828,
+          1797148801830
+        ],
+        [
+          "funding_settled",
+          1797148800000,
+          "-0.00000220",
+          "rest_history",
+          1797148822105,
+          1797148822105
+        ],
+        [
+          "oi_5m",
+          1797148800000,
+          "107001.32200000",
+          "rest_history",
+          1797148822107,
+          1797148822107
+        ],
+        [
+          "funding_live",
+          1797148801000,
+          "-0.00000220",
+          "ws",
+          1797148801098,
+          1797148801829
+        ],
+        [
+          "oi_live",
+          1797148826817,
+          "106994.469",
+          "rest_live",
+          1797148834194,
+          1797148835854
+        ],
+        [
+          "funding_live",
+          1797148861000,
+          "-0.00000228",
+          "ws",
+          1797148861095,
+          1797148861874
+        ]
+      ],
+      "new_decision": [
+        1797148800000,
+        "quiet",
+        60,
+        -0.011555465144161758,
+        1797148810151,
+        null
+      ],
+      "actual_total": [
+        91,
+        91
+      ]
+    },
+    "api": {
+      "hours_24": [
+        288,
+        288
+      ],
+      "counts": {
+        "oi_5m": 8640,
+        "oi_live": 13,
+        "basis_5m": 8640,
+        "funding_live": 12,
+        "funding_settled": 90
+      },
+      "range_ms": [
+        1794556872530,
+        1797148800000
+      ],
+      "depth": {
+        "start": 1797145881000,
+        "seconds": 2991,
+        "good": 2975,
+        "missing": 0,
+        "invalid": 16
+      },
+      "decision_counts": [
+        10,
+        0,
+        0
+      ],
+      "version": "btc-5m-v1",
+      "recent_book_avg": 0.034588133470325515,
+      "book_ts": 1797148871998,
+      "archive": {
+        "state": "ok",
+        "bytes": 11109579,
+        "cap": 8589934592,
+        "at": 1797148868103
+      },
+      "max_oi_gap": 300000,
+      "max_basis_gap": 300000,
+      "exchange_settlements_match": true,
+      "latest_exchange_payment": [
+        1797148800000,
+        "-0.00000220"
+      ],
+      "latest_dashboard_payment": [
+        1797148800000,
+        -0.0000022
+      ],
+      "next_payment_live": 1797177600000,
+      "checked_against_exchange": {
+        "settlements": 90,
+        "oi": 15,
+        "paired_bars": 15
+      },
+      "example_1h": {
+        "start": 1797145200000,
+        "end": 1797148800000,
+        "perp": [
+          48335.7,
+          48628.1
+        ],
+        "spot": [
+          48364.11,
+          48656.86
+        ],
+        "basis": [
+          -28.41,
+          -28.76
+        ],
+        "oi": [
+          106686.061,
+          107001.322
+        ],
+        "perp_pct": 0.6049,
+        "oi_pct": 0.2955
+      },
+      "delta_ok": true,
+      "plotted_30d": 720,
+      "recent_minute_readings": {
+        "oi": [
+          [
+            1797148706484,
+            107029.662
+          ],
+          [
+            1797148770199,
+            106999.527
+          ],
+          [
+            1797148826817,
+            106994.469
+          ]
+        ],
+        "rate": [
+          [
+            1797148741000,
+            -0.00000157
+          ],
+          [
+            1797148801000,
+            -0.0000022
+          ],
+          [
+            1797148861000,
+            -0.00000228
+          ]
+        ]
+      }
+    }
+  },
+  "manifest": "server_market_20261213.sha256",
+  "service": {
+    "unit": "btc-intraday.service",
+    "auto_start": true,
+    "loopback_only": true,
+    "independent_monitors_unchanged": true
+  }
+}

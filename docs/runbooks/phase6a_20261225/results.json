@@ -1,0 +1,2993 @@
+{
+  "h1": {
+    "all": {
+      "all_before": {
+        "opp": {
+          "mean_bp": 12.072382415430459,
+          "n": 773
+        },
+        "same": {
+          "mean_bp": 21.0114130076909,
+          "n": 6238
+        }
+      },
+      "counts": {
+        "cooldown": 77188,
+        "events": 7015,
+        "exceed": 16032,
+        "gap": 31,
+        "opp": 773,
+        "pairs": 773,
+        "points": 315648,
+        "quiet": 231414,
+        "same": 6242,
+        "unpaired_opp": 0,
+        "unpaired_same": 5469
+      },
+      "diff_bp": 1.6522021174070658,
+      "event_states": {
+        "missing": 1,
+        "pending": 0,
+        "scored": 7014
+      },
+      "inference": {
+        "active_days": 503,
+        "ci_bp": [
+          -1.6472460632152233,
+          5.037654585873694
+        ],
+        "confidence": 0.95,
+        "days": 1096,
+        "direction": "insufficient",
+        "mean_bp": 1.6522021174070658,
+        "minimum_met": true,
+        "n": 772
+      },
+      "mean_opp_bp": 0.5571427041621734,
+      "mean_same_bp": -1.0950594132448925,
+      "paired_before_diff_bp": -7.885964768106111,
+      "paired_before_n": 772,
+      "paired_states": {
+        "missing": 1,
+        "pending": 0,
+        "scored": 772
+      },
+      "scorable": 772,
+      "scored_population": {
+        "iso_weeks": 155,
+        "negative": 344,
+        "positive": 428
+      },
+      "start_utc": "2023-09-01T00:00Z",
+      "stop_exclusive_utc": "2026-09-01T00:00Z"
+    },
+    "segments": [
+      {
+        "all_before": {
+          "opp": {
+            "mean_bp": 12.324472175711826,
+            "n": 180
+          },
+          "same": {
+            "mean_bp": 22.216801119292665,
+            "n": 2133
+          }
+        },
+        "counts": {
+          "cooldown": 25454,
+          "events": 2314,
+          "exceed": 5125,
+          "gap": 18,
+          "opp": 180,
+          "pairs": 180,
+          "points": 105408,
+          "quiet": 77622,
+          "same": 2134,
+          "unpaired_opp": 0,
+          "unpaired_same": 1954
+        },
+        "diff_bp": 3.5585564813780017,
+        "event_states": {
+          "missing": 0,
+          "pending": 0,
+          "scored": 2314
+        },
+        "mean_opp_bp": 1.1649644499347078,
+        "mean_same_bp": -2.393592031443294,
+        "paired_before_diff_bp": -8.723111669765359,
+        "paired_before_n": 180,
+        "paired_states": {
+          "missing": 0,
+          "pending": 0,
+          "scored": 180
+        },
+        "scorable": 180,
+        "scored_population": {
+          "iso_weeks": 51,
+          "negative": 78,
+          "positive": 102
+        },
+        "start_utc": "2023-09-01T00:00Z",
+        "stop_exclusive_utc": "2024-09-01T00:00Z"
+      },
+      {
+        "all_before": {
+          "opp": {
+            "mean_bp": 13.064724228041948,
+            "n": 271
+          },
+          "same": {
+            "mean_bp": 20.659006295822444,
+            "n": 2090
+          }
+        },
+        "counts": {
+          "cooldown": 26027,
+          "events": 2364,
+          "exceed": 5467,
+          "gap": 13,
+          "opp": 271,
+          "pairs": 271,
+          "points": 105120,
+          "quiet": 76716,
+          "same": 2093,
+          "unpaired_opp": 0,
+          "unpaired_same": 1822
+        },
+        "diff_bp": 0.7899688420429515,
+        "event_states": {
+          "missing": 1,
+          "pending": 0,
+          "scored": 2363
+        },
+        "mean_opp_bp": 3.571557795435664,
+        "mean_same_bp": 2.781588953392712,
+        "paired_before_diff_bp": -6.586788588127511,
+        "paired_before_n": 270,
+        "paired_states": {
+          "missing": 1,
+          "pending": 0,
+          "scored": 270
+        },
+        "scorable": 270,
+        "scored_population": {
+          "iso_weeks": 52,
+          "negative": 114,
+          "positive": 156
+        },
+        "start_utc": "2024-09-01T00:00Z",
+        "stop_exclusive_utc": "2025-09-01T00:00Z"
+      },
+      {
+        "all_before": {
+          "opp": {
+            "mean_bp": 11.096293011491458,
+            "n": 322
+          },
+          "same": {
+            "mean_bp": 20.10095999814177,
+            "n": 2015
+          }
+        },
+        "counts": {
+          "cooldown": 25707,
+          "events": 2337,
+          "exceed": 5440,
+          "opp": 322,
+          "pairs": 322,
+          "points": 105120,
+          "quiet": 77076,
+          "same": 2015,
+          "unpaired_opp": 0,
+          "unpaired_same": 1693
+        },
+        "diff_bp": 1.3095288218590608,
+        "event_states": {
+          "missing": 0,
+          "pending": 0,
+          "scored": 2337
+        },
+        "mean_opp_bp": -2.310248565660493,
+        "mean_same_bp": -3.619777387519554,
+        "paired_before_diff_bp": -8.507365781446351,
+        "paired_before_n": 322,
+        "paired_states": {
+          "missing": 0,
+          "pending": 0,
+          "scored": 322
+        },
+        "scorable": 322,
+        "scored_population": {
+          "iso_weeks": 52,
+          "negative": 152,
+          "positive": 170
+        },
+        "start_utc": "2025-09-01T00:00Z",
+        "stop_exclusive_utc": "2026-09-01T00:00Z"
+      }
+    ]
+  },
+  "h2": {
+    "all": {
+      "counts": {
+        "eligible_controls": 1551014,
+        "empty": 244,
+        "hit": 17812,
+        "insufficient": 7268,
+        "missing_layer": 21,
+        "ordinary": 1552916,
+        "pairs": 17791,
+        "points": 1578240,
+        "unused_controls": 1533223
+      },
+      "horizons": {
+        "15": {
+          "directional_bp": {
+            "diff": 0.14952599156624793,
+            "mean_control": -1.2596836241768645,
+            "mean_hit": -1.1101576326106166
+          },
+          "hit_states": {
+            "missing": 2,
+            "pending": 0,
+            "scored": 17810
+          },
+          "rv_bp": {
+            "diff": 13.26572804860156,
+            "mean_control": 24.921121079425138,
+            "mean_hit": 38.1868491280267
+          },
+          "scorable": 17787,
+          "scored_population": {
+            "iso_weeks": 158,
+            "negative": 9031,
+            "positive": 8756
+          },
+          "states": {
+            "missing": 4,
+            "pending": 0,
+            "scored": 17787,
+            "unpaired": 21
+          }
+        },
+        "5": {
+          "directional_bp": {
+            "diff": 0.42514035170722886,
+            "mean_control": -1.02562427283523,
+            "mean_hit": -0.6004839211280012
+          },
+          "hit_states": {
+            "missing": 2,
+            "pending": 0,
+            "scored": 17810
+          },
+          "rv_bp": {
+            "diff": 9.134309075907376,
+            "mean_control": 13.992955090892625,
+            "mean_hit": 23.127264166800003
+          },
+          "scorable": 17787,
+          "scored_population": {
+            "iso_weeks": 158,
+            "negative": 9031,
+            "positive": 8756
+          },
+          "states": {
+            "missing": 4,
+            "pending": 0,
+            "scored": 17787,
+            "unpaired": 21
+          }
+        },
+        "60": {
+          "directional_bp": {
+            "diff": 1.0153514703426367,
+            "inference": {
+              "active_days": 1092,
+              "ci_bp": [
+                -1.0364643831712945,
+                3.176250152618104
+              ],
+              "confidence": 0.975,
+              "days": 1096,
+              "direction": "insufficient",
+              "mean_bp": 1.0153514703426367,
+              "minimum_met": true,
+              "n": 17783
+            },
+            "mean_control": -1.6335632253873844,
+            "mean_hit": -0.6182117550447476
+          },
+          "hit_states": {
+            "missing": 4,
+            "pending": 0,
+            "scored": 17808
+          },
+          "rv_bp": {
+            "diff": 17.41110258174206,
+            "inference": {
+              "active_days": 1092,
+              "ci_bp": [
+                14.92933564533612,
+                20.149874171770364
+              ],
+              "confidence": 0.975,
+              "days": 1096,
+              "direction": "positive",
+              "mean_bp": 17.41110258174206,
+              "minimum_met": true,
+              "n": 17783
+            },
+            "mean_control": 50.455449134536515,
+            "mean_hit": 67.86655171627858
+          },
+          "scorable": 17783,
+          "scored_population": {
+            "iso_weeks": 158,
+            "negative": 9029,
+            "positive": 8754
+          },
+          "states": {
+            "missing": 8,
+            "pending": 0,
+            "scored": 17783,
+            "unpaired": 21
+          }
+        }
+      },
+      "start_utc": "2023-09-01T00:00Z",
+      "stop_exclusive_utc": "2026-09-01T00:00Z"
+    },
+    "segments": [
+      {
+        "counts": {
+          "eligible_controls": 518008,
+          "empty": 118,
+          "hit": 5942,
+          "insufficient": 2852,
+          "missing_layer": 2,
+          "ordinary": 518128,
+          "pairs": 5940,
+          "points": 527040,
+          "unused_controls": 512068
+        },
+        "horizons": {
+          "15": {
+            "directional_bp": {
+              "diff": -1.424114403659844,
+              "mean_control": -0.49386451867986475,
+              "mean_hit": -1.9179789223397088
+            },
+            "hit_states": {
+              "missing": 0,
+              "pending": 0,
+              "scored": 5942
+            },
+            "rv_bp": {
+              "diff": 17.948204227978696,
+              "mean_control": 26.164507986123944,
+              "mean_hit": 44.112712214102636
+            },
+            "scorable": 5940,
+            "scored_population": {
+              "iso_weeks": 53,
+              "negative": 2979,
+              "positive": 2961
+            },
+            "states": {
+              "missing": 0,
+              "pending": 0,
+              "scored": 5940,
+              "unpaired": 2
+            }
+          },
+          "5": {
+            "directional_bp": {
+              "diff": -0.3758864304217106,
+              "mean_control": -0.8288333735896597,
+              "mean_hit": -1.2047198040113702
+            },
+            "hit_states": {
+              "missing": 0,
+              "pending": 0,
+              "scored": 5942
+            },
+            "rv_bp": {
+              "diff": 12.291903502327045,
+              "mean_control": 14.68888599938285,
+              "mean_hit": 26.980789501709896
+            },
+            "scorable": 5940,
+            "scored_population": {
+              "iso_weeks": 53,
+              "negative": 2979,
+              "positive": 2961
+            },
+            "states": {
+              "missing": 0,
+              "pending": 0,
+              "scored": 5940,
+              "unpaired": 2
+            }
+          },
+          "60": {
+            "directional_bp": {
+              "diff": 1.0212366343404982,
+              "mean_control": -2.338792959161621,
+              "mean_hit": -1.3175563248211226
+            },
+            "hit_states": {
+              "missing": 1,
+              "pending": 0,
+              "scored": 5941
+            },
+            "rv_bp": {
+              "diff": 23.016038389706154,
+              "mean_control": 53.77161058088078,
+              "mean_hit": 76.78764897058694
+            },
+            "scorable": 5939,
+            "scored_population": {
+              "iso_weeks": 53,
+              "negative": 2978,
+              "positive": 2961
+            },
+            "states": {
+              "missing": 1,
+              "pending": 0,
+              "scored": 5939,
+              "unpaired": 2
+            }
+          }
+        },
+        "start_utc": "2023-09-01T00:00Z",
+        "stop_exclusive_utc": "2024-09-01T00:00Z"
+      },
+      {
+        "counts": {
+          "eligible_controls": 513369,
+          "empty": 126,
+          "hit": 5907,
+          "insufficient": 4416,
+          "missing_layer": 19,
+          "ordinary": 515151,
+          "pairs": 5888,
+          "points": 525600,
+          "unused_controls": 507481
+        },
+        "horizons": {
+          "15": {
+            "directional_bp": {
+              "diff": 1.8424833255778439,
+              "mean_control": -1.9505405071726938,
+              "mean_hit": -0.10805718159484991
+            },
+            "hit_states": {
+              "missing": 2,
+              "pending": 0,
+              "scored": 5905
+            },
+            "rv_bp": {
+              "diff": 11.750731768077632,
+              "mean_control": 25.264430894309545,
+              "mean_hit": 37.01516266238718
+            },
+            "scorable": 5884,
+            "scored_population": {
+              "iso_weeks": 53,
+              "negative": 3016,
+              "positive": 2868
+            },
+            "states": {
+              "missing": 4,
+              "pending": 0,
+              "scored": 5884,
+              "unpaired": 19
+            }
+          },
+          "5": {
+            "directional_bp": {
+              "diff": 0.959920136412643,
+              "mean_control": -1.1360204888194436,
+              "mean_hit": -0.1761003524068006
+            },
+            "hit_states": {
+              "missing": 2,
+              "pending": 0,
+              "scored": 5905
+            },
+            "rv_bp": {
+              "diff": 7.972740160845679,
+              "mean_control": 14.267962008600676,
+              "mean_hit": 22.240702169446354
+            },
+            "scorable": 5884,
+            "scored_population": {
+              "iso_weeks": 53,
+              "negative": 3016,
+              "positive": 2868
+            },
+            "states": {
+              "missing": 4,
+              "pending": 0,
+              "scored": 5884,
+              "unpaired": 19
+            }
+          },
+          "60": {
+            "directional_bp": {
+              "diff": 0.24991683247111618,
+              "mean_control": -1.9697817260223425,
+              "mean_hit": -1.7198648935512262
+            },
+            "hit_states": {
+              "missing": 3,
+              "pending": 0,
+              "scored": 5904
+            },
+            "rv_bp": {
+              "diff": 15.12939491809106,
+              "mean_control": 50.57881698940667,
+              "mean_hit": 65.70821190749773
+            },
+            "scorable": 5881,
+            "scored_population": {
+              "iso_weeks": 53,
+              "negative": 3015,
+              "positive": 2866
+            },
+            "states": {
+              "missing": 7,
+              "pending": 0,
+              "scored": 5881,
+              "unpaired": 19
+            }
+          }
+        },
+        "start_utc": "2024-09-01T00:00Z",
+        "stop_exclusive_utc": "2025-09-01T00:00Z"
+      },
+      {
+        "counts": {
+          "eligible_controls": 519637,
+          "hit": 5963,
+          "ordinary": 519637,
+          "pairs": 5963,
+          "points": 525600,
+          "unused_controls": 513674
+        },
+        "horizons": {
+          "15": {
+            "directional_bp": {
+              "diff": 0.04656825122057562,
+              "mean_control": -1.3408447154236733,
+              "mean_hit": -1.2942764642030977
+            },
+            "hit_states": {
+              "missing": 0,
+              "pending": 0,
+              "scored": 5963
+            },
+            "rv_bp": {
+              "diff": 10.096237793545816,
+              "mean_control": 23.34376854268679,
+              "mean_hit": 33.44000633623261
+            },
+            "scorable": 5963,
+            "scored_population": {
+              "iso_weeks": 53,
+              "negative": 3036,
+              "positive": 2927
+            },
+            "states": {
+              "missing": 0,
+              "pending": 0,
+              "scored": 5963
+            }
+          },
+          "5": {
+            "directional_bp": {
+              "diff": 0.6953826513280982,
+              "mean_control": -1.1127224795545956,
+              "mean_hit": -0.41733982822649746
+            },
+            "hit_states": {
+              "missing": 0,
+              "pending": 0,
+              "scored": 5963
+            },
+            "rv_bp": {
+              "diff": 7.1350738928267425,
+              "mean_control": 13.028344944954995,
+              "mean_hit": 20.163418837781737
+            },
+            "scorable": 5963,
+            "scored_population": {
+              "iso_weeks": 53,
+              "negative": 3036,
+              "positive": 2927
+            },
+            "states": {
+              "missing": 0,
+              "pending": 0,
+              "scored": 5963
+            }
+          },
+          "60": {
+            "directional_bp": {
+              "diff": 1.7643987814845303,
+              "mean_control": -0.599576911263725,
+              "mean_hit": 1.1648218702208053
+            },
+            "hit_states": {
+              "missing": 0,
+              "pending": 0,
+              "scored": 5963
+            },
+            "rv_bp": {
+              "diff": 14.079056465094865,
+              "mean_control": 47.03096327434367,
+              "mean_hit": 61.110019739438535
+            },
+            "scorable": 5963,
+            "scored_population": {
+              "iso_weeks": 53,
+              "negative": 3036,
+              "positive": 2927
+            },
+            "states": {
+              "missing": 0,
+              "pending": 0,
+              "scored": 5963
+            }
+          }
+        },
+        "start_utc": "2025-09-01T00:00Z",
+        "stop_exclusive_utc": "2026-09-01T00:00Z"
+      }
+    ]
+  },
+  "h3": {
+    "all": {
+      "all_folds_passed": true,
+      "diff_bp": -0.2398062961263673,
+      "inference": {
+        "active_days": 730,
+        "ci_bp": [
+          -0.5240908538000822,
+          0.04013996229807369
+        ],
+        "confidence": 0.95,
+        "days": 730,
+        "direction": "insufficient",
+        "mean_bp": -0.2398062961263673,
+        "minimum_met": true,
+        "n": 17507
+      },
+      "mae_bp": {
+        "baseline": 26.34388371233211,
+        "extended": 26.583690008458483,
+        "naive": 29.186389074800392
+      },
+      "scorable": 17507,
+      "start_utc": "2024-09-01T00:00Z",
+      "states": {
+        "missing_both": 2,
+        "missing_input": 5,
+        "missing_target": 6,
+        "pending": 0,
+        "scored": 17507
+      },
+      "stop_exclusive_utc": "2026-09-01T00:00Z",
+      "test_hours": 17520
+    },
+    "folds": [
+      {
+        "baseline": {
+          "intercept": 73.61277852512757,
+          "mu": [
+            73.81644614686684,
+            46.34294896577563
+          ],
+          "scales": [
+            63.314845802874125,
+            33.34914896122449
+          ],
+          "slopes": [
+            12.003973473485193,
+            21.645009416422983
+          ]
+        },
+        "cutoff": 1725148800000,
+        "end": 1727740800000,
+        "excluded_immature": 1,
+        "excluded_invalid": 5,
+        "extended": {
+          "intercept": 73.61277852512757,
+          "mu": [
+            73.81644614686684,
+            46.34294896577563,
+            19.83860687582619,
+            0.07168778647078503
+          ],
+          "scales": [
+            63.314845802874125,
+            33.34914896122449,
+            0.8754837308599754,
+            0.05485903860942129
+          ],
+          "slopes": [
+            8.45691898708267,
+            12.222228919818317,
+            15.455846941060265,
+            -1.880613127674978
+          ]
+        },
+        "history": 8784,
+        "last_training_due": 1725145260000,
+        "month": "2024-09",
+        "passed": true,
+        "states": {
+          "scored": 720
+        },
+        "test": 720,
+        "train": 8778
+      },
+      {
+        "baseline": {
+          "intercept": 73.07529631554812,
+          "mu": [
+            73.27855421235378,
+            46.142876143317075
+          ],
+          "scales": [
+            62.05150338750831,
+            32.682768458788104
+          ],
+          "slopes": [
+            11.140298342824241,
+            21.8408542402765
+          ]
+        },
+        "cutoff": 1727740800000,
+        "end": 1730419200000,
+        "excluded_immature": 1,
+        "excluded_invalid": 5,
+        "extended": {
+          "intercept": 73.07529631554812,
+          "mu": [
+            73.27855421235378,
+            46.142876143317075,
+            19.842948756153962,
+            0.07203042153868242
+          ],
+          "scales": [
+            62.05150338750831,
+            32.682768458788104,
+            0.8657808819428637,
+            0.05513043155683589
+          ],
+          "slopes": [
+            7.806482350431649,
+            12.918555578950137,
+            14.565699362166507,
+            -1.8646695314664574
+          ]
+        },
+        "history": 9504,
+        "last_training_due": 1727737260000,
+        "month": "2024-10",
+        "passed": true,
+        "states": {
+          "missing_both": 1,
+          "missing_input": 2,
+          "missing_target": 3,
+          "scored": 738
+        },
+        "test": 744,
+        "train": 9498
+      },
+      {
+        "baseline": {
+          "intercept": 72.1592445193636,
+          "mu": [
+            72.3750321149674,
+            45.617746919776245
+          ],
+          "scales": [
+            60.853604411921324,
+            32.001041367198034
+          ],
+          "slopes": [
+            10.619502990323767,
+            21.911600833253534
+          ]
+        },
+        "cutoff": 1730419200000,
+        "end": 1733011200000,
+        "excluded_immature": 1,
+        "excluded_invalid": 11,
+        "extended": {
+          "intercept": 72.1592445193636,
+          "mu": [
+            72.3750321149674,
+            45.617746919776245,
+            19.848416933379497,
+            0.07277260209279071
+          ],
+          "scales": [
+            60.853604411921324,
+            32.001041367198034,
+            0.8617135827200313,
+            0.05569343571396756
+          ],
+          "slopes": [
+            7.636199501564142,
+            13.484383151474805,
+            13.568260920000466,
+            -1.8766529071911853
+          ]
+        },
+        "history": 10248,
+        "last_training_due": 1730415660000,
+        "month": "2024-11",
+        "passed": true,
+        "states": {
+          "scored": 720
+        },
+        "test": 720,
+        "train": 10236
+      },
+      {
+        "baseline": {
+          "intercept": 72.98844709133269,
+          "mu": [
+            73.21291489061932,
+            46.20012078040608
+          ],
+          "scales": [
+            60.614639357143965,
+            31.837222510770665
+          ],
+          "slopes": [
+            9.931657055306356,
+            22.837778191278737
+          ]
+        },
+        "cutoff": 1733011200000,
+        "end": 1735689600000,
+        "excluded_immature": 1,
+        "excluded_invalid": 11,
+        "extended": {
+          "intercept": 72.98844709133269,
+          "mu": [
+            73.21291489061932,
+            46.20012078040608,
+            19.88881385901213,
+            0.07238711388663965
+          ],
+          "scales": [
+            60.614639357143965,
+            31.837222510770665,
+            0.8710264432209099,
+            0.055824093956201574
+          ],
+          "slopes": [
+            7.243550495938853,
+            14.170139873885066,
+            13.490400621494471,
+            -1.8671974614752755
+          ]
+        },
+        "history": 10968,
+        "last_training_due": 1733007660000,
+        "month": "2024-12",
+        "passed": true,
+        "states": {
+          "scored": 744
+        },
+        "test": 744,
+        "train": 10956
+      },
+      {
+        "baseline": {
+          "intercept": 73.49221315256096,
+          "mu": [
+            73.73234901646525,
+            46.525669740188846
+          ],
+          "scales": [
+            60.66401868898016,
+            31.74045911804611
+          ],
+          "slopes": [
+            9.078460046854168,
+            23.4410736379923
+          ]
+        },
+        "cutoff": 1735689600000,
+        "end": 1738368000000,
+        "excluded_immature": 1,
+        "excluded_invalid": 11,
+        "extended": {
+          "intercept": 73.49221315256096,
+          "mu": [
+            73.73234901646525,
+            46.525669740188846,
+            19.915750909188528,
+            0.07266878524610751
+          ],
+          "scales": [
+            60.66401868898016,
+            31.74045911804611,
+            0.8704959122803992,
+            0.056117848914792025
+          ],
+          "slopes": [
+            6.300967718852587,
+            14.620583478595131,
+            13.837773560801738,
+            -1.8012281656993934
+          ]
+        },
+        "history": 11712,
+        "last_training_due": 1735686060000,
+        "month": "2025-01",
+        "passed": true,
+        "states": {
+          "missing_both": 1,
+          "missing_input": 2,
+          "missing_target": 2,
+          "scored": 739
+        },
+        "test": 744,
+        "train": 11700
+      },
+      {
+        "baseline": {
+          "intercept": 73.76782378774178,
+          "mu": [
+            74.02259878030266,
+            46.79404477358029
+          ],
+          "scales": [
+            60.91692188307757,
+            32.07591717181056
+          ],
+          "slopes": [
+            9.458546432429696,
+            23.206973925558632
+          ]
+        },
+        "cutoff": 1738368000000,
+        "end": 1740787200000,
+        "excluded_immature": 1,
+        "excluded_invalid": 16,
+        "extended": {
+          "intercept": 73.76782378774178,
+          "mu": [
+            74.02259878030266,
+            46.79404477358029,
+            19.93202263612463,
+            0.072724536968873
+          ],
+          "scales": [
+            60.91692188307757,
+            32.07591717181056,
+            0.8697206884060276,
+            0.05616890819449433
+          ],
+          "slopes": [
+            6.596692358743246,
+            14.477879342543567,
+            13.799588977142939,
+            -1.9063456337203812
+          ]
+        },
+        "history": 12456,
+        "last_training_due": 1738364460000,
+        "month": "2025-02",
+        "passed": true,
+        "states": {
+          "scored": 672
+        },
+        "test": 672,
+        "train": 12439
+      },
+      {
+        "baseline": {
+          "intercept": 73.81798772806104,
+          "mu": [
+            74.07802080345088,
+            46.83053332327364
+          ],
+          "scales": [
+            60.90926566269646,
+            32.15754776992326
+          ],
+          "slopes": [
+            8.882481892648862,
+            24.27606357754734
+          ]
+        },
+        "cutoff": 1740787200000,
+        "end": 1743465600000,
+        "excluded_immature": 1,
+        "excluded_invalid": 16,
+        "extended": {
+          "intercept": 73.81798772806104,
+          "mu": [
+            74.07802080345088,
+            46.83053332327364,
+            19.93882720518503,
+            0.07284092575959196
+          ],
+          "scales": [
+            60.90926566269646,
+            32.15754776992326,
+            0.8683175672414372,
+            0.056295692320704284
+          ],
+          "slopes": [
+            5.940962396029286,
+            15.689686026206324,
+            13.688155071228666,
+            -1.7527588384682662
+          ]
+        },
+        "history": 13128,
+        "last_training_due": 1740783660000,
+        "month": "2025-03",
+        "passed": true,
+        "states": {
+          "scored": 744
+        },
+        "test": 744,
+        "train": 13111
+      },
+      {
+        "baseline": {
+          "intercept": 74.4668158487696,
+          "mu": [
+            74.74824776192862,
+            47.227908603635136
+          ],
+          "scales": [
+            61.57330125070303,
+            32.438167088408335
+          ],
+          "slopes": [
+            8.849404056283444,
+            25.246966371522245
+          ]
+        },
+        "cutoff": 1743465600000,
+        "end": 1746057600000,
+        "excluded_immature": 1,
+        "excluded_invalid": 16,
+        "extended": {
+          "intercept": 74.4668158487696,
+          "mu": [
+            74.74824776192862,
+            47.227908603635136,
+            19.951771554396757,
+            0.07292260899201847
+          ],
+          "scales": [
+            61.57330125070303,
+            32.438167088408335,
+            0.8665718505641145,
+            0.05640298619477125
+          ],
+          "slopes": [
+            6.147072074507164,
+            16.879120708647612,
+            13.109521741867935,
+            -1.730756906391614
+          ]
+        },
+        "history": 13872,
+        "last_training_due": 1743462060000,
+        "month": "2025-04",
+        "passed": true,
+        "states": {
+          "scored": 720
+        },
+        "test": 720,
+        "train": 13855
+      },
+      {
+        "baseline": {
+          "intercept": 74.41369894567194,
+          "mu": [
+            74.70141085165686,
+            47.2177413063634
+          ],
+          "scales": [
+            61.39089295465046,
+            32.41409909766812
+          ],
+          "slopes": [
+            8.416333258803967,
+            25.62168236422402
+          ]
+        },
+        "cutoff": 1746057600000,
+        "end": 1748736000000,
+        "excluded_immature": 1,
+        "excluded_invalid": 16,
+        "extended": {
+          "intercept": 74.41369894567194,
+          "mu": [
+            74.70141085165686,
+            47.2177413063634,
+            19.96167372928856,
+            0.07311335504650049
+          ],
+          "scales": [
+            61.39089295465046,
+            32.41409909766812,
+            0.8650044719201605,
+            0.056746600317873756
+          ],
+          "slopes": [
+            5.602684390767508,
+            17.419270329200206,
+            13.035822467649409,
+            -1.7152718596084833
+          ]
+        },
+        "history": 14592,
+        "last_training_due": 1746054060000,
+        "month": "2025-05",
+        "passed": true,
+        "states": {
+          "scored": 744
+        },
+        "test": 744,
+        "train": 14575
+      },
+      {
+        "baseline": {
+          "intercept": 73.57736991238764,
+          "mu": [
+            73.85044857187178,
+            46.714952686080345
+          ],
+          "scales": [
+            60.488981383334085,
+            31.910277539951093
+          ],
+          "slopes": [
+            8.045250334721434,
+            25.547746493754747
+          ]
+        },
+        "cutoff": 1748736000000,
+        "end": 1751328000000,
+        "excluded_immature": 1,
+        "excluded_invalid": 16,
+        "extended": {
+          "intercept": 73.57736991238764,
+          "mu": [
+            73.85044857187178,
+            46.714952686080345,
+            19.974221026251097,
+            0.07370324624781323
+          ],
+          "scales": [
+            60.488981383334085,
+            31.910277539951093,
+            0.8598019732594913,
+            0.05716171581595659
+          ],
+          "slopes": [
+            5.630518536849989,
+            18.180327217252213,
+            11.64788996482562,
+            -1.8024258070242931
+          ]
+        },
+        "history": 15336,
+        "last_training_due": 1748732460000,
+        "month": "2025-06",
+        "passed": true,
+        "states": {
+          "scored": 720
+        },
+        "test": 720,
+        "train": 15319
+      },
+      {
+        "baseline": {
+          "intercept": 72.46651446108591,
+          "mu": [
+            72.73732398567684,
+            46.022490572164564
+          ],
+          "scales": [
+            59.73891079656432,
+            31.548384967227527
+          ],
+          "slopes": [
+            7.812688558885927,
+            25.552237394350374
+          ]
+        },
+        "cutoff": 1751328000000,
+        "end": 1754006400000,
+        "excluded_immature": 1,
+        "excluded_invalid": 16,
+        "extended": {
+          "intercept": 72.46651446108591,
+          "mu": [
+            72.73732398567684,
+            46.022490572164564,
+            19.975373429172915,
+            0.07435513126219992
+          ],
+          "scales": [
+            59.73891079656432,
+            31.548384967227527,
+            0.8553179769839151,
+            0.05766156542302225
+          ],
+          "slopes": [
+            5.6826019005033555,
+            18.771864106717732,
+            10.630188782510547,
+            -1.9171336207394982
+          ]
+        },
+        "history": 16056,
+        "last_training_due": 1751324460000,
+        "month": "2025-07",
+        "passed": true,
+        "states": {
+          "scored": 744
+        },
+        "test": 744,
+        "train": 16039
+      },
+      {
+        "baseline": {
+          "intercept": 71.34259887904425,
+          "mu": [
+            71.60503334334994,
+            45.33012656198452
+          ],
+          "scales": [
+            59.00313311255995,
+            31.18572637702011
+          ],
+          "slopes": [
+            7.368058386689388,
+            25.760609640956787
+          ]
+        },
+        "cutoff": 1754006400000,
+        "end": 1756684800000,
+        "excluded_immature": 1,
+        "excluded_invalid": 16,
+        "extended": {
+          "intercept": 71.34259887904425,
+          "mu": [
+            71.60503334334994,
+            45.33012656198452,
+            19.97597000455575,
+            0.07514707965731836
+          ],
+          "scales": [
+            59.00313311255995,
+            31.18572637702011,
+            0.8513979397009044,
+            0.05843766445207412
+          ],
+          "slopes": [
+            5.571406224976285,
+            19.411101158668334,
+            9.72669765673422,
+            -2.0796473597464793
+          ]
+        },
+        "history": 16800,
+        "last_training_due": 1754002860000,
+        "month": "2025-08",
+        "passed": true,
+        "states": {
+          "missing_input": 1,
+          "missing_target": 1,
+          "scored": 742
+        },
+        "test": 744,
+        "train": 16783
+      },
+      {
+        "baseline": {
+          "intercept": 70.36851948539002,
+          "mu": [
+            70.62871490960676,
+            44.76911763822396
+          ],
+          "scales": [
+            58.33372139401909,
+            30.86679074527857
+          ],
+          "slopes": [
+            7.149615850110976,
+            25.705655863278945
+          ]
+        },
+        "cutoff": 1756684800000,
+        "end": 1759276800000,
+        "excluded_immature": 1,
+        "excluded_invalid": 18,
+        "extended": {
+          "intercept": 70.36851948539002,
+          "mu": [
+            70.62871490960676,
+            44.76911763822396,
+            19.97457576001111,
+            0.07594054555928334
+          ],
+          "scales": [
+            58.33372139401909,
+            30.86679074527857,
+            0.8460068140338298,
+            0.05937415443914583
+          ],
+          "slopes": [
+            5.545216880212131,
+            19.665338318838263,
+            9.11964079178059,
+            -2.136610933247017
+          ]
+        },
+        "history": 17544,
+        "last_training_due": 1756681260000,
+        "month": "2025-09",
+        "passed": true,
+        "states": {
+          "scored": 720
+        },
+        "test": 720,
+        "train": 17525
+      },
+      {
+        "baseline": {
+          "intercept": 69.1687234743833,
+          "mu": [
+            69.42374195336835,
+            44.016868480987895
+          ],
+          "scales": [
+            57.73116059924538,
+            30.598506610293626
+          ],
+          "slopes": [
+            6.922129406386155,
+            25.857307299942054
+          ]
+        },
+        "cutoff": 1759276800000,
+        "end": 1761955200000,
+        "excluded_immature": 1,
+        "excluded_invalid": 18,
+        "extended": {
+          "intercept": 69.1687234743833,
+          "mu": [
+            69.42374195336835,
+            44.016868480987895,
+            19.96574557600551,
+            0.07701002271741339
+          ],
+          "scales": [
+            57.73116059924538,
+            30.598506610293626,
+            0.8431768409112367,
+            0.06042967872958799
+          ],
+          "slopes": [
+            5.5226105132120935,
+            20.12199872352346,
+            8.478634254966423,
+            -2.212216899747653
+          ]
+        },
+        "history": 18264,
+        "last_training_due": 1759273260000,
+        "month": "2025-10",
+        "passed": true,
+        "states": {
+          "scored": 744
+        },
+        "test": 744,
+        "train": 18245
+      },
+      {
+        "baseline": {
+          "intercept": 69.09011184909139,
+          "mu": [
+            69.34357191956535,
+            43.931154202396016
+          ],
+          "scales": [
+            57.80760653004768,
+            30.748271295444265
+          ],
+          "slopes": [
+            8.375202100822563,
+            24.13398299263394
+          ]
+        },
+        "cutoff": 1761955200000,
+        "end": 1764547200000,
+        "excluded_immature": 1,
+        "excluded_invalid": 18,
+        "extended": {
+          "intercept": 69.09011184909139,
+          "mu": [
+            69.34357191956535,
+            43.931154202396016,
+            19.973062381872467,
+            0.07745418468028288
+          ],
+          "scales": [
+            57.80760653004768,
+            30.748271295444265,
+            0.8407096358111267,
+            0.06069870318643699
+          ],
+          "slopes": [
+            6.684880712447175,
+            18.377045818013055,
+            8.953709254041396,
+            -2.2375885698859097
+          ]
+        },
+        "history": 19008,
+        "last_training_due": 1761951660000,
+        "month": "2025-11",
+        "passed": true,
+        "states": {
+          "scored": 720
+        },
+        "test": 720,
+        "train": 18989
+      },
+      {
+        "baseline": {
+          "intercept": 69.45386232630557,
+          "mu": [
+            69.70691028529328,
+            44.15704296658788
+          ],
+          "scales": [
+            57.59952893366268,
+            30.58985678955672
+          ],
+          "slopes": [
+            7.960258417789074,
+            24.461574023833776
+          ]
+        },
+        "cutoff": 1764547200000,
+        "end": 1767225600000,
+        "excluded_immature": 1,
+        "excluded_invalid": 18,
+        "extended": {
+          "intercept": 69.45386232630557,
+          "mu": [
+            69.70691028529328,
+            44.15704296658788,
+            19.973325572774314,
+            0.07760007027666065
+          ],
+          "scales": [
+            57.59952893366268,
+            30.58985678955672,
+            0.8381321045242623,
+            0.06080242216377218
+          ],
+          "slopes": [
+            6.230500138738157,
+            18.726706342230486,
+            8.971169155497767,
+            -2.1818036806506083
+          ]
+        },
+        "history": 19728,
+        "last_training_due": 1764543660000,
+        "month": "2025-12",
+        "passed": true,
+        "states": {
+          "scored": 744
+        },
+        "test": 744,
+        "train": 19709
+      },
+      {
+        "baseline": {
+          "intercept": 69.21798203584143,
+          "mu": [
+            69.47389271586842,
+            44.05080989918488
+          ],
+          "scales": [
+            57.328313229417596,
+            30.405835229568442
+          ],
+          "slopes": [
+            7.723995178976402,
+            24.58161699147998
+          ]
+        },
+        "cutoff": 1767225600000,
+        "end": 1769904000000,
+        "excluded_immature": 1,
+        "excluded_invalid": 18,
+        "extended": {
+          "intercept": 69.21798203584143,
+          "mu": [
+            69.47389271586842,
+            44.05080989918488,
+            19.96125125839555,
+            0.07774650621637183
+          ],
+          "scales": [
+            57.328313229417596,
+            30.405835229568442,
+            0.8430475822370376,
+            0.060882996440468184
+          ],
+          "slopes": [
+            5.9333281727177,
+            18.832786371135764,
+            9.054567905124978,
+            -2.138209568279137
+          ]
+        },
+        "history": 20472,
+        "last_training_due": 1767222060000,
+        "month": "2026-01",
+        "passed": true,
+        "states": {
+          "scored": 744
+        },
+        "test": 744,
+        "train": 20453
+      },
+      {
+        "baseline": {
+          "intercept": 68.75018092284049,
+          "mu": [
+            68.99775921616437,
+            43.774854355241786
+          ],
+          "scales": [
+            57.07675986875049,
+            30.332358559363684
+          ],
+          "slopes": [
+            7.7182934685662055,
+            24.512276600571738
+          ]
+        },
+        "cutoff": 1769904000000,
+        "end": 1772323200000,
+        "excluded_immature": 1,
+        "excluded_invalid": 18,
+        "extended": {
+          "intercept": 68.75018092284049,
+          "mu": [
+            68.99775921616437,
+            43.774854355241786,
+            19.949222117107475,
+            0.07823105461811551
+          ],
+          "scales": [
+            57.07675986875049,
+            30.332358559363684,
+            0.8471941416008733,
+            0.06126935872308548
+          ],
+          "slopes": [
+            5.863756831209801,
+            18.69539938479827,
+            9.195913359511861,
+            -2.200613954865113
+          ]
+        },
+        "history": 21216,
+        "last_training_due": 1769900460000,
+        "month": "2026-02",
+        "passed": true,
+        "states": {
+          "scored": 672
+        },
+        "test": 672,
+        "train": 21197
+      },
+      {
+        "baseline": {
+          "intercept": 69.746772684462,
+          "mu": [
+            69.9956191588058,
+            44.4310480591021
+          ],
+          "scales": [
+            57.81313208927776,
+            30.83277314290775
+          ],
+          "slopes": [
+            7.668729344328568,
+            25.37851488070659
+          ]
+        },
+        "cutoff": 1772323200000,
+        "end": 1775001600000,
+        "excluded_immature": 1,
+        "excluded_invalid": 18,
+        "extended": {
+          "intercept": 69.746772684462,
+          "mu": [
+            69.9956191588058,
+            44.4310480591021,
+            19.950209672673108,
+            0.0780537656703553
+          ],
+          "scales": [
+            57.81313208927776,
+            30.83277314290775,
+            0.8452094433062741,
+            0.06112467813021951
+          ],
+          "slopes": [
+            5.919018751571865,
+            20.047441679194826,
+            8.503723529393374,
+            -2.1106740445966605
+          ]
+        },
+        "history": 21888,
+        "last_training_due": 1772319660000,
+        "month": "2026-03",
+        "passed": true,
+        "states": {
+          "scored": 744
+        },
+        "test": 744,
+        "train": 21869
+      },
+      {
+        "baseline": {
+          "intercept": 70.1336574308898,
+          "mu": [
+            70.39376321402175,
+            44.650161713020026
+          ],
+          "scales": [
+            57.634063020513125,
+            30.682124500813615
+          ],
+          "slopes": [
+            7.586014529400629,
+            25.208193376146323
+          ]
+        },
+        "cutoff": 1775001600000,
+        "end": 1777593600000,
+        "excluded_immature": 1,
+        "excluded_invalid": 18,
+        "extended": {
+          "intercept": 70.1336574308898,
+          "mu": [
+            70.39376321402175,
+            44.650161713020026,
+            19.94912401381047,
+            0.07804413749451085
+          ],
+          "scales": [
+            57.634063020513125,
+            30.682124500813615,
+            0.8411567619820248,
+            0.0610682862030105
+          ],
+          "slopes": [
+            5.85908850761798,
+            19.966910648645737,
+            8.362882028256339,
+            -2.0810680718807006
+          ]
+        },
+        "history": 22632,
+        "last_training_due": 1774998060000,
+        "month": "2026-04",
+        "passed": true,
+        "states": {
+          "scored": 720
+        },
+        "test": 720,
+        "train": 22613
+      },
+      {
+        "baseline": {
+          "intercept": 69.76882706166279,
+          "mu": [
+            70.0264220387309,
+            44.42985455980397
+          ],
+          "scales": [
+            57.13890485044646,
+            30.399611720735603
+          ],
+          "slopes": [
+            7.297252935227302,
+            25.15851973690726
+          ]
+        },
+        "cutoff": 1777593600000,
+        "end": 1780272000000,
+        "excluded_immature": 1,
+        "excluded_invalid": 18,
+        "extended": {
+          "intercept": 69.76882706166279,
+          "mu": [
+            70.0264220387309,
+            44.42985455980397,
+            19.939367248324235,
+            0.07831115509927905
+          ],
+          "scales": [
+            57.13890485044646,
+            30.399611720735603,
+            0.8398575272199182,
+            0.061205681000602426
+          ],
+          "slopes": [
+            5.6146662457575705,
+            19.99489946828033,
+            8.206211221854751,
+            -2.072349451291157
+          ]
+        },
+        "history": 23352,
+        "last_training_due": 1777590060000,
+        "month": "2026-05",
+        "passed": true,
+        "states": {
+          "scored": 744
+        },
+        "test": 744,
+        "train": 23333
+      },
+      {
+        "baseline": {
+          "intercept": 69.07067786582797,
+          "mu": [
+            69.32481114715966,
+            43.99484415865977
+          ],
+          "scales": [
+            56.64799219465962,
+            30.148407186795993
+          ],
+          "slopes": [
+            7.110896819035627,
+            25.1343472744297
+          ]
+        },
+        "cutoff": 1780272000000,
+        "end": 1782864000000,
+        "excluded_immature": 1,
+        "excluded_invalid": 18,
+        "extended": {
+          "intercept": 69.07067786582797,
+          "mu": [
+            69.32481114715966,
+            43.99484415865977,
+            19.92575196033839,
+            0.07880906305845045
+          ],
+          "scales": [
+            56.64799219465962,
+            30.148407186795993,
+            0.8409286865949808,
+            0.061574627092184406
+          ],
+          "slopes": [
+            5.455533303112567,
+            19.97484810729641,
+            8.15327235353861,
+            -2.1000772200770013
+          ]
+        },
+        "history": 24096,
+        "last_training_due": 1780268460000,
+        "month": "2026-06",
+        "passed": true,
+        "states": {
+          "scored": 720
+        },
+        "test": 720,
+        "train": 24077
+      },
+      {
+        "baseline": {
+          "intercept": 69.31843057768735,
+          "mu": [
+            69.57955805477413,
+            44.17597158978523
+          ],
+          "scales": [
+            56.65449678313257,
+            30.09465195018084
+          ],
+          "slopes": [
+            6.8846019581052715,
+            25.367847653895343
+          ]
+        },
+        "cutoff": 1782864000000,
+        "end": 1785542400000,
+        "excluded_immature": 1,
+        "excluded_invalid": 18,
+        "extended": {
+          "intercept": 69.31843057768735,
+          "mu": [
+            69.57955805477413,
+            44.17597158978523,
+            19.92120533627038,
+            0.07884717689142613
+          ],
+          "scales": [
+            56.65449678313257,
+            30.09465195018084,
+            0.8396024528362829,
+            0.06159949173575323
+          ],
+          "slopes": [
+            5.293858935746854,
+            20.33164155108294,
+            7.923767556554887,
+            -2.1033665226003375
+          ]
+        },
+        "history": 24816,
+        "last_training_due": 1782860460000,
+        "month": "2026-07",
+        "passed": true,
+        "states": {
+          "scored": 744
+        },
+        "test": 744,
+        "train": 24797
+      },
+      {
+        "baseline": {
+          "intercept": 68.79498030545048,
+          "mu": [
+            69.04933143751545,
+            43.856451073571115
+          ],
+          "scales": [
+            56.18235837042049,
+            29.849213992437285
+          ],
+          "slopes": [
+            6.673633603804845,
+            25.35172892322786
+          ]
+        },
+        "cutoff": 1785542400000,
+        "end": 1788220800000,
+        "excluded_immature": 1,
+        "excluded_invalid": 18,
+        "extended": {
+          "intercept": 68.79498030545048,
+          "mu": [
+            69.04933143751545,
+            43.856451073571115,
+            19.90642913641595,
+            0.07926809820460659
+          ],
+          "scales": [
+            56.18235837042049,
+            29.849213992437285,
+            0.8419222849389836,
+            0.062125142162980006
+          ],
+          "slopes": [
+            5.097665921119712,
+            20.355869837802747,
+            7.854265754761724,
+            -2.0785958077408444
+          ]
+        },
+        "history": 25560,
+        "last_training_due": 1785538860000,
+        "month": "2026-08",
+        "passed": true,
+        "states": {
+          "scored": 744
+        },
+        "test": 744,
+        "train": 25541
+      }
+    ],
+    "segments": [
+      {
+        "all_folds_passed": true,
+        "diff_bp": -1.1974714082641114,
+        "mae_bp": {
+          "baseline": 26.49249279764595,
+          "extended": 27.689964205910066,
+          "naive": 29.347371161055033
+        },
+        "scorable": 8747,
+        "start_utc": "2024-09-01T00:00Z",
+        "states": {
+          "missing_both": 2,
+          "missing_input": 5,
+          "missing_target": 6,
+          "pending": 0,
+          "scored": 8747
+        },
+        "stop_exclusive_utc": "2025-09-01T00:00Z",
+        "test_hours": 8760
+      },
+      {
+        "all_folds_passed": true,
+        "diff_bp": 0.7164376234933642,
+        "mae_bp": {
+          "baseline": 26.1954951656152,
+          "extended": 25.479057542121836,
+          "naive": 29.025645888902066
+        },
+        "scorable": 8760,
+        "start_utc": "2025-09-01T00:00Z",
+        "states": {
+          "missing_both": 0,
+          "missing_input": 0,
+          "missing_target": 0,
+          "pending": 0,
+          "scored": 8760
+        },
+        "stop_exclusive_utc": "2026-09-01T00:00Z",
+        "test_hours": 8760
+      }
+    ],
+    "training_only": {
+      "start_utc": "2023-09-01T00:00Z",
+      "states": {
+        "missing_both": 1,
+        "missing_input": 2,
+        "missing_target": 2,
+        "scored": 8779
+      },
+      "stop_exclusive_utc": "2024-09-01T00:00Z",
+      "total_hours": 8784
+    }
+  },
+  "monthly": [
+    {
+      "h1": {
+        "cooldown": 1705,
+        "events": 155,
+        "exceed": 331,
+        "gap": 1,
+        "opp": 10,
+        "pairs": 10,
+        "points": 8640,
+        "quiet": 6779,
+        "same": 145,
+        "unpaired_opp": 0,
+        "unpaired_same": 135
+      },
+      "h2": {
+        "eligible_controls": 41261,
+        "empty": 19,
+        "hit": 433,
+        "insufficient": 1426,
+        "ordinary": 41322,
+        "pairs": 433,
+        "points": 43200,
+        "unused_controls": 40828
+      },
+      "h3": {
+        "missing_input": 1,
+        "missing_target": 1,
+        "scored": 718
+      },
+      "month": "2023-09",
+      "start": 1693526400000
+    },
+    {
+      "h1": {
+        "cooldown": 1815,
+        "events": 165,
+        "exceed": 361,
+        "opp": 18,
+        "pairs": 18,
+        "points": 8928,
+        "quiet": 6948,
+        "same": 147,
+        "unpaired_opp": 0,
+        "unpaired_same": 129
+      },
+      "h2": {
+        "eligible_controls": 44088,
+        "hit": 552,
+        "ordinary": 44088,
+        "pairs": 552,
+        "points": 44640,
+        "unused_controls": 43536
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2023-10",
+      "start": 1696118400000
+    },
+    {
+      "h1": {
+        "cooldown": 1980,
+        "events": 179,
+        "exceed": 405,
+        "gap": 17,
+        "opp": 13,
+        "pairs": 13,
+        "points": 8640,
+        "quiet": 6464,
+        "same": 166,
+        "unpaired_opp": 0,
+        "unpaired_same": 153
+      },
+      "h2": {
+        "eligible_controls": 41156,
+        "empty": 99,
+        "hit": 460,
+        "insufficient": 1426,
+        "missing_layer": 2,
+        "ordinary": 41215,
+        "pairs": 458,
+        "points": 43200,
+        "unused_controls": 40698
+      },
+      "h3": {
+        "missing_both": 1,
+        "missing_input": 1,
+        "missing_target": 1,
+        "scored": 717
+      },
+      "month": "2023-11",
+      "start": 1698796800000
+    },
+    {
+      "h1": {
+        "cooldown": 2057,
+        "events": 187,
+        "exceed": 387,
+        "opp": 15,
+        "pairs": 15,
+        "points": 8928,
+        "quiet": 6684,
+        "same": 172,
+        "unpaired_opp": 0,
+        "unpaired_same": 157
+      },
+      "h2": {
+        "eligible_controls": 44135,
+        "hit": 505,
+        "ordinary": 44135,
+        "pairs": 505,
+        "points": 44640,
+        "unused_controls": 43630
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2023-12",
+      "start": 1701388800000
+    },
+    {
+      "h1": {
+        "cooldown": 1727,
+        "events": 157,
+        "exceed": 363,
+        "opp": 7,
+        "pairs": 7,
+        "points": 8928,
+        "quiet": 7044,
+        "same": 150,
+        "unpaired_opp": 0,
+        "unpaired_same": 143
+      },
+      "h2": {
+        "eligible_controls": 44114,
+        "hit": 526,
+        "ordinary": 44114,
+        "pairs": 526,
+        "points": 44640,
+        "unused_controls": 43588
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2024-01",
+      "start": 1704067200000
+    },
+    {
+      "h1": {
+        "cooldown": 2453,
+        "events": 223,
+        "exceed": 480,
+        "opp": 18,
+        "pairs": 18,
+        "points": 8352,
+        "quiet": 5676,
+        "same": 205,
+        "unpaired_opp": 0,
+        "unpaired_same": 187
+      },
+      "h2": {
+        "eligible_controls": 41284,
+        "hit": 476,
+        "ordinary": 41284,
+        "pairs": 476,
+        "points": 41760,
+        "unused_controls": 40808
+      },
+      "h3": {
+        "scored": 696
+      },
+      "month": "2024-02",
+      "start": 1706745600000
+    },
+    {
+      "h1": {
+        "cooldown": 2046,
+        "events": 187,
+        "exceed": 429,
+        "opp": 14,
+        "pairs": 14,
+        "points": 8928,
+        "quiet": 6695,
+        "same": 173,
+        "unpaired_opp": 0,
+        "unpaired_same": 159
+      },
+      "h2": {
+        "eligible_controls": 44118,
+        "hit": 522,
+        "ordinary": 44118,
+        "pairs": 522,
+        "points": 44640,
+        "unused_controls": 43596
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2024-03",
+      "start": 1709251200000
+    },
+    {
+      "h1": {
+        "cooldown": 2189,
+        "events": 198,
+        "exceed": 425,
+        "opp": 20,
+        "pairs": 20,
+        "points": 8640,
+        "quiet": 6253,
+        "same": 178,
+        "unpaired_opp": 0,
+        "unpaired_same": 158
+      },
+      "h2": {
+        "eligible_controls": 42718,
+        "hit": 482,
+        "ordinary": 42718,
+        "pairs": 482,
+        "points": 43200,
+        "unused_controls": 42236
+      },
+      "h3": {
+        "scored": 720
+      },
+      "month": "2024-04",
+      "start": 1711929600000
+    },
+    {
+      "h1": {
+        "cooldown": 2948,
+        "events": 268,
+        "exceed": 634,
+        "opp": 21,
+        "pairs": 21,
+        "points": 8928,
+        "quiet": 5712,
+        "same": 247,
+        "unpaired_opp": 0,
+        "unpaired_same": 226
+      },
+      "h2": {
+        "eligible_controls": 44155,
+        "hit": 485,
+        "ordinary": 44155,
+        "pairs": 485,
+        "points": 44640,
+        "unused_controls": 43670
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2024-05",
+      "start": 1714521600000
+    },
+    {
+      "h1": {
+        "cooldown": 2442,
+        "events": 222,
+        "exceed": 527,
+        "opp": 17,
+        "pairs": 17,
+        "points": 8640,
+        "quiet": 5976,
+        "same": 205,
+        "unpaired_opp": 0,
+        "unpaired_same": 188
+      },
+      "h2": {
+        "eligible_controls": 42688,
+        "hit": 512,
+        "ordinary": 42688,
+        "pairs": 512,
+        "points": 43200,
+        "unused_controls": 42176
+      },
+      "h3": {
+        "scored": 720
+      },
+      "month": "2024-06",
+      "start": 1717200000000
+    },
+    {
+      "h1": {
+        "cooldown": 2035,
+        "events": 185,
+        "exceed": 391,
+        "opp": 14,
+        "pairs": 14,
+        "points": 8928,
+        "quiet": 6708,
+        "same": 171,
+        "unpaired_opp": 0,
+        "unpaired_same": 157
+      },
+      "h2": {
+        "eligible_controls": 44123,
+        "hit": 517,
+        "ordinary": 44123,
+        "pairs": 517,
+        "points": 44640,
+        "unused_controls": 43606
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2024-07",
+      "start": 1719792000000
+    },
+    {
+      "h1": {
+        "cooldown": 2057,
+        "events": 188,
+        "exceed": 392,
+        "opp": 13,
+        "pairs": 13,
+        "points": 8928,
+        "quiet": 6683,
+        "same": 175,
+        "unpaired_opp": 0,
+        "unpaired_same": 162
+      },
+      "h2": {
+        "eligible_controls": 44168,
+        "hit": 472,
+        "ordinary": 44168,
+        "pairs": 472,
+        "points": 44640,
+        "unused_controls": 43696
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2024-08",
+      "start": 1722470400000
+    },
+    {
+      "h1": {
+        "cooldown": 2222,
+        "events": 201,
+        "exceed": 472,
+        "opp": 20,
+        "pairs": 20,
+        "points": 8640,
+        "quiet": 6217,
+        "same": 181,
+        "unpaired_opp": 0,
+        "unpaired_same": 161
+      },
+      "h2": {
+        "eligible_controls": 42677,
+        "hit": 523,
+        "ordinary": 42677,
+        "pairs": 523,
+        "points": 43200,
+        "unused_controls": 42154
+      },
+      "h3": {
+        "scored": 720
+      },
+      "month": "2024-09",
+      "start": 1725148800000
+    },
+    {
+      "h1": {
+        "cooldown": 2486,
+        "events": 225,
+        "exceed": 515,
+        "gap": 12,
+        "opp": 19,
+        "pairs": 19,
+        "points": 8928,
+        "quiet": 6205,
+        "same": 206,
+        "unpaired_opp": 0,
+        "unpaired_same": 187
+      },
+      "h2": {
+        "eligible_controls": 42358,
+        "empty": 89,
+        "hit": 502,
+        "insufficient": 1629,
+        "ordinary": 42420,
+        "pairs": 502,
+        "points": 44640,
+        "unused_controls": 41856
+      },
+      "h3": {
+        "missing_both": 1,
+        "missing_input": 2,
+        "missing_target": 3,
+        "scored": 738
+      },
+      "month": "2024-10",
+      "start": 1727740800000
+    },
+    {
+      "h1": {
+        "cooldown": 1584,
+        "events": 144,
+        "exceed": 337,
+        "opp": 20,
+        "pairs": 20,
+        "points": 8640,
+        "quiet": 6912,
+        "same": 124,
+        "unpaired_opp": 0,
+        "unpaired_same": 104
+      },
+      "h2": {
+        "eligible_controls": 42706,
+        "hit": 494,
+        "ordinary": 42706,
+        "pairs": 494,
+        "points": 43200,
+        "unused_controls": 42212
+      },
+      "h3": {
+        "scored": 720
+      },
+      "month": "2024-11",
+      "start": 1730419200000
+    },
+    {
+      "h1": {
+        "cooldown": 2211,
+        "events": 201,
+        "exceed": 477,
+        "opp": 20,
+        "pairs": 20,
+        "points": 8928,
+        "quiet": 6516,
+        "same": 181,
+        "unpaired_opp": 0,
+        "unpaired_same": 161
+      },
+      "h2": {
+        "eligible_controls": 44141,
+        "hit": 499,
+        "ordinary": 44141,
+        "pairs": 499,
+        "points": 44640,
+        "unused_controls": 43642
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2024-12",
+      "start": 1733011200000
+    },
+    {
+      "h1": {
+        "cooldown": 2222,
+        "events": 202,
+        "exceed": 450,
+        "opp": 15,
+        "pairs": 15,
+        "points": 8928,
+        "quiet": 6504,
+        "same": 187,
+        "unpaired_opp": 0,
+        "unpaired_same": 172
+      },
+      "h2": {
+        "eligible_controls": 41087,
+        "empty": 19,
+        "hit": 514,
+        "insufficient": 1361,
+        "missing_layer": 19,
+        "ordinary": 42746,
+        "pairs": 495,
+        "points": 44640,
+        "unused_controls": 40592
+      },
+      "h3": {
+        "missing_both": 1,
+        "missing_input": 2,
+        "missing_target": 2,
+        "scored": 739
+      },
+      "month": "2025-01",
+      "start": 1735689600000
+    },
+    {
+      "h1": {
+        "cooldown": 1925,
+        "events": 175,
+        "exceed": 399,
+        "opp": 21,
+        "pairs": 21,
+        "points": 8064,
+        "quiet": 5964,
+        "same": 154,
+        "unpaired_opp": 0,
+        "unpaired_same": 133
+      },
+      "h2": {
+        "eligible_controls": 39845,
+        "hit": 475,
+        "ordinary": 39845,
+        "pairs": 475,
+        "points": 40320,
+        "unused_controls": 39370
+      },
+      "h3": {
+        "scored": 672
+      },
+      "month": "2025-02",
+      "start": 1738368000000
+    },
+    {
+      "h1": {
+        "cooldown": 2331,
+        "events": 212,
+        "exceed": 514,
+        "opp": 33,
+        "pairs": 33,
+        "points": 8928,
+        "quiet": 6385,
+        "same": 179,
+        "unpaired_opp": 0,
+        "unpaired_same": 146
+      },
+      "h2": {
+        "eligible_controls": 44145,
+        "hit": 495,
+        "ordinary": 44145,
+        "pairs": 495,
+        "points": 44640,
+        "unused_controls": 43650
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2025-03",
+      "start": 1740787200000
+    },
+    {
+      "h1": {
+        "cooldown": 1974,
+        "events": 180,
+        "exceed": 428,
+        "opp": 24,
+        "pairs": 24,
+        "points": 8640,
+        "quiet": 6486,
+        "same": 156,
+        "unpaired_opp": 0,
+        "unpaired_same": 132
+      },
+      "h2": {
+        "eligible_controls": 42719,
+        "hit": 481,
+        "ordinary": 42719,
+        "pairs": 481,
+        "points": 43200,
+        "unused_controls": 42238
+      },
+      "h3": {
+        "scored": 720
+      },
+      "month": "2025-04",
+      "start": 1743465600000
+    },
+    {
+      "h1": {
+        "cooldown": 2168,
+        "events": 197,
+        "exceed": 437,
+        "opp": 22,
+        "pairs": 22,
+        "points": 8928,
+        "quiet": 6563,
+        "same": 175,
+        "unpaired_opp": 0,
+        "unpaired_same": 153
+      },
+      "h2": {
+        "eligible_controls": 44175,
+        "hit": 465,
+        "ordinary": 44175,
+        "pairs": 465,
+        "points": 44640,
+        "unused_controls": 43710
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2025-05",
+      "start": 1746057600000
+    },
+    {
+      "h1": {
+        "cooldown": 2393,
+        "events": 217,
+        "exceed": 516,
+        "opp": 25,
+        "pairs": 25,
+        "points": 8640,
+        "quiet": 6030,
+        "same": 192,
+        "unpaired_opp": 0,
+        "unpaired_same": 167
+      },
+      "h2": {
+        "eligible_controls": 42698,
+        "hit": 502,
+        "ordinary": 42698,
+        "pairs": 502,
+        "points": 43200,
+        "unused_controls": 42196
+      },
+      "h3": {
+        "scored": 720
+      },
+      "month": "2025-06",
+      "start": 1748736000000
+    },
+    {
+      "h1": {
+        "cooldown": 2310,
+        "events": 210,
+        "exceed": 482,
+        "opp": 24,
+        "pairs": 24,
+        "points": 8928,
+        "quiet": 6408,
+        "same": 186,
+        "unpaired_opp": 0,
+        "unpaired_same": 162
+      },
+      "h2": {
+        "eligible_controls": 44139,
+        "hit": 501,
+        "ordinary": 44139,
+        "pairs": 501,
+        "points": 44640,
+        "unused_controls": 43638
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2025-07",
+      "start": 1751328000000
+    },
+    {
+      "h1": {
+        "cooldown": 2201,
+        "events": 200,
+        "exceed": 440,
+        "gap": 1,
+        "opp": 28,
+        "pairs": 28,
+        "points": 8928,
+        "quiet": 6526,
+        "same": 172,
+        "unpaired_opp": 0,
+        "unpaired_same": 144
+      },
+      "h2": {
+        "eligible_controls": 42679,
+        "empty": 18,
+        "hit": 456,
+        "insufficient": 1426,
+        "ordinary": 42740,
+        "pairs": 456,
+        "points": 44640,
+        "unused_controls": 42223
+      },
+      "h3": {
+        "missing_input": 1,
+        "missing_target": 1,
+        "scored": 742
+      },
+      "month": "2025-08",
+      "start": 1754006400000
+    },
+    {
+      "h1": {
+        "cooldown": 2475,
+        "events": 225,
+        "exceed": 514,
+        "opp": 23,
+        "pairs": 23,
+        "points": 8640,
+        "quiet": 5940,
+        "same": 202,
+        "unpaired_opp": 0,
+        "unpaired_same": 179
+      },
+      "h2": {
+        "eligible_controls": 42711,
+        "hit": 489,
+        "ordinary": 42711,
+        "pairs": 489,
+        "points": 43200,
+        "unused_controls": 42222
+      },
+      "h3": {
+        "scored": 720
+      },
+      "month": "2025-09",
+      "start": 1756684800000
+    },
+    {
+      "h1": {
+        "cooldown": 1595,
+        "events": 146,
+        "exceed": 285,
+        "opp": 11,
+        "pairs": 11,
+        "points": 8928,
+        "quiet": 7187,
+        "same": 135,
+        "unpaired_opp": 0,
+        "unpaired_same": 124
+      },
+      "h2": {
+        "eligible_controls": 44116,
+        "hit": 524,
+        "ordinary": 44116,
+        "pairs": 524,
+        "points": 44640,
+        "unused_controls": 43592
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2025-10",
+      "start": 1759276800000
+    },
+    {
+      "h1": {
+        "cooldown": 1978,
+        "events": 179,
+        "exceed": 407,
+        "opp": 17,
+        "pairs": 17,
+        "points": 8640,
+        "quiet": 6483,
+        "same": 162,
+        "unpaired_opp": 0,
+        "unpaired_same": 145
+      },
+      "h2": {
+        "eligible_controls": 42707,
+        "hit": 493,
+        "ordinary": 42707,
+        "pairs": 493,
+        "points": 43200,
+        "unused_controls": 42214
+      },
+      "h3": {
+        "scored": 720
+      },
+      "month": "2025-11",
+      "start": 1761955200000
+    },
+    {
+      "h1": {
+        "cooldown": 2411,
+        "events": 219,
+        "exceed": 528,
+        "opp": 24,
+        "pairs": 24,
+        "points": 8928,
+        "quiet": 6298,
+        "same": 195,
+        "unpaired_opp": 0,
+        "unpaired_same": 171
+      },
+      "h2": {
+        "eligible_controls": 44125,
+        "hit": 515,
+        "ordinary": 44125,
+        "pairs": 515,
+        "points": 44640,
+        "unused_controls": 43610
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2025-12",
+      "start": 1764547200000
+    },
+    {
+      "h1": {
+        "cooldown": 2167,
+        "events": 197,
+        "exceed": 482,
+        "opp": 29,
+        "pairs": 29,
+        "points": 8928,
+        "quiet": 6564,
+        "same": 168,
+        "unpaired_opp": 0,
+        "unpaired_same": 139
+      },
+      "h2": {
+        "eligible_controls": 44095,
+        "hit": 545,
+        "ordinary": 44095,
+        "pairs": 545,
+        "points": 44640,
+        "unused_controls": 43550
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2026-01",
+      "start": 1767225600000
+    },
+    {
+      "h1": {
+        "cooldown": 1292,
+        "events": 118,
+        "exceed": 268,
+        "opp": 15,
+        "pairs": 15,
+        "points": 8064,
+        "quiet": 6654,
+        "same": 103,
+        "unpaired_opp": 0,
+        "unpaired_same": 88
+      },
+      "h2": {
+        "eligible_controls": 39889,
+        "hit": 431,
+        "ordinary": 39889,
+        "pairs": 431,
+        "points": 40320,
+        "unused_controls": 39458
+      },
+      "h3": {
+        "scored": 672
+      },
+      "month": "2026-02",
+      "start": 1769904000000
+    },
+    {
+      "h1": {
+        "cooldown": 2321,
+        "events": 211,
+        "exceed": 492,
+        "opp": 34,
+        "pairs": 34,
+        "points": 8928,
+        "quiet": 6396,
+        "same": 177,
+        "unpaired_opp": 0,
+        "unpaired_same": 143
+      },
+      "h2": {
+        "eligible_controls": 44147,
+        "hit": 493,
+        "ordinary": 44147,
+        "pairs": 493,
+        "points": 44640,
+        "unused_controls": 43654
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2026-03",
+      "start": 1772323200000
+    },
+    {
+      "h1": {
+        "cooldown": 2558,
+        "events": 232,
+        "exceed": 565,
+        "opp": 29,
+        "pairs": 29,
+        "points": 8640,
+        "quiet": 5850,
+        "same": 203,
+        "unpaired_opp": 0,
+        "unpaired_same": 174
+      },
+      "h2": {
+        "eligible_controls": 42748,
+        "hit": 452,
+        "ordinary": 42748,
+        "pairs": 452,
+        "points": 43200,
+        "unused_controls": 42296
+      },
+      "h3": {
+        "scored": 720
+      },
+      "month": "2026-04",
+      "start": 1775001600000
+    },
+    {
+      "h1": {
+        "cooldown": 2277,
+        "events": 207,
+        "exceed": 496,
+        "opp": 37,
+        "pairs": 37,
+        "points": 8928,
+        "quiet": 6444,
+        "same": 170,
+        "unpaired_opp": 0,
+        "unpaired_same": 133
+      },
+      "h2": {
+        "eligible_controls": 44135,
+        "hit": 505,
+        "ordinary": 44135,
+        "pairs": 505,
+        "points": 44640,
+        "unused_controls": 43630
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2026-05",
+      "start": 1777593600000
+    },
+    {
+      "h1": {
+        "cooldown": 1694,
+        "events": 154,
+        "exceed": 325,
+        "opp": 24,
+        "pairs": 24,
+        "points": 8640,
+        "quiet": 6792,
+        "same": 130,
+        "unpaired_opp": 0,
+        "unpaired_same": 106
+      },
+      "h2": {
+        "eligible_controls": 42705,
+        "hit": 495,
+        "ordinary": 42705,
+        "pairs": 495,
+        "points": 43200,
+        "unused_controls": 42210
+      },
+      "h3": {
+        "scored": 720
+      },
+      "month": "2026-06",
+      "start": 1780272000000
+    },
+    {
+      "h1": {
+        "cooldown": 2563,
+        "events": 233,
+        "exceed": 571,
+        "opp": 43,
+        "pairs": 43,
+        "points": 8928,
+        "quiet": 6132,
+        "same": 190,
+        "unpaired_opp": 0,
+        "unpaired_same": 147
+      },
+      "h2": {
+        "eligible_controls": 44148,
+        "hit": 492,
+        "ordinary": 44148,
+        "pairs": 492,
+        "points": 44640,
+        "unused_controls": 43656
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2026-07",
+      "start": 1782864000000
+    },
+    {
+      "h1": {
+        "cooldown": 2376,
+        "events": 216,
+        "exceed": 507,
+        "opp": 36,
+        "pairs": 36,
+        "points": 8928,
+        "quiet": 6336,
+        "same": 180,
+        "unpaired_opp": 0,
+        "unpaired_same": 144
+      },
+      "h2": {
+        "eligible_controls": 44111,
+        "hit": 529,
+        "ordinary": 44111,
+        "pairs": 529,
+        "points": 44640,
+        "unused_controls": 43582
+      },
+      "h3": {
+        "scored": 744
+      },
+      "month": "2026-08",
+      "start": 1785542400000
+    }
+  ],
+  "provenance": {
+    "artifacts": {
+      "daily.csv": "30633a04729aae9165d7eb7d913d6132567213c6f8d47726bf67264ad4aad8e7",
+      "h1_events.jsonl.gz": "c5f1d13e7de5ad47ca71aa4a96df42c3d6718169a736c2884137031334500779",
+      "h2_events.jsonl.gz": "91fe0dfaa4d30795f5b36f5321185d4ce0a7d4a50c7059b3303c17e404b43e90",
+      "h3_hours.jsonl.gz": "041e675c86f74a39f9057b01bdd2d0719f8412dc386448ba08a8721821acebe8"
+    },
+    "audit_sha256": "8f6f7dfd7a28accefa287f30c90ad94f8b0321084003f71ce335bb401ced3342",
+    "blocks_days": 7,
+    "clarification_sha256": "da409a843969965018a4e8d8c012dad5b70dee72c851a013fe0c13d7d72a7e68",
+    "freeze_sha256": "4f6b5ad92a45db74d94b0a73c701756fea0caf03b02ecb05e36407be78411164",
+    "history_only": true,
+    "replicates": 5000,
+    "research_sha256": "03c65d464645838375042da12fd1bf2ba2e0e640b334cc10ef2e6dccd352283c",
+    "seed": 20261213,
+    "source_sha256": "c592fb7ec95c966c79205c3b0dca239552f5d53d84bc71977ea7852ae9da8e1b",
+    "version": "btc-history-6a-v1"
+  }
+}

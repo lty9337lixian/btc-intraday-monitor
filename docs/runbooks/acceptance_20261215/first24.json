@@ -1,0 +1,111 @@
+{
+  "start": 1797227520000,
+  "stop": 1797313920000,
+  "checked": 1797313966976,
+  "release": "20261214T054740Z-minute5a",
+  "service": {
+    "MainPID": "4061279",
+    "NRestarts": "0",
+    "ExecMainStartTimestamp": "Mon 2026-12-14 13:51:25 CST",
+    "MemoryCurrent": "234299392",
+    "MemoryPeak": "235393024",
+    "CPUUsageNSec": "2702574123000",
+    "ActiveState": "active"
+  },
+  "manifest": "ea0d840d8295be0370e49ce20f7039b5bb78c8346cc0e90117ecf789f37d051c",
+  "memory_events": {
+    "low": 0,
+    "high": 2758,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+  },
+  "cpu": {
+    "usage_usec": 2702574123,
+    "user_usec": 2548511904,
+    "system_usec": 154062218,
+    "core_sched.force_idle_usec": 0,
+    "nr_periods": 803225,
+    "nr_throttled": 6410,
+    "throttled_usec": 512889046,
+    "nr_bursts": 0,
+    "burst_usec": 0
+  },
+  "ntp": "yes",
+  "free": 24284819456,
+  "storage": {
+    "review": {
+      "parts": {
+        "main": 28803072,
+        "-shm": 32768,
+        "-wal": 524288
+      },
+      "total": 29360128
+    },
+    "record": {
+      "parts": {
+        "main": 86339584,
+        "-shm": 32768,
+        "-wal": 4144752
+      },
+      "total": 90517104
+    },
+    "trades": {
+      "parts": {
+        "main": 245841920,
+        "-shm": 32768,
+        "-wal": 524288
+      },
+      "total": 246398976
+    }
+  },
+  "api": {
+    "running": true,
+    "clock": true,
+    "primed": true,
+    "spot": true,
+    "perp": true,
+    "book": true,
+    "oi": true,
+    "mark": true
+  },
+  "runs": [
+    [
+      1797227486323,
+      null
+    ]
+  ],
+  "archive": {
+    "state": "ok",
+    "bytes": 996442900,
+    "cap": 8589934592
+  },
+  "registry": [
+    532,
+    995737013
+  ],
+  "issues": {
+    "book:Gap": 116,
+    "ticks_perp:id_gap": 488,
+    "verified_perp:candle_mismatch": 10
+  },
+  "seconds": [
+    86400,
+    85757
+  ],
+  "decisions": {
+    "cooldown": 33,
+    "quiet": 252,
+    "same": 3
+  },
+  "ready_by_10s": {
+    "spot": 288,
+    "perp": 288
+  },
+  "cards": [
+    1440,
+    1440,
+    15042
+  ]
+}

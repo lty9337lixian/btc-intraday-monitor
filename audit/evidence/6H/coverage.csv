@@ -1,0 +1,5 @@
+day,session,source,candidates,usable,reasons,buys,sells,large,large_sell,fast,fast_sell,large_fast_sell,trades,max_age_ms,max_gap_ms
+2026-12-13,asia,live,68,66,"{'ok': 66, 'trade_gap': 2}",18,48,27,23,3,2,2,6491,251,258
+2026-12-13,asia,smoke,20,20,{'ok': 20},8,12,4,0,0,0,0,870,250,258
+2026-12-13,europe,live,91,91,{'ok': 91},55,36,35,15,9,5,3,13036,254,260
+2026-12-26,us,session,49,49,{'ok': 49},20,29,13,7,3,2,2,4407,253,259

@@ -1,0 +1,116 @@
+{
+  "peak": [
+    {
+      "first": "matched",
+      "book": true,
+      "n": 13
+    },
+    {
+      "first": "jump_equal",
+      "book": false,
+      "n": 22
+    },
+    {
+      "first": "different",
+      "book": true,
+      "n": 1
+    },
+    {
+      "first": "jump_equal",
+      "book": true,
+      "n": 16
+    },
+    {
+      "first": "matched",
+      "book": false,
+      "n": 20
+    },
+    {
+      "first": "different",
+      "book": false,
+      "n": 2
+    }
+  ],
+  "changes": [
+    {
+      "end": 1797227820000,
+      "stored": 3724,
+      "first": 3714,
+      "latest": 3724,
+      "same_digest": true,
+      "final_state": "matched"
+    },
+    {
+      "end": 1797237420000,
+      "stored": 12716,
+      "first": 12624,
+      "latest": 12716,
+      "same_digest": true,
+      "final_state": "jump_equal"
+    },
+    {
+      "end": 1797238260000,
+      "stored": 6251,
+      "first": 6249,
+      "latest": 6251,
+      "same_digest": true,
+      "final_state": "jump_equal"
+    },
+    {
+      "end": 1797253860000,
+      "stored": 3716,
+      "first": 3715,
+      "latest": 3716,
+      "same_digest": true,
+      "final_state": "matched"
+    },
+    {
+      "end": 1797272520000,
+      "stored": 1907,
+      "first": 1906,
+      "latest": 1907,
+      "same_digest": true,
+      "final_state": "matched"
+    },
+    {
+      "end": 1797273300000,
+      "stored": 2329,
+      "first": 2180,
+      "latest": 2329,
+      "same_digest": true,
+      "final_state": "matched"
+    },
+    {
+      "end": 1797287040000,
+      "stored": 1960,
+      "first": 1953,
+      "latest": 1960,
+      "same_digest": true,
+      "final_state": "matched"
+    },
+    {
+      "end": 1797289380000,
+      "stored": 12690,
+      "first": 12686,
+      "latest": 12690,
+      "same_digest": true,
+      "final_state": "jump_equal"
+    },
+    {
+      "end": 1797302100000,
+      "stored": 1815,
+      "first": 1814,
+      "latest": 1815,
+      "same_digest": true,
+      "final_state": "jump_equal"
+    },
+    {
+      "end": 1797307620000,
+      "stored": 15996,
+      "first": 15880,
+      "latest": 15996,
+      "same_digest": true,
+      "final_state": "jump_equal"
+    }
+  ]
+}

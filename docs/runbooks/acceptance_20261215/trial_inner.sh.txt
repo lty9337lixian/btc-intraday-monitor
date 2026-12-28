@@ -1,0 +1,58 @@
+set -euo pipefail
+umask 077
+work=$(mktemp -d)
+cd "$work"
+test "$(id -u)" -ne 0
+test ! -r /var/lib/btc-intraday/live/record.sqlite
+cat > trial.tgz
+echo "a60f211ac2727ea380d0fbe85a77c90c30701ab3cad9047e85d70587baa3286b  trial.tgz" | sha256sum -c -
+tar --no-same-owner -xzf trial.tgz
+sha256sum --quiet -c SHA256SUMS
+sha256sum CANDIDATE.sha256
+release=/opt/btc-intraday-monitor/releases/20261214T054740Z-minute5a
+py="$release/venv/bin/python"
+echo "ea0d840d8295be0370e49ce20f7039b5bb78c8346cc0e90117ecf789f37d051c  $release/SHA256SUMS" | sha256sum -c -
+cg=/sys/fs/cgroup$(cut -d: -f3 /proc/self/cgroup)
+report(){
+  date -u
+  for f in cpu.max memory.high memory.max memory.peak memory.events pids.peak cpu.stat; do
+    if [ -r "$cg/$f" ]; then echo "-- $f"; cat "$cg/$f"; fi
+  done
+}
+trap report EXIT
+date -u
+"$py" -E -s -B -c 'import sys, monitor,os; print(sys.version.split()[0]); assert os.path.realpath(monitor.__file__)==os.path.join(os.getcwd(),"monitor/__init__.py")'
+echo '--- unittest'
+"$py" -E -s -B -u -m unittest discover -s tests -t . -q
+echo '--- replay'
+"$py" -E -s -B -u -m tests.replay_foundation_samples
+echo '--- stress'
+"$py" -E -s -B -u -m docs.runbooks.acceptance_20261215.stress --private-linux | tee audit.jsonl
+echo '--- compatibility'
+cd "$release"
+sha256sum --quiet -c SHA256SUMS
+"$py" -E -s -B -u - "$work" <<'PY'
+from contextlib import closing
+from hashlib import sha256
+from pathlib import Path
+import json, sys
+from monitor.storage import DB
+from monitor.tape import Tape
+from monitor.review_store import ReviewStore
+import monitor
+assert Path(monitor.__file__).resolve() == Path.cwd()/"monitor"/"__init__.py"
+work=Path(sys.argv[1])
+expect=json.loads((work/"audit.jsonl").read_text().splitlines()[-1])["expect_legacy"]
+d=work/"compat_copy"
+with closing(DB(d,readonly=True)) as db,closing(ReviewStore(d,readonly=True)) as v,closing(Tape(d,True)) as t:
+    assert db.conn.execute("SELECT count(*) FROM seconds").fetchone()[0]==expect["seconds"]
+    assert t.conn.execute("SELECT count(*) FROM blocks").fetchone()[0]==expect["blocks"]
+    assert t.tail("spot")[0]==expect["tail"]
+    assert sha256(v.c.execute("SELECT body FROM cards").fetchone()[0].encode()).hexdigest()==expect["body"]
+    for c in (db.conn,v.c,t.conn):
+        assert c.execute("PRAGMA quick_check").fetchone()==("ok",)
+print("5A_TEMPORARY_COPY_OK")
+PY
+cd "$work"
+sha256sum --quiet -c SHA256SUMS
+echo "ISOLATED_CHECKS_OK"

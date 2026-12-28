@@ -1,0 +1,45 @@
+[Unit]
+Description=BTCUSDT public market data recorder and loopback dashboard
+Wants=network-online.target
+After=network-online.target time-sync.target
+StartLimitIntervalSec=300
+StartLimitBurst=6
+
+[Service]
+Type=simple
+DynamicUser=yes
+User=btc-intraday
+StateDirectory=btc-intraday
+StateDirectoryMode=0700
+WorkingDirectory=/opt/btc-intraday-monitor/current
+ExecStart=/opt/btc-intraday-monitor/current/venv/bin/python -E -s -B -u -m monitor.run --continuous --port 8769
+Environment=BTC_LOCAL_PROXY=
+UMask=0077
+Restart=on-failure
+RestartSec=15s
+TimeoutStopSec=40s
+Nice=10
+CPUQuota=70%
+MemoryHigh=224M
+MemoryMax=320M
+TasksMax=32
+LimitNOFILE=1024
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+RestrictNamespaces=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=multi-user.target

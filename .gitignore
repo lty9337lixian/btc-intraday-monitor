@@ -1,0 +1,9 @@
+.venv/
+runtime/
+__pycache__/
+*.py[cod]
+.env*
+.DS_Store
+*.sqlite*
+*.log
+.pytest_cache/

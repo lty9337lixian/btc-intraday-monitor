@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>BTC 日内监控 · 6E 研究复盘</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#152f3c;font:16px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1040px;margin:auto;padding:35px 22px 68px}header{border-top:4px solid #16675f;padding:21px 0 7px}small,figcaption,footer{color:#516875;font-size:14px}
+h1,h2,h3,p,figure{margin:0 0 12px}h1{font-size:clamp(27px,4vw,42px);line-height:1.32;letter-spacing:-.5px;margin:14px 0}h2{font-size:clamp(20px,3vw,26px);line-height:1.42}strong{color:#0b5d55}
+article{padding:24px;background:white;margin:20px 0;border-radius:15px;border:1px solid #dae2df}article:target{border-color:#1a726b}
+a{color:#095f5a;text-underline-offset:4px}nav{display:flex;flex-wrap:wrap;gap:10px;font-size:14px}nav a{padding:5px 13px;border-radius:18px;background:#dfede8;text-decoration:none}
+.scroll{overflow:auto;border:1px solid #dfebe6;border-radius:8px;margin:12px 0}table{width:100%;white-space:nowrap;border-collapse:collapse}td,th{padding:9px 14px;text-align:right;border-bottom:1px solid #e6efeb;font-size:14px}th:first-child,td:first-child{text-align:left}th{background:#edf4f1}tr:last-child td{border:none}
+.note{border-left:3px solid #b67736;padding:10px 15px;background:#faf3e8;border-radius:0 8px 8px 0;margin:14px 0}summary{cursor:pointer;color:#08665d;font-weight:bold;padding:8px 0}
+.track{position:relative;height:86px;max-width:760px;background:linear-gradient(to right,transparent 49.85%,#afbcbe 49.85%,#afbcbe 50.15%,transparent 50.15%);margin:20px auto}.axis,.bar,.mark,.track span{position:absolute}.axis{top:36px;width:100%;height:1px;background:#ccd7d7}.bar{top:33px;left:21.55%;width:69.25%;height:7px;background:#286577;border-radius:7px}.mark{top:28px;left:56.575%;width:17px;height:17px;background:#f5a950;border:2px solid #765224;transform:translateX(-50%);border-radius:50%}.track span{transform:translateX(-50%);white-space:nowrap;font-size:14px}.tag{color:#16675f;letter-spacing:1px;font-weight:650}details{margin:10px 0}figure{padding:14px;background:#f6f9f8;border-radius:10px}footer{margin-top:20px}
+@media(max-width:600px){main{padding:18px 12px 60px}article{padding:16px}figure{padding:10px}body{font-size:15px}.track span{font-size:12px}}
+</style></head><body><main>
+<header><small class="tag">BTCUSDT　/　日内监控　/　6E 离线研究</small>
+<h1>成交异常之后，价格会怎么走？</h1>
+<p>本轮没有找到可靠的方向优势。两年的相似事件比较仍有较大不确定性，近期四组价仓结果又都可能因为少看一天而改变正负。</p>
+<nav><a href="#a">成交与价格</a><a href="#b">价格与持仓</a><a href="#c">逐分钟记录</a><a href="../phase6d_20261226/daily.html">打开逐日行情 ↗</a></nav></header>
+<article id="a"><small class="tag">6E-1　·　两年历史</small>
+<h2>成交额相近时，价格一时推不动，有用吗？</h2>
+<p>4,747 次入选异常中，同方向、金额和事前波动相近的事件匹配出 198 对，其中 197 对能评满一小时。比较的是沿主动成交方向的价格变化。弱推进组均值 +1.60 bp，强推进组 −1.03 bp。</p>
+<figure><strong>弱组减强组的平均差为 +2.63 bp</strong>
+<div class="track" role="img" aria-label="95%区间负11.38至正16.32个基点，点估计正2.63，区间包含零"><div class="axis"></div><div class="bar"></div><div class="mark"></div>
+<span style="left:21.55%;top:48px">−11.38</span><span style="left:50%;top:48px">0</span><span style="left:90.8%;top:48px">+16.32</span><span style="left:56.575%;top:0">+2.63</span></div>
+<figcaption>蓝线为 95% 条件区间，橙点为平均差。区间横跨零，无法证明弱推进后平均表现更差。1 bp 等于 0.01%。</figcaption></figure>
+<details><summary>为什么不把它做成反转提醒？</summary>
+<p>首个年度仅 62 对可评，第二年 135 对。最后进入比较的 394 个时点仅占约 8.3%。排除间隔不满 121 分钟的配对后，差值仍为 +2.65 bp。只能事后比较，不能根据成交和分钟收盘价认定谁在吸收抛压。</p></details>
+<a href="e1.csv">查看 82 条首封事件 CSV</a></article>
+<article id="b"><small class="tag">6E-2　·　12 月 20 至 25 日有持仓资料</small>
+<h2>涨价减仓组的均值，受 12 月 23 日显著影响</h2>
+<p>先按 60 分钟间隔选出 82 个事件，其中 47 个有完整的价格与持仓量方向，一小时可评 46 个。以下按此前 15 分钟价格方向计算延续，先跌后继续跌也记为正。</p>
+<div class="scroll"><table><thead><tr><th>价格 · 未平仓量</th><th>延续次数 / 可评</th><th>均值 bp</th><th>中位数 bp</th></tr></thead><tbody>
+<tr><td>上涨 · 增加</td><td>4 / 9</td><td>−7.07</td><td>−1.90</td></tr>
+<tr><td>上涨 · 减少</td><td>6 / 13</td><td>+34.44</td><td>−7.93</td></tr>
+<tr><td>下跌 · 增加</td><td>3 / 10</td><td>−5.22</td><td>−27.60</td></tr>
+<tr><td>下跌 · 减少</td><td>6 / 14</td><td>−16.44</td><td>−19.55</td></tr></tbody></table></div>
+<p class="note">仅拿掉 <a href="../phase6d_20261226/daily.html#d2026-12-23">12 月 23 日</a>，涨价减仓组的均值就从 +34.44 变成 −10.73 bp。四组中位数都为负，样本均较少。</p>
+<details><summary>展开逐日剔除后的均值变化</summary>
+<p>固定入选名单，每次去掉一个有观测的日期，不重新配对。单位为 bp。破折号代表当天该组无有效记录。</p>
+<div class="scroll"><table><thead><tr><th>分组</th><th>去 20 日</th><th>去 21 日</th><th>去 22 日</th><th>去 23 日</th><th>去 24 日</th><th>去 25 日</th></tr></thead><tbody>
+<tr><td>涨增</td><td>−10.53</td><td>−4.89</td><td>+3.75</td><td>—</td><td>−18.86</td><td>−4.32</td></tr>
+<tr><td>涨减</td><td>+66.72</td><td>+37.97</td><td>+44.57</td><td>−10.73</td><td>+28.99</td><td>—</td></tr>
+<tr><td>跌增</td><td>−13.18</td><td>+4.63</td><td>−2.71</td><td>−1.71</td><td>+1.50</td><td>−18.29</td></tr>
+<tr><td>跌减</td><td>−22.77</td><td>−25.61</td><td>−23.47</td><td>—</td><td>+3.36</td><td>−15.66</td></tr>
+</tbody></table></div></details>
+<a href="e2.csv">查看价格、持仓和两市净额 CSV</a></article>
+<article id="c"><small class="tag">6E-3　·　仅为历史演练</small><h2>每分钟先留下决定，再核对后续价格</h2>
+<p>17,342 个时间槽包含预热、11 个北京日和末尾计分。两条规则共触发 342 次，每天各最多保留三次。对 5、15、30 和 60 分钟分别评分，缺价与等待单列。</p>
+<div class="scroll"><table><thead><tr><th>规则</th><th>入选</th><th>可评一小时</th><th>高波动</th><th>顺向</th></tr></thead><tbody>
+<tr><td>主动成交</td><td>33</td><td>31</td><td>23</td><td>18</td></tr>
+<tr><td>仅看价格</td><td>33</td><td>31</td><td>21</td><td>15</td></tr></tbody></table></div>
+<p>与上轮使用的是同一批数据。两条规则的时点和结果核对一致。真实前瞻认证数为 <strong>0</strong>，未接入实时输入或新增推送。</p>
+<a href="e3.csv">查看全部触发及到期时刻 CSV</a></article>
+<footer>2026 年 12 月 26 日　·　北京时间　·　仅供研究复盘。没有下单、账户或生产配置变化。</footer>
+</main></body></html>

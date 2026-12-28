@@ -1,0 +1,1893 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "time_unit": "Unix epoch milliseconds",
+  "target": "BTCUSDT public data",
+  "stage5": "paused",
+  "previous": "20261213T084957Z-heatmap",
+  "version": "20261213T091928Z-audit4",
+  "manifest_sha256": "daa2641bbafa5ec4c3c4ec5b11687e38d053837931182131d1fb64aeaf271fe8",
+  "payload_sha256": "a7f4f862d1963cc3eff32ab44de6126603eb2eec0eea0d83bad9188c7d42e3bc",
+  "file_count": 39,
+  "legend": {
+    "checked": "published raw trades in compared minutes",
+    "mismatch": "[minute open ms, missing ID count, signed differences (captured minus exchange)]",
+    "differences": [
+      "count",
+      "quote_usdt",
+      "aggressive_buy_usdt",
+      "btc",
+      "aggressive_buy_btc"
+    ],
+    "endpoint_checks": "Each market reports CVD points (including zero), missing bars, net quote value, minute count or reason. All points checked.",
+    "sides": "An amount for one side of a price band at one snapshot."
+  },
+  "before": {
+    "service": {
+      "active": "btc-intraday.service",
+      "pid": 3974225,
+      "auto_restarts": 0
+    },
+    "api": {
+      "asof": 1797152873453,
+      "endpoint_checks": {
+        "15": {
+          "spot": [
+            4,
+            0,
+            "-6649888.15285440",
+            2509
+          ],
+          "perp": [
+            4,
+            0,
+            "-25759071.43530",
+            2026
+          ],
+          "quad": "down_less",
+          "classifications": 2880,
+          "no_pair": 0,
+          "asof": 1797152873456,
+          "end": 1797152700000
+        },
+        "60": {
+          "spot": [
+            13,
+            0,
+            "-11295388.73481480",
+            2509
+          ],
+          "perp": [
+            13,
+            0,
+            "-38398291.23320",
+            2026
+          ],
+          "quad": "down_less",
+          "classifications": 720,
+          "no_pair": 0,
+          "asof": 1797152870516,
+          "end": 1797152700000
+        },
+        "240": {
+          "spot": [
+            49,
+            0,
+            "-25731662.14983710",
+            2509
+          ],
+          "perp": [
+            49,
+            0,
+            "-18404361.34110",
+            2026
+          ],
+          "quad": "down_more",
+          "classifications": 180,
+          "no_pair": 0,
+          "asof": 1797152873492,
+          "end": 1797152700000
+        },
+        "1440": {
+          "spot": [
+            289,
+            0,
+            "-72381043.38278310",
+            2509
+          ],
+          "perp": [
+            289,
+            0,
+            "82613116.35460",
+            2026
+          ],
+          "quad": "up_less",
+          "classifications": 30,
+          "no_pair": 0,
+          "asof": 1797152873506,
+          "end": 1797152700000
+        }
+      }
+    },
+    "spot": {
+      "market": "spot",
+      "blocks": 814,
+      "decoded": 94529,
+      "checked": 89458,
+      "id_gap_intervals": 4,
+      "from_ms": 1797150360000,
+      "until_ms": 1797152760000,
+      "minutes": 40,
+      "comparison": {
+        "contiguous_equal": 37,
+        "skipped_different": 3
+      },
+      "gap_minutes": [
+        [
+          1797150840000,
+          10
+        ],
+        [
+          1797152340000,
+          375
+        ],
+        [
+          1797152640000,
+          131
+        ]
+      ],
+      "mismatch": [
+        [
+          1797150840000,
+          10,
+          [
+            "-10",
+            "-10054.45399490",
+            "-45.05900220",
+            "-0.20752000",
+            "-0.00093000"
+          ]
+        ],
+        [
+          1797152340000,
+          375,
+          [
+            "-375",
+            "-61211.28719330",
+            "-12189.74645150",
+            "-1.26912000",
+            "-0.25275000"
+          ]
+        ],
+        [
+          1797152640000,
+          131,
+          [
+            "-131",
+            "-364940.21253890",
+            "-361729.86665730",
+            "-7.56552000",
+            "-7.49896000"
+          ]
+        ]
+      ]
+    },
+    "perp": {
+      "market": "perp",
+      "blocks": 1200,
+      "decoded": 105741,
+      "checked": 100978,
+      "id_gap_intervals": 19,
+      "from_ms": 1797150360000,
+      "until_ms": 1797152760000,
+      "minutes": 40,
+      "comparison": {
+        "skipped_equal": 9,
+        "contiguous_equal": 28,
+        "skipped_different": 3
+      },
+      "gap_minutes": [
+        [
+          1797150360000,
+          1
+        ],
+        [
+          1797150960000,
+          1
+        ],
+        [
+          1797151200000,
+          1
+        ],
+        [
+          1797151380000,
+          1
+        ],
+        [
+          1797151440000,
+          2
+        ],
+        [
+          1797151560000,
+          1
+        ],
+        [
+          1797151620000,
+          2
+        ],
+        [
+          1797151800000,
+          1
+        ],
+        [
+          1797152280000,
+          1
+        ],
+        [
+          1797152340000,
+          4650
+        ],
+        [
+          1797152460000,
+          3
+        ],
+        [
+          1797152640000,
+          774
+        ]
+      ],
+      "mismatch": [
+        [
+          1797151440000,
+          2,
+          [
+            "-2",
+            "-338.78870",
+            "-290.39040",
+            "-0.007",
+            "-0.006"
+          ]
+        ],
+        [
+          1797152340000,
+          4650,
+          [
+            "-4649",
+            "-22195092.94480",
+            "-1604911.78650",
+            "-460.512",
+            "-33.283"
+          ]
+        ],
+        [
+          1797152640000,
+          774,
+          [
+            "-774",
+            "-2628716.16400",
+            "-2605511.71860",
+            "-54.505",
+            "-54.024"
+          ]
+        ]
+      ]
+    },
+    "page_boundaries": [
+      {
+        "market": "spot",
+        "gap_count": 4,
+        "intervals": [
+          {
+            "missing_ids": 10,
+            "t": 1797150899442,
+            "delta_event": 935,
+            "interval": 3112,
+            "before_page": true,
+            "n": 1000,
+            "span": 2409,
+            "late": 66,
+            "src": "poll"
+          },
+          {
+            "missing_ids": 199,
+            "t": 1797152355508,
+            "delta_event": 2022,
+            "interval": 3105,
+            "before_page": true,
+            "n": 1000,
+            "span": 1197,
+            "late": 62,
+            "src": "poll"
+          },
+          {
+            "missing_ids": 176,
+            "t": 1797152356862,
+            "delta_event": 157,
+            "interval": 3101,
+            "before_page": true,
+            "n": 1000,
+            "span": 2840,
+            "late": 166,
+            "src": "poll"
+          },
+          {
+            "missing_ids": 131,
+            "t": 1797152668333,
+            "delta_event": 1456,
+            "interval": 3104,
+            "before_page": true,
+            "n": 1000,
+            "span": 1725,
+            "late": 53,
+            "src": "poll"
+          }
+        ]
+      },
+      {
+        "market": "perp",
+        "gap_count": 19,
+        "intervals": [
+          {
+            "missing_ids": 2,
+            "t": 1797151469023,
+            "delta_event": 368,
+            "interval": 2103,
+            "before_page": true,
+            "n": 1000,
+            "span": 1708,
+            "late": 187,
+            "src": "poll"
+          },
+          {
+            "missing_ids": 4389,
+            "t": 1797152356181,
+            "delta_event": 1621,
+            "interval": 2103,
+            "before_page": true,
+            "n": 1000,
+            "span": 480,
+            "late": 62,
+            "src": "poll"
+          },
+          {
+            "missing_ids": 256,
+            "t": 1797152356965,
+            "delta_event": 304,
+            "interval": 2101,
+            "before_page": true,
+            "n": 1000,
+            "span": 1807,
+            "late": 52,
+            "src": "poll"
+          },
+          {
+            "missing_ids": 4,
+            "t": 1797152358784,
+            "delta_event": 12,
+            "interval": 2101,
+            "before_page": true,
+            "n": 1000,
+            "span": 2090,
+            "late": 51,
+            "src": "poll"
+          },
+          {
+            "missing_ids": 774,
+            "t": 1797152668370,
+            "delta_event": 392,
+            "interval": 2102,
+            "before_page": true,
+            "n": 1000,
+            "span": 1749,
+            "late": 111,
+            "src": "poll"
+          }
+        ]
+      },
+      {
+        "bars": [
+          0,
+          0,
+          9006,
+          0
+        ],
+        "market": [
+          0,
+          0,
+          17563,
+          0
+        ],
+        "issues": [
+          [
+            "ticks_perp",
+            "id_gap:1",
+            14
+          ],
+          [
+            "book",
+            "Gap:refresh_coverage",
+            1
+          ],
+          [
+            "ticks_perp",
+            "id_gap:2",
+            1
+          ],
+          [
+            "ticks_perp",
+            "id_gap:256",
+            1
+          ],
+          [
+            "ticks_perp",
+            "id_gap:4",
+            1
+          ],
+          [
+            "ticks_perp",
+            "id_gap:4389",
+            1
+          ],
+          [
+            "ticks_perp",
+            "id_gap:774",
+            1
+          ],
+          [
+            "ticks_spot",
+            "id_gap:10",
+            1
+          ],
+          [
+            "ticks_spot",
+            "id_gap:131",
+            1
+          ],
+          [
+            "ticks_spot",
+            "id_gap:176",
+            1
+          ],
+          [
+            "ticks_spot",
+            "id_gap:199",
+            1
+          ]
+        ],
+        "earlier_revisions": 0,
+        "closed_mismatch": 0,
+        "archive_info": [
+          [
+            20,
+            26196461
+          ],
+          21
+        ],
+        "now": 1797152944584
+      }
+    ],
+    "depth": {
+      "asof": 1797153485327,
+      "count": 21,
+      "files": 21,
+      "errors": {},
+      "events": 29308,
+      "compressed": 28464573,
+      "archived": 101,
+      "checked": 101,
+      "side_cells": 9824,
+      "decisions": 25,
+      "latest": [
+        1797153300000,
+        "quiet",
+        1797153310000,
+        1797153310149
+      ]
+    },
+    "spot_recovery": {
+      "file": "runtime/audit4_20261213/spot_public_corrections.json.gz",
+      "n": 516,
+      "minute_groups": 3,
+      "fields_matching": 15,
+      "sha256": "d25e506bfeb61922df34644604f3a589c94959ad94f2806da8a4f4a1539a0359",
+      "retrieved_ms": 1797153706210
+    }
+  },
+  "local": {
+    "original_tests": 110,
+    "candidate_tests": 130,
+    "geometry": {
+      "grids": 80,
+      "cells": 554112,
+      "checkedCorners": 1108224
+    },
+    "replay": {
+      "ok": true,
+      "counts": {
+        "points": 26208,
+        "quiet": 19896,
+        "exceed": 1146,
+        "same": 423,
+        "cooldown": 5786,
+        "opp": 103,
+        "events": 526,
+        "pairs": 103
+      },
+      "mismatches": 0,
+      "first": []
+    },
+    "legacy_same_inputs": {
+      "trial_files": 6,
+      "trial_updates": 6495,
+      "trial_decisions": 6,
+      "smoke_files": 1,
+      "smoke_updates": 850,
+      "smoke_decisions": 1
+    },
+    "review": [
+      {
+        "area": "tape",
+        "first": 5,
+        "followup": 2,
+        "isolated_tests": 50,
+        "passed": true
+      },
+      {
+        "area": "charts",
+        "first": 4,
+        "extra_clock_scenario": "4s forward jump",
+        "isolated_tests": 35,
+        "passed": true
+      },
+      {
+        "area": "depth",
+        "first": 4,
+        "isolated_tests": 41,
+        "passed": true
+      }
+    ],
+    "note": "First-pass counts include a shared publication-time defect. Offline test subsets overlap."
+  },
+  "isolated": {
+    "seconds": 133,
+    "tests": 130,
+    "sample": {
+      "records": 27,
+      "observation_errors": 0,
+      "probes": [
+        {
+          "asof": 1797153652207,
+          "valid": 2,
+          "live": true
+        },
+        {
+          "asof": 1797153667208,
+          "valid": 5,
+          "live": true
+        },
+        {
+          "asof": 1797153682211,
+          "valid": 8,
+          "live": true
+        },
+        {
+          "asof": 1797153697214,
+          "valid": 11,
+          "live": true
+        },
+        {
+          "asof": 1797153712216,
+          "valid": 14,
+          "live": true
+        },
+        {
+          "asof": 1797153727218,
+          "valid": 17,
+          "live": true
+        },
+        {
+          "asof": 1797153742221,
+          "valid": 20,
+          "live": true
+        },
+        {
+          "asof": 1797153757223,
+          "valid": 23,
+          "live": true
+        }
+      ],
+      "max_ms": 2.391,
+      "median_ms": 1.952,
+      "ticks": [
+        [
+          "perp",
+          4649
+        ],
+        [
+          "spot",
+          4217
+        ]
+      ],
+      "issues": [
+        [
+          "ticks_perp",
+          "id_gap:1",
+          2
+        ]
+      ],
+      "book": [
+        133,
+        134
+      ],
+      "replay": {
+        "sealed_segments": 1,
+        "replayed_updates": 526,
+        "recomputed_inputs": 0,
+        "integrity": "ok"
+      },
+      "minute_checks": {
+        "spot": [
+          [
+            1797153720000,
+            "matched",
+            1651,
+            1651
+          ]
+        ],
+        "perp": [
+          [
+            1797153720000,
+            "jump_equal",
+            1216,
+            1216
+          ]
+        ]
+      },
+      "asof": 1797153770736
+    },
+    "raw_replay": {
+      "match": 27,
+      "errors": 0,
+      "views": {
+        "5": {
+          "valid": 26,
+          "width": 5,
+          "columns": 60,
+          "bytes": 7018
+        },
+        "15": {
+          "valid": 26,
+          "width": 5,
+          "columns": 180,
+          "bytes": 7027
+        },
+        "60": {
+          "valid": 6,
+          "width": 5,
+          "columns": 180,
+          "bytes": 1940
+        }
+      }
+    }
+  },
+  "production": {
+    "name": "btc-intraday.service",
+    "enabled": true,
+    "listen": "127.0.0.1:8769",
+    "start_local": "2026-12-13 17:23:26",
+    "pid": 3977127,
+    "auto_restarts": 0,
+    "other_services_unchanged": true,
+    "ticks_cap_bytes": 4294967296,
+    "switch": {
+      "before": {
+        "now": 1797153805778,
+        "counts": {
+          "bars": 9012,
+          "market": 17598,
+          "files": 22,
+          "seconds": 7925,
+          "decisions": 26,
+          "labels": 0,
+          "issues": 37,
+          "outbox": 0,
+          "blocks": 2758,
+          "holes": 30
+        },
+        "ticks": {
+          "perp": 137230,
+          "spot": 124476
+        },
+        "last": [
+          1797153600000,
+          "quiet",
+          1797153300000
+        ],
+        "run": [
+          [
+            1797151937650,
+            null
+          ],
+          [
+            1797150349622,
+            1797151937293
+          ]
+        ],
+        "states": {
+          "basis_5m": "ok",
+          "funding_settled": "ok",
+          "oi_5m": "ok",
+          "perp_rest": "ok",
+          "spot_rest": "ok",
+          "clock": "ok",
+          "oi": "ok",
+          "ticks_spot": "ok",
+          "archive": "ok",
+          "run": "active",
+          "book": "ok",
+          "perp": "ok",
+          "spot": "ok",
+          "ticks_perp": "ok",
+          "mark": "ok"
+        },
+        "raw_bytes": 30746210,
+        "phase": "before",
+        "integrity": "ok"
+      },
+      "after": {
+        "now": 1797153824029,
+        "counts": {
+          "bars": 9012,
+          "market": 17599,
+          "files": 23,
+          "seconds": 7943,
+          "decisions": 26,
+          "labels": 0,
+          "issues": 37,
+          "outbox": 0,
+          "blocks": 2783,
+          "holes": 30
+        },
+        "ticks": {
+          "perp": 137350,
+          "spot": 124710
+        },
+        "last": [
+          1797153600000,
+          "quiet",
+          1797153300000
+        ],
+        "run": [
+          [
+            1797153806614,
+            null
+          ],
+          [
+            1797151937650,
+            1797153806167
+          ]
+        ],
+        "states": {
+          "clock": "ok",
+          "oi": "ok",
+          "spot_rest": "ok",
+          "funding_settled": "ok",
+          "oi_5m": "ok",
+          "basis_5m": "ok",
+          "perp_rest": "ok",
+          "spot": "ok",
+          "ticks_spot": "ok",
+          "mark": "ok",
+          "archive": "ok",
+          "run": "active",
+          "book": "ok",
+          "perp": "ok",
+          "ticks_perp": "ok"
+        },
+        "raw_bytes": 30792880,
+        "preserved": true,
+        "files_preserved": 23,
+        "gap_ms": 447,
+        "phase": "after",
+        "integrity": "ok"
+      }
+    },
+    "post_first": [
+      {
+        "asof": 1797153895739,
+        "live_start": 1797153806614,
+        "ok_last_60": 60,
+        "gaps": [
+          [
+            1797153807000,
+            "sync"
+          ]
+        ],
+        "issues": [],
+        "latest": [
+          [
+            1797153600000,
+            "quiet",
+            60,
+            -0.058389771433055786
+          ],
+          [
+            1797153300000,
+            "quiet",
+            60,
+            0.08212226962677674
+          ]
+        ],
+        "reviews": {
+          "verified_spot": [
+            {
+              "end": 1797153600000,
+              "state": "matched",
+              "count": 1116,
+              "expected": 1116,
+              "skipped": 0,
+              "received_by": 1797153809789,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            },
+            {
+              "end": 1797153660000,
+              "state": "matched",
+              "count": 2439,
+              "expected": 2439,
+              "skipped": 0,
+              "received_by": 1797153846599,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            },
+            {
+              "end": 1797153720000,
+              "state": "matched",
+              "count": 1651,
+              "expected": 1651,
+              "skipped": 0,
+              "received_by": 1797153846599,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            },
+            {
+              "end": 1797153780000,
+              "state": "matched",
+              "count": 1586,
+              "expected": 1586,
+              "skipped": 0,
+              "received_by": 1797153846599,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            },
+            {
+              "end": 1797153840000,
+              "state": "matched",
+              "count": 1531,
+              "expected": 1531,
+              "skipped": 0,
+              "received_by": 1797153846599,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            }
+          ],
+          "verified_perp": [
+            {
+              "end": 1797153600000,
+              "state": "matched",
+              "count": 1573,
+              "expected": 1573,
+              "skipped": 0,
+              "received_by": 1797153810019,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            },
+            {
+              "end": 1797153660000,
+              "state": "matched",
+              "count": 3936,
+              "expected": 3936,
+              "skipped": 0,
+              "received_by": 1797153846604,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            },
+            {
+              "end": 1797153720000,
+              "state": "jump_equal",
+              "count": 1216,
+              "expected": 1216,
+              "skipped": 2,
+              "received_by": 1797153846604,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            },
+            {
+              "end": 1797153780000,
+              "state": "matched",
+              "count": 2014,
+              "expected": 2014,
+              "skipped": 0,
+              "received_by": 1797153846604,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            },
+            {
+              "end": 1797153840000,
+              "state": "matched",
+              "count": 1138,
+              "expected": 1138,
+              "skipped": 0,
+              "received_by": 1797153846604,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            }
+          ]
+        },
+        "state": {
+          "spot_rest": "ok",
+          "funding_settled": "ok",
+          "oi_5m": "ok",
+          "basis_5m": "ok",
+          "perp_rest": "ok",
+          "clock": "ok",
+          "oi": "ok",
+          "book": "ok",
+          "spot": "ok",
+          "perp": "ok",
+          "archive": "ok",
+          "run": "active",
+          "mark": "ok",
+          "ticks_spot": "ok",
+          "ticks_perp": "ok"
+        },
+        "archive": {
+          "state": "ok",
+          "bytes": 31010079,
+          "cap": 8589934592,
+          "at": 1797153894104
+        },
+        "book_active": true
+      },
+      {
+        "now": 1797153895813,
+        "windows": [
+          {
+            "minutes": 5,
+            "end": 1797153890000,
+            "first_valid": 1797153595000,
+            "last_valid": 1797153890000,
+            "valid": 58,
+            "total": 60,
+            "archive": 42,
+            "live_snapshots": 16,
+            "live": true,
+            "phase": "ready",
+            "errors": 0,
+            "unexplained": 0,
+            "delta": true
+          },
+          {
+            "minutes": 15,
+            "end": 1797153890000,
+            "first_valid": 1797152995000,
+            "last_valid": 1797153890000,
+            "valid": 178,
+            "total": 180,
+            "archive": 162,
+            "live_snapshots": 16,
+            "live": true,
+            "phase": "ready",
+            "errors": 0,
+            "unexplained": 0,
+            "delta": true
+          },
+          {
+            "minutes": 60,
+            "end": 1797153880000,
+            "first_valid": 1797150300000,
+            "last_valid": 1797153880000,
+            "valid": 174,
+            "total": 180,
+            "archive": 171,
+            "live_snapshots": 3,
+            "live": true,
+            "phase": "ready",
+            "errors": 0,
+            "unexplained": 0,
+            "delta": true
+          }
+        ],
+        "trade_integrity": "ok",
+        "trades": {
+          "perp": 139005,
+          "spot": 127891
+        },
+        "skips": {
+          "perp": 5446,
+          "spot": 516
+        },
+        "tick_states": {
+          "perp": "ok",
+          "spot": "ok"
+        }
+      }
+    ],
+    "mac": {
+      "page_hash": "2c97b49dfc99a3eb775b77351936366959fa147689e60f8d83f9736b2106852f",
+      "asof": 1797153908646,
+      "review": {
+        "spot": {
+          "latest": {
+            "end": 1797153900000,
+            "state": "matched",
+            "count": 3258,
+            "expected": 3258,
+            "skipped": 0,
+            "received_by": 1797153906605,
+            "differences": [
+              "0",
+              "0E-8",
+              "0E-8",
+              "0E-8",
+              "0E-8"
+            ]
+          },
+          "checked": 6,
+          "different": 0,
+          "jump_equal": 0
+        },
+        "perp": {
+          "latest": {
+            "end": 1797153900000,
+            "state": "matched",
+            "count": 1486,
+            "expected": 1486,
+            "skipped": 0,
+            "received_by": 1797153906606,
+            "differences": [
+              "0",
+              "0.00000",
+              "0.00000",
+              "0.000",
+              "0.000"
+            ]
+          },
+          "checked": 6,
+          "different": 0,
+          "jump_equal": 1
+        }
+      }
+    },
+    "browser": {
+      "minute_local": "17:23–17:24",
+      "spot": 1531,
+      "perp": 1138,
+      "both_matched": true
+    },
+    "test_notes": "Initial read-only HTTP probe had a local variable collision. Repeated with renamed URL opener. No service change.",
+    "confirmed": [
+      {
+        "asof": 1797153924234,
+        "live_start": 1797153806614,
+        "ok_last_60": 60,
+        "gaps": [
+          [
+            1797153807000,
+            "sync"
+          ]
+        ],
+        "issues": [],
+        "latest": [
+          [
+            1797153900000,
+            "quiet",
+            60,
+            -0.03216302032596706
+          ],
+          [
+            1797153600000,
+            "quiet",
+            60,
+            -0.058389771433055786
+          ]
+        ],
+        "reviews": {
+          "verified_spot": [
+            {
+              "end": 1797153660000,
+              "state": "matched",
+              "count": 2439,
+              "expected": 2439,
+              "skipped": 0,
+              "received_by": 1797153846599,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            },
+            {
+              "end": 1797153720000,
+              "state": "matched",
+              "count": 1651,
+              "expected": 1651,
+              "skipped": 0,
+              "received_by": 1797153906605,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            },
+            {
+              "end": 1797153780000,
+              "state": "matched",
+              "count": 1586,
+              "expected": 1586,
+              "skipped": 0,
+              "received_by": 1797153906605,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            },
+            {
+              "end": 1797153840000,
+              "state": "matched",
+              "count": 1531,
+              "expected": 1531,
+              "skipped": 0,
+              "received_by": 1797153906605,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            },
+            {
+              "end": 1797153900000,
+              "state": "matched",
+              "count": 3258,
+              "expected": 3258,
+              "skipped": 0,
+              "received_by": 1797153906605,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            }
+          ],
+          "verified_perp": [
+            {
+              "end": 1797153660000,
+              "state": "matched",
+              "count": 3936,
+              "expected": 3936,
+              "skipped": 0,
+              "received_by": 1797153846604,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            },
+            {
+              "end": 1797153720000,
+              "state": "jump_equal",
+              "count": 1216,
+              "expected": 1216,
+              "skipped": 2,
+              "received_by": 1797153906606,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            },
+            {
+              "end": 1797153780000,
+              "state": "matched",
+              "count": 2014,
+              "expected": 2014,
+              "skipped": 0,
+              "received_by": 1797153906606,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            },
+            {
+              "end": 1797153840000,
+              "state": "matched",
+              "count": 1138,
+              "expected": 1138,
+              "skipped": 0,
+              "received_by": 1797153906606,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            },
+            {
+              "end": 1797153900000,
+              "state": "matched",
+              "count": 1486,
+              "expected": 1486,
+              "skipped": 0,
+              "received_by": 1797153906606,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            }
+          ]
+        },
+        "state": {
+          "spot_rest": "ok",
+          "perp_rest": "ok",
+          "clock": "ok",
+          "oi": "ok",
+          "book": "ok",
+          "perp": "ok",
+          "basis_5m": "ok",
+          "archive": "ok",
+          "run": "active",
+          "funding_settled": "ok",
+          "oi_5m": "ok",
+          "ticks_spot": "ok",
+          "ticks_perp": "ok",
+          "spot": "ok",
+          "mark": "ok"
+        },
+        "archive": {
+          "state": "ok",
+          "bytes": 31141294,
+          "cap": 8589934592,
+          "at": 1797153922103
+        },
+        "book_active": true
+      },
+      {
+        "now": 1797153924294,
+        "windows": [
+          {
+            "minutes": 5,
+            "end": 1797153920000,
+            "first_valid": 1797153625000,
+            "last_valid": 1797153920000,
+            "valid": 58,
+            "total": 60,
+            "archive": 36,
+            "live_snapshots": 22,
+            "live": true,
+            "phase": "ready",
+            "errors": 0,
+            "unexplained": 0,
+            "delta": true
+          },
+          {
+            "minutes": 15,
+            "end": 1797153920000,
+            "first_valid": 1797153025000,
+            "last_valid": 1797153920000,
+            "valid": 178,
+            "total": 180,
+            "archive": 156,
+            "live_snapshots": 22,
+            "live": true,
+            "phase": "ready",
+            "errors": 0,
+            "unexplained": 0,
+            "delta": true
+          },
+          {
+            "minutes": 60,
+            "end": 1797153920000,
+            "first_valid": 1797150340000,
+            "last_valid": 1797153920000,
+            "valid": 174,
+            "total": 180,
+            "archive": 169,
+            "live_snapshots": 5,
+            "live": true,
+            "phase": "ready",
+            "errors": 0,
+            "unexplained": 0,
+            "delta": true
+          }
+        ],
+        "trade_integrity": "ok",
+        "trades": {
+          "perp": 140313,
+          "spot": 129788
+        },
+        "skips": {
+          "perp": 5446,
+          "spot": 516
+        },
+        "tick_states": {
+          "perp": "ok",
+          "spot": "ok"
+        }
+      },
+      {
+        "asof": 1797153924337,
+        "endpoint_checks": {
+          "15": {
+            "spot": [
+              4,
+              0,
+              "-1186357.54475250",
+              3258
+            ],
+            "perp": [
+              4,
+              0,
+              "3269488.40780",
+              1486
+            ],
+            "quad": "up_more",
+            "classifications": 2880,
+            "no_pair": 0,
+            "asof": 1797153924338,
+            "end": 1797153900000
+          },
+          "60": {
+            "spot": [
+              13,
+              0,
+              "-11624013.52720490",
+              3258
+            ],
+            "perp": [
+              13,
+              0,
+              "-16299400.96730",
+              1486
+            ],
+            "quad": "missing",
+            "classifications": 720,
+            "no_pair": 1,
+            "asof": 1797153921580,
+            "end": 1797153900000
+          },
+          "240": {
+            "spot": [
+              49,
+              0,
+              "-29061092.57464350",
+              3258
+            ],
+            "perp": [
+              49,
+              0,
+              "-33294364.80940",
+              1486
+            ],
+            "quad": "down_more",
+            "classifications": 180,
+            "no_pair": 0,
+            "asof": 1797153924383,
+            "end": 1797153900000
+          },
+          "1440": {
+            "spot": [
+              289,
+              0,
+              "-76733092.73489970",
+              3258
+            ],
+            "perp": [
+              289,
+              0,
+              "88768691.11420",
+              1486
+            ],
+            "quad": "up_less",
+            "classifications": 30,
+            "no_pair": 0,
+            "asof": 1797153924399,
+            "end": 1797153900000
+          }
+        }
+      },
+      {
+        "market": "spot",
+        "blocks": 130,
+        "decoded": 7827,
+        "checked": 3258,
+        "id_gap_intervals": 0,
+        "from_ms": 1797153840000,
+        "until_ms": 1797153900000,
+        "minutes": 1,
+        "comparison": {
+          "contiguous_equal": 1
+        },
+        "gap_minutes": [],
+        "mismatch": []
+      },
+      {
+        "market": "perp",
+        "blocks": 187,
+        "decoded": 5798,
+        "checked": 1486,
+        "id_gap_intervals": 0,
+        "from_ms": 1797153840000,
+        "until_ms": 1797153900000,
+        "minutes": 1,
+        "comparison": {
+          "contiguous_equal": 1
+        },
+        "gap_minutes": [],
+        "mismatch": []
+      }
+    ],
+    "confirmed_note": "Health, heatmap and trades, 4 horizons, independent spot and perpetual comparison from 17:24 inclusive to 17:25 exclusive.",
+    "repeat": [
+      {
+        "publication_1725_oi": [
+          1797153900000,
+          1797153922104,
+          1797153922104
+        ]
+      },
+      {
+        "asof": 1797153979070,
+        "live_start": 1797153806614,
+        "ok_last_60": 60,
+        "gaps": [
+          [
+            1797153807000,
+            "sync"
+          ]
+        ],
+        "issues": [],
+        "latest": [
+          [
+            1797153900000,
+            "quiet",
+            60,
+            -0.03216302032596706
+          ],
+          [
+            1797153600000,
+            "quiet",
+            60,
+            -0.058389771433055786
+          ]
+        ],
+        "reviews": {
+          "verified_spot": [
+            {
+              "end": 1797153720000,
+              "state": "matched",
+              "count": 1651,
+              "expected": 1651,
+              "skipped": 0,
+              "received_by": 1797153906605,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            },
+            {
+              "end": 1797153780000,
+              "state": "matched",
+              "count": 1586,
+              "expected": 1586,
+              "skipped": 0,
+              "received_by": 1797153966604,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            },
+            {
+              "end": 1797153840000,
+              "state": "matched",
+              "count": 1531,
+              "expected": 1531,
+              "skipped": 0,
+              "received_by": 1797153966604,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            },
+            {
+              "end": 1797153900000,
+              "state": "matched",
+              "count": 3258,
+              "expected": 3258,
+              "skipped": 0,
+              "received_by": 1797153966604,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            },
+            {
+              "end": 1797153960000,
+              "state": "matched",
+              "count": 2841,
+              "expected": 2841,
+              "skipped": 0,
+              "received_by": 1797153966604,
+              "differences": [
+                "0",
+                "0E-8",
+                "0E-8",
+                "0E-8",
+                "0E-8"
+              ]
+            }
+          ],
+          "verified_perp": [
+            {
+              "end": 1797153720000,
+              "state": "jump_equal",
+              "count": 1216,
+              "expected": 1216,
+              "skipped": 2,
+              "received_by": 1797153906606,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            },
+            {
+              "end": 1797153780000,
+              "state": "matched",
+              "count": 2014,
+              "expected": 2014,
+              "skipped": 0,
+              "received_by": 1797153966603,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            },
+            {
+              "end": 1797153840000,
+              "state": "matched",
+              "count": 1138,
+              "expected": 1138,
+              "skipped": 0,
+              "received_by": 1797153966603,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            },
+            {
+              "end": 1797153900000,
+              "state": "matched",
+              "count": 1486,
+              "expected": 1486,
+              "skipped": 0,
+              "received_by": 1797153966603,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            },
+            {
+              "end": 1797153960000,
+              "state": "matched",
+              "count": 2192,
+              "expected": 2192,
+              "skipped": 0,
+              "received_by": 1797153966603,
+              "differences": [
+                "0",
+                "0.00000",
+                "0.00000",
+                "0.000",
+                "0.000"
+              ]
+            }
+          ]
+        },
+        "state": {
+          "basis_5m": "ok",
+          "funding_settled": "ok",
+          "oi_5m": "ok",
+          "clock": "ok",
+          "oi": "ok",
+          "perp_rest": "ok",
+          "spot_rest": "ok",
+          "archive": "ok",
+          "run": "active",
+          "spot": "ok",
+          "book": "ok",
+          "perp": "ok",
+          "mark": "ok",
+          "ticks_perp": "ok",
+          "ticks_spot": "ok"
+        },
+        "archive": {
+          "state": "ok",
+          "bytes": 31345529,
+          "cap": 8589934592,
+          "at": 1797153975104
+        },
+        "book_active": true
+      },
+      {
+        "now": 1797153979137,
+        "windows": [
+          {
+            "minutes": 5,
+            "end": 1797153975000,
+            "first_valid": 1797153680000,
+            "last_valid": 1797153975000,
+            "valid": 58,
+            "total": 60,
+            "archive": 25,
+            "live_snapshots": 33,
+            "live": true,
+            "phase": "ready",
+            "errors": 0,
+            "unexplained": 0,
+            "delta": true
+          },
+          {
+            "minutes": 15,
+            "end": 1797153975000,
+            "first_valid": 1797153080000,
+            "last_valid": 1797153975000,
+            "valid": 178,
+            "total": 180,
+            "archive": 145,
+            "live_snapshots": 33,
+            "live": true,
+            "phase": "ready",
+            "errors": 0,
+            "unexplained": 0,
+            "delta": true
+          },
+          {
+            "minutes": 60,
+            "end": 1797153960000,
+            "first_valid": 1797150380000,
+            "last_valid": 1797153960000,
+            "valid": 175,
+            "total": 180,
+            "archive": 168,
+            "live_snapshots": 7,
+            "live": true,
+            "phase": "ready",
+            "errors": 0,
+            "unexplained": 0,
+            "delta": true
+          }
+        ],
+        "trade_integrity": "ok",
+        "trades": {
+          "perp": 142024,
+          "spot": 131648
+        },
+        "skips": {
+          "perp": 5446,
+          "spot": 516
+        },
+        "tick_states": {
+          "perp": "ok",
+          "spot": "ok"
+        }
+      },
+      {
+        "asof": 1797153979185,
+        "endpoint_checks": {
+          "15": {
+            "spot": [
+              4,
+              0,
+              "-1186357.54475250",
+              2841
+            ],
+            "perp": [
+              4,
+              0,
+              "3269488.40780",
+              2192
+            ],
+            "quad": "up_more",
+            "classifications": 2880,
+            "no_pair": 0,
+            "asof": 1797153979186,
+            "end": 1797153900000
+          },
+          "60": {
+            "spot": [
+              13,
+              0,
+              "-11624013.52720490",
+              2841
+            ],
+            "perp": [
+              13,
+              0,
+              "-16299400.96730",
+              2192
+            ],
+            "quad": "down_less",
+            "classifications": 720,
+            "no_pair": 0,
+            "asof": 1797153971315,
+            "end": 1797153900000
+          },
+          "240": {
+            "spot": [
+              49,
+              0,
+              "-29061092.57464350",
+              2841
+            ],
+            "perp": [
+              49,
+              0,
+              "-33294364.80940",
+              2192
+            ],
+            "quad": "down_more",
+            "classifications": 180,
+            "no_pair": 0,
+            "asof": 1797153979243,
+            "end": 1797153900000
+          },
+          "1440": {
+            "spot": [
+              289,
+              0,
+              "-76733092.73489970",
+              2841
+            ],
+            "perp": [
+              289,
+              0,
+              "88768691.11420",
+              2192
+            ],
+            "quad": "up_less",
+            "classifications": 30,
+            "no_pair": 0,
+            "asof": 1797153979266,
+            "end": 1797153900000
+          }
+        }
+      },
+      {
+        "market": "spot",
+        "blocks": 165,
+        "decoded": 9687,
+        "checked": 6099,
+        "id_gap_intervals": 0,
+        "from_ms": 1797153840000,
+        "until_ms": 1797153960000,
+        "minutes": 2,
+        "comparison": {
+          "contiguous_equal": 2
+        },
+        "gap_minutes": [],
+        "mismatch": []
+      },
+      {
+        "market": "perp",
+        "blocks": 253,
+        "decoded": 7516,
+        "checked": 3678,
+        "id_gap_intervals": 0,
+        "from_ms": 1797153840000,
+        "until_ms": 1797153960000,
+        "minutes": 2,
+        "comparison": {
+          "contiguous_equal": 2
+        },
+        "gap_minutes": [],
+        "mismatch": []
+      }
+    ],
+    "repeat_note": "17:25 OI receipt, health, heatmap and trades, 4 horizons, independent spot and perpetual 17:24–17:26. This includes the minute in confirmed."
+  }
+}

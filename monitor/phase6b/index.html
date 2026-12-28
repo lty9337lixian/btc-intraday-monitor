@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta name="review-key" content="__REVIEW_KEY__">
+<title>BTC 日内手记</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/daily.css">
+<script src="/daily.js" defer></script>
+</head>
+<body>
+<header class="rail">
+  <div class="frame mast">
+    <a class="logo" href="#overview" aria-label="回到行情概览">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
+        <rect width="34" height="34" rx="9" fill="#104c48"/>
+        <path d="M7 23V11m5 15V14m5 6V7m5 18V12m5 8V9" stroke="#cfe6d9" stroke-width="1.6"/>
+        <path d="M5 20l7-4 5-5 5 8 7-6" fill="none" stroke="#fff" stroke-width="2"/>
+      </svg>
+      日内手记
+    </a>
+    <nav aria-label="页内跳转"><a href="#overview">行情</a><a href="#moves">异动</a><a href="#notes">判断</a><a href="#quality">证据</a></nav>
+    <span class="offline" id="offline">本机历史样本</span>
+    <button class="quiet" id="backup-open" type="button" hidden>备份与恢复</button>
+  </div>
+</header>
+<main class="frame" id="overview">
+  <div id="notice" role="status" aria-live="polite" hidden></div>
+  <section id="heading" aria-label="复盘范围"></section>
+  <div id="content" aria-busy="true"><p class="waiting">正在校验封存样本…</p></div>
+  <noscript>请使用允许 JavaScript 的浏览器查看本机复盘。</noscript>
+  <footer>币安 BTCUSDT · 北京时间 UTC+8 · 仅供历史复盘，不连接交易账户。<br>
+    复盘使用 2026 年 12 月 20 日封存的公开行情，不能据此判断当前行情或采集状态。</footer>
+</main>
+<dialog id="backup" aria-labelledby="backup-title">
+  <form method="dialog" class="row"><h2 id="backup-title">个人记录备份</h2><button aria-label="关闭" class="quiet">关闭</button></form>
+  <p>包含所有日期的判断、补充和核对结果。导出为未加密的 JSON 文件，请妥善保管。文件只在本机处理。</p>
+  <button type="button" class="primary" id="save-all">导出完整备份</button>
+  <hr>
+  <h3>从备份补齐</h3>
+  <p>只接受完整且与已有记录一致的备份。仅追加缺少的记录，遇到冲突会停止。请仅选择自己保存的文件。</p>
+  <input type="file" accept="application/json,.json" id="restore-file" aria-label="选择 6B 备份文件">
+  <button type="button" class="quiet" id="restore" disabled>检查并恢复</button>
+  <p id="backup-info" role="status"></p>
+</dialog>
+</body>
+</html>

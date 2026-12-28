@@ -1,0 +1,34 @@
+{
+  "source": "48797456d2cfcf4acdb8f418d0e5e57f33a0df70f67f688a5e4d22b9a7944020",
+  "dates": [
+    1797227520000,
+    1797313920000
+  ],
+  "independently_recomputed_thresholds": 14,
+  "latest": {
+    "spot": {
+      "checks": 1440,
+      "tape": 6052383,
+      "exchange": 6052383,
+      "different": 0,
+      "minutes_count_diff_vs_ledger": 0,
+      "minutes_count_diff_vs_public": 0,
+      "peak": 68,
+      "verified_peak": 68,
+      "vs_ledger_trade_count_delta": 0,
+      "vs_public_bar_count_delta": 0
+    },
+    "perp": {
+      "checks": 1440,
+      "tape": 6036549,
+      "exchange": 6036549,
+      "different": 0,
+      "minutes_count_diff_vs_ledger": 0,
+      "minutes_count_diff_vs_public": 0,
+      "peak": 74,
+      "verified_peak": 33,
+      "vs_ledger_trade_count_delta": 0,
+      "vs_public_bar_count_delta": 0
+    }
+  }
+}

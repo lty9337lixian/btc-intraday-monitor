@@ -1,0 +1,662 @@
+{
+  "source": "f6c2625c47b43c1ec0a86a8f45d8370e30ac7b469bafc2285a69234f2bca757d",
+  "observed_at": "2026-12-26T13:28:11.903000+08:00",
+  "current_bytes": {
+    "record": 555683440,
+    "trades": 1702027264,
+    "review": 344498176,
+    "raw": 6822817334
+  },
+  "volume_bytes": 41882943488,
+  "free_bytes": 16144650240,
+  "filesystem": "ext2/ext3",
+  "other_net_bytes": 2021484,
+  "other_planned_mib_day": 64.0,
+  "stressed_mib_day": {
+    "trades": 180.0,
+    "review": 40.0,
+    "record": 80.0,
+    "raw": 640.0
+  },
+  "baseline_yield_pct": 100,
+  "planning_yield_pct": 95,
+  "unsegmented_forecast": {
+    "observed_bjt": "2026-12-26T13:28:11.903000+08:00",
+    "interval_hours": 27.989,
+    "usage_bytes": {
+      "record": 555683440,
+      "trades": 1702027264,
+      "review": 344498176,
+      "raw": 6822817334
+    },
+    "free_bytes": 16144650240,
+    "protected_bytes": 11876250058,
+    "same_process": true,
+    "room_after_largest_snapshot_gib": 2.265,
+    "net_mib_day": {
+      "record": 40.041,
+      "trades": 113.493,
+      "review": 27.396,
+      "raw": 439.086
+    },
+    "stress_mib_day": {
+      "record": 80.0,
+      "trades": 180.0,
+      "review": 40.0,
+      "raw": 640.0
+    },
+    "days_to_gate": {
+      "trades": {
+        "measured": 21.418,
+        "stress": 13.505
+      },
+      "review": {
+        "measured": 23.852,
+        "stress": 16.337
+      },
+      "raw": {
+        "measured": 3.838,
+        "stress": 2.633
+      }
+    },
+    "scenarios": [
+      {
+        "days": 30,
+        "continue_depth": false,
+        "growth_gib": 10.435,
+        "scratch_gib": 6.984,
+        "unused_bytes": 44900352,
+        "free_required_gib": 24.461,
+        "extra_gib": 9.425,
+        "min_copy_mib_s": 292.63,
+        "over_8gib": [],
+        "minimum_caps_mib": {
+          "trades": 7066,
+          "review": 1571,
+          "raw": 8192
+        },
+        "minimum_caps_gib": {
+          "trades": 6.901,
+          "review": 1.535,
+          "raw": 8.0
+        }
+      },
+      {
+        "days": 30,
+        "continue_depth": true,
+        "growth_gib": 27.539,
+        "scratch_gib": 6.984,
+        "unused_bytes": 45167050,
+        "free_required_gib": 41.565,
+        "extra_gib": 26.529,
+        "min_copy_mib_s": 292.63,
+        "over_8gib": [],
+        "minimum_caps_mib": {
+          "trades": 7066,
+          "review": 1571,
+          "raw": 25707
+        },
+        "minimum_caps_gib": {
+          "trades": 6.901,
+          "review": 1.535,
+          "raw": 25.105
+        }
+      },
+      {
+        "days": 90,
+        "continue_depth": false,
+        "growth_gib": 28.013,
+        "scratch_gib": 17.531,
+        "unused_bytes": 44900352,
+        "free_required_gib": 52.586,
+        "extra_gib": 37.55,
+        "min_copy_mib_s": 742.63,
+        "over_8gib": [
+          "trades"
+        ],
+        "minimum_caps_mib": {
+          "trades": 17866,
+          "review": 3971,
+          "raw": 8192
+        },
+        "minimum_caps_gib": {
+          "trades": 17.448,
+          "review": 3.878,
+          "raw": 8.0
+        }
+      },
+      {
+        "days": 90,
+        "continue_depth": true,
+        "growth_gib": 82.617,
+        "scratch_gib": 17.531,
+        "unused_bytes": 45167050,
+        "free_required_gib": 107.19,
+        "extra_gib": 92.154,
+        "min_copy_mib_s": 742.63,
+        "over_8gib": [
+          "trades"
+        ],
+        "minimum_caps_mib": {
+          "trades": 17866,
+          "review": 3971,
+          "raw": 64107
+        },
+        "minimum_caps_gib": {
+          "trades": 17.448,
+          "review": 3.878,
+          "raw": 62.605
+        }
+      }
+    ],
+    "joint_forecast": {
+      "observed_ms": 1798262891903,
+      "live_permission": false,
+      "estimated_bytes": {
+        "approximate_5g": true,
+        "floor_f": 11876250058,
+        "floor_g": 13150753226,
+        "scratch_left": 1836244992,
+        "joint_margin": 1157652022,
+        "single_margin": 2432155190,
+        "joint_with_4gib": -1435288010
+      },
+      "minutes_to_5f_free_guard": 11134,
+      "minutes_to_7_5_gib": 2640,
+      "minutes_to_8_gib": 3792,
+      "overlap_plus_day_bytes": 1207959552,
+      "secondary_cap_excess": 0,
+      "joint_after_overlap_and_day": -1040862325,
+      "conditions": "same device, no other growth, optimistic 5G reserve, fixed rates; no deployment"
+    }
+  },
+  "scenarios": [
+    {
+      "days": 30,
+      "continuous": false,
+      "pressure_pct": 100,
+      "growth_bytes": {
+        "trades": 5662310400,
+        "review": 1258291200,
+        "record": 2516582400,
+        "raw": 1767117258
+      },
+      "projected_bytes": {
+        "trades": 7364337664,
+        "review": 1602789376,
+        "record": 3072265840,
+        "raw": 8589934592
+      },
+      "total_growth_gib": 10.435,
+      "retained_budget_gib": {
+        "trades": 8.0,
+        "review": 2.0,
+        "record": 4.0,
+        "raw": 8.0
+      },
+      "budget_increase_bytes": 14197293914,
+      "other_bytes": 2013265920,
+      "staging_bytes": 2147483648,
+      "peak_copy_bytes": 1836244992,
+      "total_increment_with_scratch_bytes": 20194288474,
+      "min_root_increase_bytes": 15532783666,
+      "min_root_increase_gib": 15,
+      "root_addition_at_95_gib": 16,
+      "separate_new_at_95_gib": 25,
+      "separate_root_addition_at_95_gib": 0,
+      "net_margin_95_bytes": {
+        "32": 13343576843,
+        "48": 26228478732,
+        "64": 39113380620,
+        "100": 68104409868,
+        "128": 90652988172,
+        "150": 108369728268,
+        "160": 116422791948,
+        "192": 142192595723,
+        "200": 148635046668
+      },
+      "add_usable_gib_options": {
+        "32": 15061563762,
+        "64": 42549354457,
+        "100": 73473118988,
+        "120": 90652988172,
+        "128": 97524935846,
+        "150": 116422791948,
+        "160": 125012726540,
+        "200": 159372464908
+      },
+      "separate_min_new_gib": 24,
+      "separate_min_extra_root_gib": 0,
+      "single_file_peak_mib_s": 292.63,
+      "single_file_incompatible": []
+    },
+    {
+      "days": 30,
+      "continuous": false,
+      "pressure_pct": 150,
+      "growth_bytes": {
+        "trades": 8493465600,
+        "review": 1887436800,
+        "record": 3774873600,
+        "raw": 1767117258
+      },
+      "projected_bytes": {
+        "trades": 10195492864,
+        "review": 2231934976,
+        "record": 4330557040,
+        "raw": 8589934592
+      },
+      "total_growth_gib": 14.829,
+      "retained_budget_gib": {
+        "trades": 11.0,
+        "review": 3.0,
+        "record": 5.0,
+        "raw": 8.0
+      },
+      "budget_increase_bytes": 19566003034,
+      "other_bytes": 2013265920,
+      "staging_bytes": 2147483648,
+      "peak_copy_bytes": 1836244992,
+      "total_increment_with_scratch_bytes": 25562997594,
+      "min_root_increase_bytes": 22243670066,
+      "min_root_increase_gib": 21,
+      "root_addition_at_95_gib": 23,
+      "separate_new_at_95_gib": 30,
+      "separate_root_addition_at_95_gib": 0,
+      "net_margin_95_bytes": {
+        "32": 7974867723,
+        "48": 20859769612,
+        "64": 33744671500,
+        "100": 62735700748,
+        "128": 85284279052,
+        "150": 103001019148,
+        "160": 111054082828,
+        "192": 136823886603,
+        "200": 143266337548
+      },
+      "add_usable_gib_options": {
+        "32": 9692854642,
+        "64": 37180645337,
+        "100": 68104409868,
+        "120": 85284279052,
+        "128": 92156226726,
+        "150": 111054082828,
+        "160": 119644017420,
+        "200": 154003755788
+      },
+      "separate_min_new_gib": 29,
+      "separate_min_extra_root_gib": 0,
+      "single_file_peak_mib_s": 405.13,
+      "single_file_incompatible": [
+        "trades"
+      ]
+    },
+    {
+      "days": 30,
+      "continuous": true,
+      "pressure_pct": 100,
+      "growth_bytes": {
+        "trades": 5662310400,
+        "review": 1258291200,
+        "record": 2516582400,
+        "raw": 20132659200
+      },
+      "projected_bytes": {
+        "trades": 7364337664,
+        "review": 1602789376,
+        "record": 3072265840,
+        "raw": 26955476534
+      },
+      "total_growth_gib": 27.539,
+      "retained_budget_gib": {
+        "trades": 8.0,
+        "review": 2.0,
+        "record": 4.0,
+        "raw": 27.0
+      },
+      "budget_increase_bytes": 34598388570,
+      "other_bytes": 2013265920,
+      "staging_bytes": 2147483648,
+      "peak_copy_bytes": 1836244992,
+      "total_increment_with_scratch_bytes": 40595383130,
+      "min_root_increase_bytes": 41034151986,
+      "min_root_increase_gib": 39,
+      "root_addition_at_95_gib": 41,
+      "separate_new_at_95_gib": 48,
+      "separate_root_addition_at_95_gib": 0,
+      "net_margin_95_bytes": {
+        "32": -7057517813,
+        "48": 5827384076,
+        "64": 18712285964,
+        "100": 47703315212,
+        "128": 70251893516,
+        "150": 87968633612,
+        "160": 96021697292,
+        "192": 121791501067,
+        "200": 128233952012
+      },
+      "add_usable_gib_options": {
+        "32": -5339530894,
+        "64": 22148259801,
+        "100": 53072024332,
+        "120": 70251893516,
+        "128": 77123841190,
+        "150": 96021697292,
+        "160": 104611631884,
+        "200": 138971370252
+      },
+      "separate_min_new_gib": 45,
+      "separate_min_extra_root_gib": 0,
+      "single_file_peak_mib_s": 292.63,
+      "single_file_incompatible": []
+    },
+    {
+      "days": 30,
+      "continuous": true,
+      "pressure_pct": 150,
+      "growth_bytes": {
+        "trades": 8493465600,
+        "review": 1887436800,
+        "record": 3774873600,
+        "raw": 30198988800
+      },
+      "projected_bytes": {
+        "trades": 10195492864,
+        "review": 2231934976,
+        "record": 4330557040,
+        "raw": 37021806134
+      },
+      "total_growth_gib": 41.309,
+      "retained_budget_gib": {
+        "trades": 11.0,
+        "review": 3.0,
+        "record": 5.0,
+        "raw": 38.0
+      },
+      "budget_increase_bytes": 51778257754,
+      "other_bytes": 2013265920,
+      "staging_bytes": 2147483648,
+      "peak_copy_bytes": 1836244992,
+      "total_increment_with_scratch_bytes": 57775252314,
+      "min_root_increase_bytes": 62508988466,
+      "min_root_increase_gib": 59,
+      "root_addition_at_95_gib": 63,
+      "separate_new_at_95_gib": 69,
+      "separate_root_addition_at_95_gib": 0,
+      "net_margin_95_bytes": {
+        "32": -24237386997,
+        "48": -11352485108,
+        "64": 1532416780,
+        "100": 30523446028,
+        "128": 53072024332,
+        "150": 70788764428,
+        "160": 78841828108,
+        "192": 104611631883,
+        "200": 111054082828
+      },
+      "add_usable_gib_options": {
+        "32": -22519400078,
+        "64": 4968390617,
+        "100": 35892155148,
+        "120": 53072024332,
+        "128": 59943972006,
+        "150": 78841828108,
+        "160": 87431762700,
+        "200": 121791501068
+      },
+      "separate_min_new_gib": 65,
+      "separate_min_extra_root_gib": 0,
+      "single_file_peak_mib_s": 405.13,
+      "single_file_incompatible": [
+        "trades"
+      ]
+    },
+    {
+      "days": 90,
+      "continuous": false,
+      "pressure_pct": 100,
+      "growth_bytes": {
+        "trades": 16986931200,
+        "review": 3774873600,
+        "record": 7549747200,
+        "raw": 1767117258
+      },
+      "projected_bytes": {
+        "trades": 18688958464,
+        "review": 4119371776,
+        "record": 8105430640,
+        "raw": 8589934592
+      },
+      "total_growth_gib": 28.013,
+      "retained_budget_gib": {
+        "trades": 20.0,
+        "review": 5.0,
+        "record": 9.0,
+        "raw": 8.0
+      },
+      "budget_increase_bytes": 35672130394,
+      "other_bytes": 6039797760,
+      "staging_bytes": 2147483648,
+      "peak_copy_bytes": 1836244992,
+      "total_increment_with_scratch_bytes": 45695656794,
+      "min_root_increase_bytes": 47409494066,
+      "min_root_increase_gib": 45,
+      "root_addition_at_95_gib": 48,
+      "separate_new_at_95_gib": 49,
+      "separate_root_addition_at_95_gib": 1,
+      "net_margin_95_bytes": {
+        "32": -12157791477,
+        "48": 727110412,
+        "64": 13612012300,
+        "100": 42603041548,
+        "128": 65151619852,
+        "150": 82868359948,
+        "160": 90921423628,
+        "192": 116691227403,
+        "200": 123133678348
+      },
+      "add_usable_gib_options": {
+        "32": -10439804558,
+        "64": 17047986137,
+        "100": 47971750668,
+        "120": 65151619852,
+        "128": 72023567526,
+        "150": 90921423628,
+        "160": 99511358220,
+        "200": 133871096588
+      },
+      "separate_min_new_gib": 46,
+      "separate_min_extra_root_gib": 1,
+      "single_file_peak_mib_s": 742.63,
+      "single_file_incompatible": [
+        "trades"
+      ]
+    },
+    {
+      "days": 90,
+      "continuous": false,
+      "pressure_pct": 150,
+      "growth_bytes": {
+        "trades": 25480396800,
+        "review": 5662310400,
+        "record": 11324620800,
+        "raw": 1767117258
+      },
+      "projected_bytes": {
+        "trades": 27182424064,
+        "review": 6006808576,
+        "record": 11880304240,
+        "raw": 8589934592
+      },
+      "total_growth_gib": 41.197,
+      "retained_budget_gib": {
+        "trades": 28.0,
+        "review": 7.0,
+        "record": 13.0,
+        "raw": 8.0
+      },
+      "budget_increase_bytes": 50704515930,
+      "other_bytes": 6039797760,
+      "staging_bytes": 2147483648,
+      "peak_copy_bytes": 1836244992,
+      "total_increment_with_scratch_bytes": 60728042330,
+      "min_root_increase_bytes": 66199975986,
+      "min_root_increase_gib": 62,
+      "root_addition_at_95_gib": 66,
+      "separate_new_at_95_gib": 68,
+      "separate_root_addition_at_95_gib": 1,
+      "net_margin_95_bytes": {
+        "32": -27190177013,
+        "48": -14305275124,
+        "64": -1420373236,
+        "100": 27570656012,
+        "128": 50119234316,
+        "150": 67835974412,
+        "160": 75889038092,
+        "192": 101658841867,
+        "200": 108101292812
+      },
+      "add_usable_gib_options": {
+        "32": -25472190094,
+        "64": 2015600601,
+        "100": 32939365132,
+        "120": 50119234316,
+        "128": 56991181990,
+        "150": 75889038092,
+        "160": 84478972684,
+        "200": 118838711052
+      },
+      "separate_min_new_gib": 63,
+      "separate_min_extra_root_gib": 1,
+      "single_file_peak_mib_s": 1080.13,
+      "single_file_incompatible": [
+        "trades",
+        "record"
+      ]
+    },
+    {
+      "days": 90,
+      "continuous": true,
+      "pressure_pct": 100,
+      "growth_bytes": {
+        "trades": 16986931200,
+        "review": 3774873600,
+        "record": 7549747200,
+        "raw": 60397977600
+      },
+      "projected_bytes": {
+        "trades": 18688958464,
+        "review": 4119371776,
+        "record": 8105430640,
+        "raw": 67220794934
+      },
+      "total_growth_gib": 82.617,
+      "retained_budget_gib": {
+        "trades": 20.0,
+        "review": 5.0,
+        "record": 9.0,
+        "raw": 69.0
+      },
+      "budget_increase_bytes": 101170381658,
+      "other_bytes": 6039797760,
+      "staging_bytes": 2147483648,
+      "peak_copy_bytes": 1836244992,
+      "total_increment_with_scratch_bytes": 111193908058,
+      "min_root_increase_bytes": 129282308146,
+      "min_root_increase_gib": 121,
+      "root_addition_at_95_gib": 129,
+      "separate_new_at_95_gib": 130,
+      "separate_root_addition_at_95_gib": 1,
+      "net_margin_95_bytes": {
+        "32": -77656042741,
+        "48": -64771140852,
+        "64": -51886238964,
+        "100": -22895209716,
+        "128": -346631412,
+        "150": 17370108684,
+        "160": 25423172364,
+        "192": 51192976139,
+        "200": 57635427084
+      },
+      "add_usable_gib_options": {
+        "32": -75938055822,
+        "64": -48450265127,
+        "100": -17526500596,
+        "120": -346631412,
+        "128": 6525316262,
+        "150": 25423172364,
+        "160": 34013106956,
+        "200": 68372845324
+      },
+      "separate_min_new_gib": 122,
+      "separate_min_extra_root_gib": 1,
+      "single_file_peak_mib_s": 742.63,
+      "single_file_incompatible": [
+        "trades"
+      ]
+    },
+    {
+      "days": 90,
+      "continuous": true,
+      "pressure_pct": 150,
+      "growth_bytes": {
+        "trades": 25480396800,
+        "review": 5662310400,
+        "record": 11324620800,
+        "raw": 90596966400
+      },
+      "projected_bytes": {
+        "trades": 27182424064,
+        "review": 6006808576,
+        "record": 11880304240,
+        "raw": 97419783734
+      },
+      "total_growth_gib": 123.926,
+      "retained_budget_gib": {
+        "trades": 28.0,
+        "review": 7.0,
+        "record": 13.0,
+        "raw": 100.0
+      },
+      "budget_increase_bytes": 149488763738,
+      "other_bytes": 6039797760,
+      "staging_bytes": 2147483648,
+      "peak_copy_bytes": 1836244992,
+      "total_increment_with_scratch_bytes": 159512290138,
+      "min_root_increase_bytes": 189680285746,
+      "min_root_increase_gib": 177,
+      "root_addition_at_95_gib": 189,
+      "separate_new_at_95_gib": 190,
+      "separate_root_addition_at_95_gib": 1,
+      "net_margin_95_bytes": {
+        "32": -125974424821,
+        "48": -113089522932,
+        "64": -100204621044,
+        "100": -71213591796,
+        "128": -48665013492,
+        "150": -30948273396,
+        "160": -22895209716,
+        "192": 2874594059,
+        "200": 9317045004
+      },
+      "add_usable_gib_options": {
+        "32": -124256437902,
+        "64": -96768647207,
+        "100": -65844882676,
+        "120": -48665013492,
+        "128": -41793065818,
+        "150": -22895209716,
+        "160": -14305275124,
+        "200": 20054463244
+      },
+      "separate_min_new_gib": 178,
+      "separate_min_extra_root_gib": 1,
+      "single_file_peak_mib_s": 1080.13,
+      "single_file_incompatible": [
+        "trades",
+        "record"
+      ]
+    }
+  ],
+  "actions": []
+}

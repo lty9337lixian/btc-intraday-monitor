@@ -1,0 +1,280 @@
+--- /dev/null
++++ b/monitor/clock_buffer.py
+@@ -0,0 +1,118 @@
++"""Candidate-only handling for short clock interruptions. No second input or actor."""
++import asyncio
++from time import monotonic
++from monitor.tape import Paused
++
++HOLD_SECONDS=15.0
++
++
++def fresh_count(lane,key,count):
++    # Old-ID screening reports a count. A retry screens the same WS batch again.
++    ledger=getattr(lane,"ws_counts",None)
++    if ledger is None:
++        return count
++    prior=ledger.get(key,0)
++    ledger[key]=max(prior,count)
++    return max(0,count-prior)
++
++
++def rejected_ids(lane,reason,identifiers):
++    keys=set(identifiers)
++    record=getattr(lane,"ws_counts",None)
++    if record is not None:
++        seen=record.setdefault(reason,set())
++        keys-=seen
++        seen.update(keys)
++    if keys:
++        lane.rejected+=len(keys)
++        lane.db.issue(lane.name,f"{reason}:{min(keys)}:{len(keys)}")
++
++
++def timed(lane,rows,received,now):
++    """The decoder has already checked duplicates and retained explicit vetoes."""
++    valid=[r for r in rows if r.get("_received",received)<=now]
++    if not valid:
++        raise Paused("future_ws_receipt")
++    rejected_ids(lane,"future_ws_receipt",[r["id"] for r in rows if r.get("_received",received)>now])
++    return valid,max(r.get("_received",received) for r in valid)
++
++
++def _settled(writer,market,previous):
++    """This lane alone advances this market. Count durable rows even after interrupted publication."""
++    rows=writer.tape.conn.execute(
++        "SELECT first_id,last_id,n,source FROM blocks WHERE market=? AND last_id>? "
++        "AND ready IS NOT NULL ORDER BY last_id",(market,previous))
++    added=gap=repaired=partial=0
++    for left,right,n,source in rows:
++        added+=n
++        gap+=right-(previous or left-1)-n
++        previous=right
++        if source in ("rest_bridge","spot_history"):
++            repaired+=n
++        elif source=="rest_partial":
++            partial+=n
++    return added,gap,repaired,partial
++
++
++async def retained(lane,rows,received,excluded,queue,*,timer=monotonic,sleep=asyncio.sleep):
++    """Retry the same WS batch. Never change the real reception or publication time.
++    Only volatile frames still present in the finite queue can be preserved.
++    """
++    start=timer()
++    suspended=False
++    full=False
++    lane.ws_counts={}
++    lane.ws_seen=set()
++    lane.ws_mark=None
++    try:
++        while True:
++            if suspended and timer()-start>=HOLD_SECONDS:
++                lane.db.issue(lane.name,f"clock_hold_expired:{len(rows)}:{queue.qsize()}")
++                raise Paused("clock")
++            try:
++                if suspended:
++                    # Recheck all preconditions before retry, including free space and exclusions.
++                    await lane.worker(lane.writer.prepare,lane.market)
++                    if timer()-start>=HOLD_SECONDS:
++                        continue
++                result=await lane.process(rows,received,"ws",excluded)
++            except Paused as error:
++                if str(error)=="future_ws_receipt":
++                    lane.rejected+=len(rows)
++                    lane.db.issue(lane.name,f"future_ws_receipt:{len(rows)}")
++                    lane.db.put_status(lane.name,{"state":"future_ws_receipt","discarded":len(rows)})
++                    if lane.live is not None:
++                        lane.live.published("future_ws_receipt")
++                    return None
++                if str(error)!="clock":
++                    raise
++                if not suspended:
++                    suspended=True
++                    lane.db.issue(lane.name,f"clock_hold:{len(rows)}")
++                    lane.db.put_status(lane.name,{"state":"clock","held":len(rows)})
++                    if lane.live is not None:
++                        lane.live.published("clock")
++                if queue.full() and not full:
++                    lane.db.issue(lane.name,"clock_queue_full")
++                    full=True
++                await sleep(.2)
++                continue
++            if suspended:
++                lane.db.issue(lane.name,f"clock_retry_finished:{len(rows)}:{queue.qsize()}")
++                if result is not None:
++                    if lane.ws_mark is not None:
++                        previous,prior_repaired,prior_partial=lane.ws_mark
++                        added,gap,repaired,partial=await lane.worker(_settled,lane.writer,lane.market,previous)
++                        lane.repaired=prior_repaired+repaired
++                        lane.partial=prior_partial+partial
++                        result.update(added=added,gap=gap,scope="clock_batch")
++                        if gap:
++                            lane.db.issue(lane.name,f"clock_retry_id_gap:{gap}")
++                    result["clock_wait_ms"]=int((timer()-start)*1000)
++            return result
++    except asyncio.CancelledError:
++        if suspended:
++            lane.db.issue(lane.name,f"clock_hold_cancelled:{len(rows)}:{queue.qsize()}")
++        raise
++    finally:
++        lane.ws_mark=lane.ws_seen=lane.ws_counts=None
+--- a/monitor/raw_trades.py
++++ b/monitor/raw_trades.py
+@@ -7,6 +7,7 @@
+ from aiohttp import ClientError, WSMsgType
+ 
+ from .feed import Public, SYMBOL, now_ms
++from .clock_buffer import retained, timed, fresh_count, rejected_ids
+ from .tape import MARKETS, Paused, integer, normalize, same_trade, poll_delay
+ 
+ QUEUE_LIMIT = 20000
+@@ -86,7 +87,7 @@
+     return row
+ 
+ 
+-def decode_batch(market, frames, details=False):
++def decode_batch(market, frames, details=False, receipts=False):
+     """Parse off the event loop. One bad frame cannot throw away its neighbours."""
+     unique = {}
+     excluded = {}
+@@ -105,6 +106,8 @@
+                     unique[key] = None  # Conflicting duplicates require independent evidence.
+                     errors += 1
+             else:
++                if receipts:
++                    row["_received"]=received
+                 unique[key] = row
+         except BAD_DATA:
+             errors += 1
+@@ -239,15 +242,17 @@
+                 events.setdefault(row["id"], (row["X"], row["time"], received))
+         if events:
+             late = await self.worker(self.writer.exclude_perp, events)
+-            self.excluded += len(events)
++            ledger=getattr(self,"ws_seen",None)
++            self.excluded += len(events) if ledger is None else len(events.keys()-ledger)
++            if ledger is not None:
++                ledger.update(events)
+             self.batch_excluded.update(events)
+             if late:
+                 self.rejected += len(late)
+                 self.db.issue(self.name, f"late_exclusion:{late[0]}:{len(late)}")
+         blocked = await self.worker(self.writer.excluded_perp, rows) if rows else set()
+         if blocked:
+-            self.rejected += len(blocked)
+-            self.db.issue(self.name, f"excluded_conflict:{min(blocked)}:{len(blocked)}")
++            rejected_ids(self,"excluded_conflict",blocked)
+             rows = [row for row in rows if row["id"] not in blocked]
+         return rows, blocked | events.keys()
+ 
+@@ -257,8 +262,7 @@
+         if self.market == "perp" and self.batch_excluded:
+             conflicts = self.batch_excluded.intersection(r["id"] for r in rows)
+             if conflicts:
+-                self.rejected += len(conflicts)
+-                self.db.issue(self.name, f"excluded_conflict:{min(conflicts)}:{len(conflicts)}")
++                rejected_ids(self,"excluded_conflict",conflicts)
+                 rows = [r for r in rows if r["id"] not in conflicts]
+         result = await self.worker(self.writer.write, self.market, rows, received, self.first, origin)
+         self.first = False
+@@ -268,6 +272,8 @@
+ 
+     async def repair(self, left, right, upper=None):
+         # Do not let a burst of gaps, endpoint errors or an IP cooldown starve the push queue.
++        if self.market=="perp" and right["id"]-left+1>1000:
++            self.db.issue(self.name, "gap_over_recent_page:"+str(right["id"]-left-1))
+         now = time.monotonic()
+         historical = self.market=="spot" and right["id"]-left+1 <= HISTORY_LIMIT
+         if (self.history if historical else self.recent) is None:
+@@ -317,8 +323,18 @@
+         rows, excluded = await self.permit(rows, received, excluded)
+         if not rows:
+             return None
++        if origin=="ws" and received>now_ms():
++            # Check the full veto set first. Filter only after the writer trusts its clock.
++            await self.worker(self.writer.prepare,self.market)
++            rows,received=timed(self,rows,received,now_ms())
+         prev,rows,conflicts = await self.worker(
+             self.writer.screen,self.market,rows,received,origin)
++        if origin=="ws":
++            if received>now_ms():
++                raise Paused("future_ws_receipt")
++            if getattr(self,"ws_seen",None) is not None and self.ws_mark is None:
++                self.ws_mark=(prev,self.repaired,self.partial)
++        conflicts=fresh_count(self,"trade_conflict",conflicts)
+         if conflicts:
+             self.rejected += conflicts
+             self.db.issue(self.name, "trade_conflict:"+str(conflicts))
+@@ -355,16 +371,16 @@
+             if frames:
+                 if self.live is not None:
+                     self.live.processing_batch(True)
+-                rows, excluded, errors = await self.worker(decode_batch, self.market, frames, True)
++                rows, excluded, errors = await self.worker(decode_batch, self.market, frames, True, True)
+                 if errors:
+                     self.db.issue(self.name, "invalid_ws_frames:"+str(errors))
+                 self.rejected += errors
+                 if rows or excluded:
+-                    result = await self.process(rows, max(r[1] for r in frames), "ws", excluded)
++                    result = await retained(self, rows, max(r[1] for r in frames), excluded, queue)
+                     if result and result["added"]:
+                         last_advance = time.monotonic()
+                 idle = 2.5
+-            if not frames or time.monotonic()-max(last_advance,last_rest) >= 3:
++            if queue.empty() and (not frames or time.monotonic()-max(last_advance,last_rest) >= 3):
+                 last_rest = time.monotonic()
+                 # If the stream resumes during the request, always drain the earlier WS rows first.
+                 try:
+@@ -387,7 +403,17 @@
+                     continue
+                 if not queue.empty():
+                     continue
+-                result = await self.process(page, received, None)
++                try:
++                    result = await self.process(page, received, None)
++                except Paused as exc:
++                    if str(exc) != "clock":
++                        raise
++                    # A stale REST tail cannot overtake pushes received while waiting.
++                    self.db.put_status(self.name, {"state":"clock","probe_origin":"poll"})
++                    if self.live is not None:
++                        self.live.published("clock")
++                    await asyncio.sleep(.2)
++                    continue
+                 if result is None:
+                     continue
+                 if result["added"]:
+--- a/monitor/review_store.py
++++ b/monitor/review_store.py
+@@ -140,7 +140,7 @@
+         if expected is None or "dropped" not in fence or channel in fence["dropped"]:
+             return None, "handoff"
+         rows = self.c.execute(
+-            "SELECT seq,received,ready,parent,payload FROM evidence WHERE end=? AND channel=? "
++            "SELECT seq,received,ready,parent,payload FROM evidence INDEXED BY evidence_time WHERE end=? AND channel=? "
+             "AND run=? AND received<=? ORDER BY seq", (end,channel,run,cutoff)).fetchall()
+         # Check the producer's independent list, including the last revision. A missing
+         # or unpublished message must never promote an older revision to 'latest'.
+--- a/monitor/tape.py
++++ b/monitor/tape.py
+@@ -508,6 +508,8 @@
+ 
+     def write(self, market, page, received, first, origin=None):
+         self.check()
++        if origin=="ws" and received>now_ms():
++            raise Paused("future_ws_receipt")
+         last = self.tape.tail(market)
+         source = origin or ("startup" if not last else
+                   "recovery" if first or received-last[2]>12000 else "poll")
+--- a/tests/test_raw_trades.py
++++ b/tests/test_raw_trades.py
+@@ -133,7 +133,7 @@
+         # Fixtures use T for exchange and receive times. Keep publication, repair
+         # and query timestamps on that same clock, regardless of the test date.
+         self.now = T+10_000
+-        for name in ("storage", "raw_trades", "tape"):
++        for name in ("storage", "raw_trades", "tape", "peak_check"):
+             self.enterContext(patch(f"monitor.{name}.now_ms", return_value=self.now))
+         self.db.put_status("clock",{"state":"ok"})
+         self.enterContext(patch("monitor.tape.can_store",return_value=True))

@@ -1,0 +1,40 @@
+{
+  "bootstrap_seed": 20261213,
+  "boundary_source": "pilot_pair_summary_20261213.json (previous receipt only)",
+  "counts": {
+    "cooldown": 5786,
+    "events": 526,
+    "exceed": 1146,
+    "opp": 103,
+    "pairs": 103,
+    "points": 26208,
+    "quiet": 19896,
+    "same": 423
+  },
+  "estimate": {
+    "active_days": 57,
+    "ci_bp": [
+      -6.35974297684108,
+      9.148229780751448
+    ],
+    "confidence": 0.95,
+    "days": 91,
+    "mean_bp": 1.1369830428064258,
+    "n": 103
+  },
+  "freeze_sha256": "4f6b5ad92a45db74d94b0a73c701756fea0caf03b02ecb05e36407be78411164",
+  "matched_events": 526,
+  "original_cache_only": {
+    "active_days": 57,
+    "ci_bp": [
+      -6.482083650759009,
+      9.062401664007252
+    ],
+    "confidence": 0.95,
+    "days": 91,
+    "mean_bp": 0.9826746810451179,
+    "n": 102
+  },
+  "replicates": 5000,
+  "version": "btc-history-6a-v1"
+}

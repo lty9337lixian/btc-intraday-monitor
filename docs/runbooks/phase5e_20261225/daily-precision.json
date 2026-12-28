@@ -1,0 +1,41 @@
+{
+  "perpetual_utc": {
+    "2026-12-14": {
+      "rows": 5594366,
+      "exponent_quotes": 1,
+      "sha256": "38bf2d3b0fb504abb8a48d12cd4737189c5ebbb492693c9c28b49a8bef3d7c09"
+    },
+    "2026-12-15": {
+      "rows": 8217661,
+      "exponent_quotes": 10,
+      "sha256": "10ab6cf5fb9c1e3b4f0bc32272115ffa4a4efa1cd5fa91f0f1792af9cd665642"
+    },
+    "2026-12-16": {
+      "rows": 8114335,
+      "exponent_quotes": 5,
+      "sha256": "38bc00ffa3beed31055050d1d49770986ddb42cc2835ae77eef2a701b6cb2f21"
+    },
+    "2026-12-17": {
+      "rows": 6806019,
+      "exponent_quotes": 9,
+      "sha256": "5de662c838bf77b9f9d63f8f83a2f3055ae81ee92748b23c09b8d37714cdd578"
+    },
+    "2026-12-18": {
+      "rows": 6713587,
+      "exponent_quotes": 8,
+      "sha256": "c35629321a204248a38ccdd69a63b3fa92bcb44e7ec5ca0b6ee949af7f5c645f"
+    },
+    "2026-12-19": {
+      "rows": 4332785,
+      "exponent_quotes": 0,
+      "sha256": "41fc6f6221b4eed1a1c4b5c975908f0e4e73e391cd4b6615836a7d8efb328b43"
+    },
+    "2026-12-20": {
+      "rows": 4220905,
+      "exponent_quotes": 1,
+      "sha256": "81d5735908e009291d906b8286d7b4702f6d1ace19bce167bfaac38936dfadc7"
+    }
+  },
+  "total_rows": 43999658,
+  "exponents_verified": 34
+}

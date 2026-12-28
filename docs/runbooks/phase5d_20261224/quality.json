@@ -1,0 +1,339 @@
+{
+  "version": "btc-5d5-evidence-v2",
+  "market": "perp",
+  "symbol": "BTCUSDT",
+  "audited": 1798104156967,
+  "original_manifest": "1c6541c6b8db29a0cc4fde85bfaa5805a4d4e3d505648c84ba47f8154b9eacdb",
+  "history_cache": "dcb16765310860abec3632f1e1d0e719863f571ef8079fade913845564ba5262",
+  "extra_cache": "9f21da4a78b66b5df70118fa7d11a52e43adcc767f3ae2cd758d744a8a4165af",
+  "days": [
+    {
+      "day": "14",
+      "rows": 5594366,
+      "sha256": "38bf2d3b0fb504abb8a48d12cd4737189c5ebbb492693c9c28b49a8bef3d7c09"
+    },
+    {
+      "day": "15",
+      "rows": 8217661,
+      "sha256": "10ab6cf5fb9c1e3b4f0bc32272115ffa4a4efa1cd5fa91f0f1792af9cd665642"
+    },
+    {
+      "day": "16",
+      "rows": 8114335,
+      "sha256": "38bc00ffa3beed31055050d1d49770986ddb42cc2835ae77eef2a701b6cb2f21"
+    },
+    {
+      "day": "17",
+      "rows": 6806019,
+      "sha256": "5de662c838bf77b9f9d63f8f83a2f3055ae81ee92748b23c09b8d37714cdd578"
+    },
+    {
+      "day": "18",
+      "rows": 6713587,
+      "sha256": "c35629321a204248a38ccdd69a63b3fa92bcb44e7ec5ca0b6ee949af7f5c645f"
+    },
+    {
+      "day": "19",
+      "rows": 4332785,
+      "sha256": "41fc6f6221b4eed1a1c4b5c975908f0e4e73e391cd4b6615836a7d8efb328b43"
+    },
+    {
+      "day": "20",
+      "rows": 4220905,
+      "sha256": "81d5735908e009291d906b8286d7b4702f6d1ace19bce167bfaac38936dfadc7"
+    }
+  ],
+  "archive_trades": 43999658,
+  "start": 1797227520000,
+  "stop": 1797752700000,
+  "minutes": 8753,
+  "stats": {
+    "first_known_minutes": 8751,
+    "first_displayed_trades": 39567662,
+    "first_peak_minutes": 627,
+    "first_peak_with_skips": 361,
+    "first_tape_minutes": 8751,
+    "first_tape_trades": 39569750,
+    "trades": 39575314,
+    "with_skips": 2531,
+    "daily_peak_minutes": 628,
+    "daily_peak_with_skips": 361,
+    "exact_trades": 99210
+  },
+  "changed_peak_group": [
+    {
+      "start": 1797376920000,
+      "displayed": 9838,
+      "daily": 10050
+    }
+  ],
+  "first": {
+    "matched": 6157,
+    "different": 96,
+    "jump_equal": 2498,
+    "unavailable": 2
+  },
+  "retrospective": {
+    "aggregate_only": 8751,
+    "raw_match": 1,
+    "shared_absent_ids": 1
+  },
+  "sources": {
+    "ws": 8749,
+    "poll+rest_bridge+ws": 1,
+    "rest_bridge+ws": 2,
+    "poll+ws": 1
+  },
+  "first_vs_retrospective": {
+    "matched": {
+      "aggregate_only": 6156,
+      "raw_match": 1
+    },
+    "different": {
+      "aggregate_only": 96
+    },
+    "jump_equal": {
+      "aggregate_only": 2497,
+      "shared_absent_ids": 1
+    },
+    "unavailable": {
+      "aggregate_only": 2
+    }
+  },
+  "boundaries": {
+    "sum_with_boundaries": 4045,
+    "duplicated": 9,
+    "unseen_ids": 4036
+  },
+  "official_gap_ranges": 3903,
+  "selected": {
+    "1797261420000": {
+      "version": "btc-5d5-evidence-v2",
+      "market": "perp",
+      "symbol": "BTCUSDT",
+      "end": 1797261480000,
+      "visible": 1797261495008,
+      "original": {
+        "card": "d52abdc6f34ed6035a230b22810726445f282a706587f065abdc32f17ebfba0f",
+        "state": "matched",
+        "grade": "verified",
+        "reason": "matched",
+        "count": 30536,
+        "tape_count": 30536,
+        "skipped": 0,
+        "digest": "993fca6fb166e2f0a1bcfd1b6af74a383cd6865d9e5f2231c7526704a6218861",
+        "sources": [
+          "ws"
+        ],
+        "max_ready": 1797261480308
+      },
+      "retrospective": {
+        "checked": 1798104156967,
+        "classification": "raw_match",
+        "count": 30536,
+        "skipped": 0,
+        "digest": "993fca6fb166e2f0a1bcfd1b6af74a383cd6865d9e5f2231c7526704a6218861",
+        "sources": [
+          "ws"
+        ],
+        "identity": "56ab9193aeab6bbc7e428b86e2618039a84cf2657b553dd6177265f7125286cf"
+      }
+    },
+    "1797287580000": {
+      "version": "btc-5d5-evidence-v2",
+      "market": "perp",
+      "symbol": "BTCUSDT",
+      "end": 1797287640000,
+      "visible": 1797287655012,
+      "original": {
+        "card": "33e3b7771344b059c0df6c7cab0aa9d2081ee6c4497f8d4ff51d42d45729aa43",
+        "state": "jump_equal",
+        "grade": "aggregate",
+        "reason": "jump_equal",
+        "count": 68674,
+        "tape_count": 68674,
+        "skipped": 11,
+        "digest": "fdf5938de1ac47add4877ae2a8faaf41dbb3e68fc5547f21ac549c55793a5ca7",
+        "sources": [
+          "ws"
+        ],
+        "max_ready": 1797287640345
+      },
+      "retrospective": {
+        "checked": 1798104156967,
+        "classification": "shared_absent_ids",
+        "count": 68674,
+        "skipped": 11,
+        "digest": "fdf5938de1ac47add4877ae2a8faaf41dbb3e68fc5547f21ac549c55793a5ca7",
+        "sources": [
+          "ws"
+        ],
+        "identity": "4616667cbc94140063743beaf8dcc49218fae11d5fc622ed9375712775f34182"
+      }
+    },
+    "1797376920000": {
+      "version": "btc-5d5-evidence-v2",
+      "market": "perp",
+      "symbol": "BTCUSDT",
+      "end": 1797376980000,
+      "visible": 1797376995020,
+      "original": {
+        "card": "6a75cb7e3b23843e2f4734acfefd504c9feced76e92c81429d407a2eccccd77b",
+        "state": "different",
+        "grade": "aggregate",
+        "reason": "different",
+        "count": 9838,
+        "tape_count": 10050,
+        "skipped": 0,
+        "digest": "74dd9d892d05e0290b203480e1d618f5cf8486bdfb334881d6fbf47a1eb7918b",
+        "sources": [
+          "ws"
+        ],
+        "max_ready": 1797376980240
+      },
+      "retrospective": {
+        "checked": 1798104156967,
+        "classification": "aggregate_only",
+        "count": 10050,
+        "skipped": 0,
+        "digest": "74dd9d892d05e0290b203480e1d618f5cf8486bdfb334881d6fbf47a1eb7918b",
+        "sources": [
+          "ws"
+        ],
+        "identity": null
+      }
+    },
+    "1797643740000": {
+      "version": "btc-5d5-evidence-v2",
+      "market": "perp",
+      "symbol": "BTCUSDT",
+      "end": 1797643800000,
+      "visible": 1797643815027,
+      "original": {
+        "card": "958c85e76aa2c4e23d96c0bf78480f84717e2c04c8614c191ddcacf31a689324",
+        "state": "jump_equal",
+        "grade": "aggregate",
+        "reason": "jump_equal",
+        "count": 79615,
+        "tape_count": 79615,
+        "skipped": 242,
+        "digest": "a836c428ea52a5e98ce9708e80050177590c7d55bbe0b99a5f9096d2d2023d19",
+        "sources": [
+          "ws"
+        ],
+        "max_ready": 1797643800173
+      },
+      "retrospective": {
+        "checked": 1798104156967,
+        "classification": "aggregate_only",
+        "count": 79615,
+        "skipped": 242,
+        "digest": "a836c428ea52a5e98ce9708e80050177590c7d55bbe0b99a5f9096d2d2023d19",
+        "sources": [
+          "ws"
+        ],
+        "identity": null
+      }
+    }
+  },
+  "exact_proof": {
+    "day": "38bf2d3b0fb504abb8a48d12cd4737189c5ebbb492693c9c28b49a8bef3d7c09",
+    "source": "2052d6d053495b32bc897fd12c20cad30170e69e49ed78eaa46a2dda279d5c67",
+    "minutes": [
+      {
+        "start": 1797261420000,
+        "trades": 30536,
+        "anchors": [
+          8517583945,
+          8517614482
+        ],
+        "skipped": 0,
+        "shared_absent_ranges": [],
+        "fields_match": true,
+        "identity_sha256": "56ab9193aeab6bbc7e428b86e2618039a84cf2657b553dd6177265f7125286cf",
+        "original_state": "matched"
+      },
+      {
+        "start": 1797287580000,
+        "trades": 68674,
+        "anchors": [
+          8519144493,
+          8519213179
+        ],
+        "skipped": 11,
+        "shared_absent_ranges": [
+          [
+            8519164459,
+            8519164459
+          ],
+          [
+            8519164472,
+            8519164472
+          ],
+          [
+            8519164477,
+            8519164477
+          ],
+          [
+            8519164511,
+            8519164512
+          ],
+          [
+            8519164625,
+            8519164625
+          ],
+          [
+            8519164696,
+            8519164696
+          ],
+          [
+            8519164743,
+            8519164743
+          ],
+          [
+            8519169416,
+            8519169416
+          ],
+          [
+            8519194057,
+            8519194057
+          ],
+          [
+            8519204249,
+            8519204249
+          ]
+        ],
+        "fields_match": true,
+        "identity_sha256": "4616667cbc94140063743beaf8dcc49218fae11d5fc622ed9375712775f34182",
+        "original_state": "jump_equal"
+      }
+    ]
+  },
+  "separate_incident": {
+    "version": "btc-5d5-evidence-v2",
+    "market": "perp",
+    "symbol": "BTCUSDT",
+    "end": 1798038060000,
+    "original": null,
+    "checked": 1798104156967,
+    "classification": "confirmed_shortfall",
+    "source": "59b836b29f873a54aaa1d372310139c869ef6ab2157c52363fc9cbe7a6bd2a9a",
+    "verified_by": "public_kline_and_aggregate_ranges",
+    "first": 8574732324,
+    "last": 8574734470,
+    "missing": 2147,
+    "from_ms": 1798038013230,
+    "to_ms": 1798038019891,
+    "span_ms": 6661,
+    "intervals": 790,
+    "quote": "4874496.17580",
+    "buy_quote": "3858878.73180",
+    "qty": "104.551",
+    "buy_qty": "82.767",
+    "summaries": 4,
+    "recovered_individuals": 0,
+    "original_changed": false
+  },
+  "ledger_sha256": "e1ede0858eeb1f76e8d9eca82865b760bf3ff512c519364a1d17795f89d33f7d",
+  "original_changes": 0
+}

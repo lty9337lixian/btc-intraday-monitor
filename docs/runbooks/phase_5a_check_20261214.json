@@ -1,0 +1,245 @@
+{
+  "version": "btc-review-1m-v1",
+  "status": "local_only",
+  "as_of": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "server_changed": false,
+  "tests": {
+    "total": 201,
+    "new": 37,
+    "previous": 164,
+    "heatmap_grids": 80,
+    "heatmap_cells": 554112
+  },
+  "independent": {
+    "initial_findings": 5,
+    "closed": 5,
+    "retested": 83,
+    "blocking_remaining": 0,
+    "extra_concurrent_marker_ms": 35
+  },
+  "source_manifest_sha256": "ea0d840d8295be0370e49ce20f7039b5bb78c8346cc0e90117ecf789f37d051c",
+  "final_local_trial": {
+    "name": "field03",
+    "replay": {
+      "version": "btc-review-1m-v1",
+      "records": 3,
+      "mismatches": [],
+      "sha256": "ce1093d5af88d364bbe6951f87dcbf5a332d3eeda70866f0f11ad91192252494"
+    },
+    "integrity": {
+      "record": "ok",
+      "trades": "ok",
+      "review": "ok"
+    },
+    "cards": [
+      {
+        "start": "2026-12-14T13:31:00.000+08:00",
+        "result": "unknown",
+        "visible_ms": 15004,
+        "book_markers": 43,
+        "spot": {
+          "grade": "unknown",
+          "reason": "startup",
+          "n": null,
+          "skipped": null,
+          "net": null,
+          "differences": null
+        },
+        "perp": {
+          "grade": "unknown",
+          "reason": "startup",
+          "n": null,
+          "skipped": null,
+          "net": null,
+          "differences": null
+        }
+      },
+      {
+        "start": "2026-12-14T13:32:00.000+08:00",
+        "result": "warming",
+        "visible_ms": 15003,
+        "book_markers": 60,
+        "spot": {
+          "grade": "verified",
+          "reason": "matched",
+          "n": 2364,
+          "skipped": 0,
+          "net": "-169409.15618380",
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ],
+          "bar_ms": 6956,
+          "check_ms": 6958
+        },
+        "perp": {
+          "grade": "verified",
+          "reason": "matched",
+          "n": 2152,
+          "skipped": 0,
+          "net": "-1885454.54620",
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ],
+          "bar_ms": 6656,
+          "check_ms": 6664
+        }
+      },
+      {
+        "start": "2026-12-14T13:33:00.000+08:00",
+        "result": "warming",
+        "visible_ms": 15004,
+        "book_markers": 60,
+        "spot": {
+          "grade": "verified",
+          "reason": "matched",
+          "n": 2613,
+          "skipped": 0,
+          "net": "-103632.41067000",
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ],
+          "bar_ms": 7557,
+          "check_ms": 7568
+        },
+        "perp": {
+          "grade": "verified",
+          "reason": "matched",
+          "n": 2803,
+          "skipped": 0,
+          "net": "-589440.27940",
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ],
+          "bar_ms": 6985,
+          "check_ms": 6997
+        }
+      }
+    ],
+    "issues": [],
+    "run": [
+      "2026-12-14T13:31:17.503+08:00",
+      "2026-12-14T13:34:19.672+08:00"
+    ],
+    "seconds": [
+      183,
+      181
+    ],
+    "oi_state": "ok",
+    "decisions": [],
+    "n_evidence": 36,
+    "storage_bytes": 73728
+  },
+  "synthetic_day": {
+    "synthetic": true,
+    "input": 1445,
+    "history": 1440,
+    "last_threshold": "50",
+    "results": [
+      "normal",
+      "normal",
+      "sell",
+      "buy",
+      "buy"
+    ],
+    "groups": [
+      1,
+      2
+    ],
+    "elapsed_seconds": 1.645,
+    "replay": {
+      "version": "btc-review-1m-v1",
+      "records": 1440,
+      "mismatches": [],
+      "sha256": "135b19c8809e115f3d2bf65b1f131e764d53259ab8b6925e71ed512d219bcec5"
+    }
+  },
+  "peak_replay": [
+    {
+      "market": "perp",
+      "frames": 50452,
+      "max_queue": 20000,
+      "seconds": 0.889,
+      "rejected": 0,
+      "end": 1797004440000,
+      "state": "jump_equal",
+      "count": 50450,
+      "expected": 50450,
+      "skipped": 3,
+      "received_by": 1797225972864,
+      "differences": [
+        "0",
+        "0.00000",
+        "0.00000",
+        "0.000",
+        "0.000"
+      ]
+    },
+    {
+      "market": "spot",
+      "frames": 17341,
+      "max_queue": 17341,
+      "seconds": 0.734,
+      "rejected": 0,
+      "end": 1797202980000,
+      "state": "matched",
+      "count": 17339,
+      "expected": 17339,
+      "skipped": 0,
+      "received_by": 1797225976986,
+      "differences": [
+        "0",
+        "0E-8",
+        "0E-8",
+        "0E-8",
+        "0E-8"
+      ]
+    }
+  ],
+  "simulated_headroom": [
+    {
+      "concurrent": false,
+      "headroom": 1048576,
+      "synthetic_existing_bytes": 4293718016,
+      "rows_added": 90,
+      "seconds": 0.0125,
+      "checkpoint": [
+        0,
+        0,
+        0
+      ],
+      "tail": 20092,
+      "read_n": 0
+    },
+    {
+      "concurrent": true,
+      "headroom": 1048576,
+      "synthetic_existing_bytes": 4293718016,
+      "rows_added": 90,
+      "seconds": 0.0131,
+      "checkpoint": [
+        0,
+        0,
+        0
+      ],
+      "tail": 20092,
+      "read_n": 20000
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "ts": "2026-12-14T14:09:20.484+08:00",
+  "last": "2026-12-14T14:08:00.000+08:00",
+  "rows": 18,
+  "book_seconds": 1020,
+  "rechecked": 34,
+  "unverified": [
+    [
+      "2026-12-14T13:56:00.000+08:00",
+      "perp",
+      "different"
+    ],
+    [
+      "2026-12-14T14:03:00.000+08:00",
+      "perp",
+      "jump_equal"
+    ],
+    [
+      "2026-12-14T14:04:00.000+08:00",
+      "perp",
+      "jump_equal"
+    ],
+    [
+      "2026-12-14T14:08:00.000+08:00",
+      "perp",
+      "jump_equal"
+    ]
+  ],
+  "markets": {
+    "spot": {
+      "grade_count": {
+        "matched": 17
+      },
+      "n": 40095
+    },
+    "perp": {
+      "grade_count": {
+        "matched": 13,
+        "different": 1,
+        "jump_equal": 3
+      },
+      "n": 62179
+    }
+  },
+  "visible_ms": 15006,
+  "first_end": 1797227520000,
+  "history": 16,
+  "db_logical": 405504,
+  "issues_after_switch": [
+    [
+      "book",
+      "Gap:refresh_coverage",
+      1
+    ],
+    [
+      "ticks_perp",
+      "id_gap:1",
+      3
+    ],
+    [
+      "verified_perp",
+      "candle_mismatch",
+      1
+    ]
+  ],
+  "seconds": [
+    1020,
+    1017
+  ],
+  "decisions": [
+    [
+      1797227400000,
+      "quiet",
+      1797225600000,
+      0
+    ],
+    [
+      1797227700000,
+      "quiet",
+      1797225600000,
+      0
+    ],
+    [
+      1797228000000,
+      "quiet",
+      1797225600000,
+      0
+    ],
+    [
+      1797228300000,
+      "quiet",
+      1797225600000,
+      0
+    ]
+  ],
+  "unit_active_since": 1797227486323,
+  "outbox": 0,
+  "review_used": 917504,
+  "free": 25106698240,
+  "health": {
+    "running": true,
+    "clock": true,
+    "primed": true,
+    "book": true,
+    "oi": true,
+    "mark": true,
+    "spot": true,
+    "perp": true
+  },
+  "ticks": {
+    "spot": {
+      "checked": 60,
+      "invalid": 0,
+      "different": 0,
+      "jump_equal": 0,
+      "expected": 144383,
+      "missing": 0,
+      "extra": 0,
+      "fraction": 1,
+      "peak": 0,
+      "peak_different": 0,
+      "peak_missing": null
+    },
+    "perp": {
+      "checked": 60,
+      "invalid": 0,
+      "different": 0,
+      "jump_equal": 4,
+      "expected": 143808,
+      "missing": 0,
+      "extra": 0,
+      "fraction": 1,
+      "peak": 0,
+      "peak_different": 0,
+      "peak_missing": null
+    }
+  },
+  "pid": 4061279,
+  "automatic_restarts": 0
+}

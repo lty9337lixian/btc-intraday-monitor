@@ -1,0 +1,184 @@
+{
+  "date_zone": "Asia/Shanghai",
+  "source": "5A pinned collector, three bounded observations on 2026-12-25. No SQL content or remote credentials.",
+  "earlier_source": "../phase5e_20261225/followup.json",
+  "first_collector_observation": {
+    "version": "btc-5e-probe-v1",
+    "release": "20261214T054740Z-minute5a",
+    "start_ms": 1798162132438,
+    "free": 16904855552,
+    "sizes": {
+      "record": 506719856,
+      "trades": 1563242496,
+      "review": 310996992
+    },
+    "lanes": {
+      "spot": [
+        1798162131834,
+        1798162131876,
+        1798162132135
+      ],
+      "perp": [
+        1798162132276,
+        1798162132318,
+        1798162132386
+      ]
+    },
+    "run": {
+      "state": "active",
+      "start": 1798152732025,
+      "continuous": true,
+      "at": 1798162127106
+    },
+    "archive": {
+      "state": "ok",
+      "bytes": 6285883042,
+      "cap": 8589934592,
+      "at": 1798162127106
+    },
+    "clock": {
+      "state": "ok",
+      "rtt": 97,
+      "offset": 7,
+      "start": 1798152732025,
+      "at": 1798162109167
+    },
+    "ticks_spot": {
+      "state": "ok",
+      "bytes": 1563250688,
+      "cap": 4294967296,
+      "event": 1798162131834,
+      "published": 1798162132135,
+      "backlog": 0,
+      "at": 1798162132136
+    },
+    "ticks_perp": {
+      "state": "ok",
+      "bytes": 1563250688,
+      "cap": 4294967296,
+      "event": 1798162132276,
+      "published": 1798162132386,
+      "backlog": 0,
+      "at": 1798162132387
+    },
+    "book": {
+      "state": "ok",
+      "at": 1798162130891
+    },
+    "last_decision": [
+      1798161900000,
+      "quiet"
+    ],
+    "latest_second": 1798162132000,
+    "seconds_count": 60,
+    "valid_seconds": 60,
+    "seconds_span": 59000,
+    "last_clock_gaps": [],
+    "latest_card": [
+      1798162080000,
+      1798162095010
+    ],
+    "end_ms": 1798162132440,
+    "elapsed_ms": 2,
+    "pid": 847798,
+    "restarts": 0,
+    "same_process": true,
+    "manifest": "ea0d840d8295be0370e49ce20f7039b5bb78c8346cc0e90117ecf789f37d051c"
+  },
+  "filesystem_survey": {
+    "disk_type": "ext2/ext3",
+    "cpu": 2,
+    "load": [
+      0.0732421875,
+      0.03564453125,
+      0.0498046875
+    ],
+    "free": 16904253440,
+    "total": 41882943488,
+    "mem_kib": {
+      "MemTotal": 1651804,
+      "MemAvailable": 996756
+    },
+    "tools": {
+      "ionice": true,
+      "sqlite3": false,
+      "zstd": true,
+      "rsync": true,
+      "gzip": true
+    },
+    "db": {
+      "record": [
+        502583296,
+        4144752
+      ],
+      "trades": [
+        1562771456,
+        667472
+      ],
+      "review": [
+        310439936,
+        524288
+      ]
+    },
+    "python": "3.12.3",
+    "sqlite": "3.45.1",
+    "sealed": [
+      3363,
+      6285267592,
+      15640659
+    ],
+    "unknown": [
+      1,
+      965766
+    ],
+    "issues": 0,
+    "pid": 847798,
+    "main_live_ok": true,
+    "note": "sealed=[count, recorded bytes, largest size]; unknown=[count, bytes]. File attributes only, no payload rehash."
+  },
+  "after_development_metadata_only": {
+    "version": "5f-stat-v1",
+    "release": "20261214T054740Z-minute5a",
+    "start_ms": 1798163593293,
+    "end_ms": 1798163593331,
+    "pid": 847798,
+    "restarts": 0,
+    "same_during_stat": true,
+    "files_including_open": 3367,
+    "bytes_including_open": 6292890055,
+    "free": 16894697472,
+    "dbs": {
+      "record": {
+        "main": 503238656,
+        "wal": 4144752,
+        "last_wal_ms": 1798163593237
+      },
+      "review": {
+        "main": 310915072,
+        "wal": 524288,
+        "last_wal_ms": 1798163590050
+      },
+      "trades": {
+        "main": 1564332032,
+        "wal": 524288,
+        "last_wal_ms": 1798163593237
+      }
+    }
+  },
+  "same_pid_at_observations": true,
+  "estimated": {
+    "raw_cap_gib": 8,
+    "threshold_gib": 7.5,
+    "initial_three_db_footprint_plus_sealed_gib": 8.07105278223753,
+    "raw_gib": 5.86071056779474,
+    "free_server_gib": 15.734413146972656,
+    "left_before_cap_gib": 2.13928943220526,
+    "estimated_reserved_gib": 12.89282947126776,
+    "estimated_headroom_after_burst_gib": 2.8337711757048965,
+    "sample_rate_gib_per_day": 0.4053746653758601,
+    "stress_mib_per_day": 640,
+    "days_to_standby_stress": 2.6228630915284157,
+    "days_to_cap_stress": 3.4228630915284155,
+    "assumptions": "Rate scenarios only. Raw files include open files in stat, actual continuation remains disabled."
+  }
+}

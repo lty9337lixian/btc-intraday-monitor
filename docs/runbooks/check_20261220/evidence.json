@@ -1,0 +1,1728 @@
+{
+  "checked_at": 1797752880000,
+  "parts": [
+    {
+      "source_sha256": "67fc20d01361f1704518bf0b4acc51ec1b54c874c54579122db98af5a0ec7043",
+      "start": 1797227520000,
+      "stop": 1797486720000,
+      "minutes": 4320,
+      "cards": 4320,
+      "points": 864,
+      "both_on_time": 864,
+      "both_decidable": 864,
+      "physical": {
+        "good": 256792,
+        "total": 259200,
+        "reasons": {
+          "coverage": 1805,
+          "sync": 589,
+          "stale": 1,
+          "clock": 12,
+          "absent": 1
+        },
+        "longest_bad_seconds": 42
+      },
+      "bands": {
+        "all": {
+          "minutes": 4320,
+          "verified": 2966,
+          "book": 3780,
+          "both": 2661,
+          "seconds": 256686,
+          "bins": 50812,
+          "joint_bins": 35069
+        },
+        "peak": {
+          "minutes": 375,
+          "verified": 152,
+          "book": 153,
+          "both": 64,
+          "seconds": 21106,
+          "bins": 3969,
+          "joint_bins": 1615
+        },
+        "other": {
+          "minutes": 3943,
+          "verified": 2814,
+          "book": 3627,
+          "both": 2597,
+          "seconds": 235580,
+          "bins": 46843,
+          "joint_bins": 33454
+        },
+        "unknown": {
+          "minutes": 2,
+          "verified": 0,
+          "book": 0,
+          "both": 0,
+          "seconds": 0,
+          "bins": 0,
+          "joint_bins": 0
+        },
+        "top_abs_net": {
+          "minutes": 216,
+          "verified": 94,
+          "book": 72,
+          "both": 30,
+          "seconds": 12105,
+          "bins": 2259,
+          "joint_bins": 994
+        }
+      },
+      "decision_results": {
+        "quiet": 768,
+        "same": 8,
+        "cooldown": 88
+      },
+      "results": {
+        "warming": 1426,
+        "normal": 2861,
+        "sell": 14,
+        "buy": 17,
+        "unknown": 2
+      },
+      "first_states": {
+        "spot": {
+          "matched": 4318,
+          "clock": 1,
+          "startup": 1
+        },
+        "perp": {
+          "matched": 2966,
+          "different": 50,
+          "jump_equal": 1302,
+          "clock": 1,
+          "startup": 1
+        }
+      },
+      "last_states": {
+        "spot": {
+          "matched": 4320
+        },
+        "perp": {
+          "matched": 2997,
+          "jump_equal": 1323
+        }
+      },
+      "availability": {
+        "all": {
+          "both": 2661,
+          "book_only": 1119,
+          "tape_only": 305,
+          "neither": 235
+        },
+        "peak": {
+          "both": 64,
+          "neither": 134,
+          "book_only": 89,
+          "tape_only": 88
+        }
+      }
+    },
+    {
+      "source_sha256": "64c7be5455f4aa368ef116a3dd9f6476f18537b5668f9e1024b1b2aecea0514c",
+      "start": 1797486720000,
+      "stop": 1797573120000,
+      "minutes": 1440,
+      "cards": 1440,
+      "points": 288,
+      "both_on_time": 288,
+      "both_decidable": 288,
+      "physical": {
+        "good": 85682,
+        "total": 86400,
+        "reasons": {
+          "sync": 236,
+          "coverage": 482
+        },
+        "longest_bad_seconds": 39
+      },
+      "bands": {
+        "all": {
+          "minutes": 1440,
+          "verified": 946,
+          "book": 1292,
+          "both": 858,
+          "seconds": 85682,
+          "bins": 16993,
+          "joint_bins": 11220
+        },
+        "peak": {
+          "minutes": 106,
+          "verified": 41,
+          "book": 38,
+          "both": 14,
+          "seconds": 5801,
+          "bins": 1080,
+          "joint_bins": 432
+        },
+        "other": {
+          "minutes": 1334,
+          "verified": 905,
+          "book": 1254,
+          "both": 844,
+          "seconds": 79881,
+          "bins": 15913,
+          "joint_bins": 10788
+        },
+        "unknown": {},
+        "top_abs_net": {
+          "minutes": 73,
+          "verified": 36,
+          "book": 27,
+          "both": 16,
+          "seconds": 4000,
+          "bins": 750,
+          "joint_bins": 394
+        }
+      },
+      "decision_results": {
+        "quiet": 204,
+        "same": 7,
+        "cooldown": 77
+      },
+      "results": {
+        "normal": 1427,
+        "buy": 9,
+        "sell": 4
+      },
+      "first_states": {
+        "spot": {
+          "matched": 1439,
+          "boundary": 1
+        },
+        "perp": {
+          "matched": 947,
+          "jump_equal": 485,
+          "different": 8
+        }
+      },
+      "last_states": {
+        "spot": {
+          "matched": 1440
+        },
+        "perp": {
+          "matched": 952,
+          "jump_equal": 488
+        }
+      },
+      "availability": {
+        "all": {
+          "both": 858,
+          "book_only": 434,
+          "tape_only": 88,
+          "neither": 60
+        },
+        "peak": {
+          "tape_only": 27,
+          "neither": 41,
+          "book_only": 24,
+          "both": 14
+        }
+      }
+    },
+    {
+      "source_sha256": "ccd681caab701af80672be1aef63f12b6e7b5930f39ba228e8610a0a3f067047",
+      "start": 1797573120000,
+      "stop": 1797659520000,
+      "minutes": 1440,
+      "cards": 1440,
+      "points": 288,
+      "both_on_time": 288,
+      "both_decidable": 288,
+      "physical": {
+        "good": 85716,
+        "total": 86400,
+        "reasons": {
+          "coverage": 484,
+          "sync": 200
+        },
+        "longest_bad_seconds": 18
+      },
+      "bands": {
+        "all": {
+          "minutes": 1440,
+          "verified": 1007,
+          "book": 1279,
+          "both": 923,
+          "seconds": 85716,
+          "bins": 16993,
+          "joint_bins": 11960
+        },
+        "peak": {
+          "minutes": 121,
+          "verified": 52,
+          "book": 42,
+          "both": 19,
+          "seconds": 6777,
+          "bins": 1271,
+          "joint_bins": 563
+        },
+        "other": {
+          "minutes": 1319,
+          "verified": 955,
+          "book": 1237,
+          "both": 904,
+          "seconds": 78939,
+          "bins": 15722,
+          "joint_bins": 11397
+        },
+        "unknown": {},
+        "top_abs_net": {
+          "minutes": 73,
+          "verified": 28,
+          "book": 26,
+          "both": 11,
+          "seconds": 4126,
+          "bins": 776,
+          "joint_bins": 305
+        }
+      },
+      "decision_results": {
+        "quiet": 228,
+        "same": 5,
+        "cooldown": 55
+      },
+      "results": {
+        "normal": 1425,
+        "sell": 3,
+        "buy": 12
+      },
+      "first_states": {
+        "spot": {
+          "matched": 1440
+        },
+        "perp": {
+          "matched": 1007,
+          "jump_equal": 414,
+          "different": 19
+        }
+      },
+      "last_states": {
+        "spot": {
+          "matched": 1440
+        },
+        "perp": {
+          "matched": 1020,
+          "jump_equal": 420
+        }
+      },
+      "availability": {
+        "all": {
+          "both": 923,
+          "tape_only": 84,
+          "neither": 77,
+          "book_only": 356
+        },
+        "peak": {
+          "neither": 46,
+          "tape_only": 33,
+          "both": 19,
+          "book_only": 23
+        }
+      }
+    },
+    {
+      "source_sha256": "07653063af22a0370a5157f2b1206a5986404ce367dfb8da8b914df20e5d5cf6",
+      "start": 1797659520000,
+      "stop": 1797745920000,
+      "minutes": 1440,
+      "cards": 1440,
+      "points": 288,
+      "both_on_time": 288,
+      "both_decidable": 288,
+      "physical": {
+        "good": 86247,
+        "total": 86400,
+        "reasons": {
+          "sync": 57,
+          "coverage": 96
+        },
+        "longest_bad_seconds": 19
+      },
+      "bands": {
+        "all": {
+          "minutes": 1440,
+          "verified": 1148,
+          "book": 1394,
+          "both": 1122,
+          "seconds": 86247,
+          "bins": 17209,
+          "joint_bins": 13733
+        },
+        "peak": {
+          "minutes": 24,
+          "verified": 14,
+          "book": 7,
+          "both": 4,
+          "seconds": 1364,
+          "bins": 256,
+          "joint_bins": 148
+        },
+        "other": {
+          "minutes": 1416,
+          "verified": 1134,
+          "book": 1387,
+          "both": 1118,
+          "seconds": 84883,
+          "bins": 16953,
+          "joint_bins": 13585
+        },
+        "unknown": {},
+        "top_abs_net": {
+          "minutes": 73,
+          "verified": 46,
+          "book": 48,
+          "both": 35,
+          "seconds": 4282,
+          "bins": 833,
+          "joint_bins": 531
+        }
+      },
+      "decision_results": {
+        "quiet": 230,
+        "opp": 1,
+        "cooldown": 53,
+        "same": 4
+      },
+      "results": {
+        "normal": 1427,
+        "buy": 4,
+        "sell": 9
+      },
+      "first_states": {
+        "spot": {
+          "matched": 1439,
+          "boundary": 1
+        },
+        "perp": {
+          "matched": 1148,
+          "jump_equal": 275,
+          "different": 17
+        }
+      },
+      "last_states": {
+        "spot": {
+          "matched": 1440
+        },
+        "perp": {
+          "matched": 1162,
+          "jump_equal": 278
+        }
+      },
+      "availability": {
+        "all": {
+          "both": 1122,
+          "book_only": 272,
+          "tape_only": 26,
+          "neither": 20
+        },
+        "peak": {
+          "both": 4,
+          "tape_only": 10,
+          "neither": 7,
+          "book_only": 3
+        }
+      }
+    },
+    {
+      "source_sha256": "a2af4939918e3a5baccbfa314d05ddd90c7ddc2e6603f662378a6e9dda090f70",
+      "start": 1797745920000,
+      "stop": 1797752700000,
+      "minutes": 113,
+      "cards": 113,
+      "points": 23,
+      "both_on_time": 23,
+      "both_decidable": 23,
+      "physical": {
+        "good": 6771,
+        "total": 6780,
+        "reasons": {
+          "coverage": 9
+        },
+        "longest_bad_seconds": 4
+      },
+      "bands": {
+        "all": {
+          "minutes": 113,
+          "verified": 89,
+          "book": 110,
+          "both": 88,
+          "seconds": 6771,
+          "bins": 1352,
+          "joint_bins": 1067
+        },
+        "peak": {
+          "minutes": 1,
+          "verified": 0,
+          "book": 0,
+          "both": 0,
+          "seconds": 58,
+          "bins": 11,
+          "joint_bins": 0
+        },
+        "other": {
+          "minutes": 112,
+          "verified": 89,
+          "book": 110,
+          "both": 88,
+          "seconds": 6713,
+          "bins": 1341,
+          "joint_bins": 1067
+        },
+        "unknown": {},
+        "top_abs_net": {
+          "minutes": 6,
+          "verified": 2,
+          "book": 4,
+          "both": 2,
+          "seconds": 353,
+          "bins": 69,
+          "joint_bins": 24
+        }
+      },
+      "decision_results": {
+        "cooldown": 21,
+        "same": 2
+      },
+      "results": {
+        "normal": 112,
+        "buy": 1
+      },
+      "first_states": {
+        "spot": {
+          "matched": 113
+        },
+        "perp": {
+          "matched": 89,
+          "jump_equal": 22,
+          "different": 2
+        }
+      },
+      "last_states": {
+        "spot": {
+          "matched": 113
+        },
+        "perp": {
+          "matched": 91,
+          "jump_equal": 22
+        }
+      },
+      "availability": {
+        "all": {
+          "both": 88,
+          "book_only": 22,
+          "neither": 2,
+          "tape_only": 1
+        },
+        "peak": {
+          "neither": 1
+        }
+      }
+    }
+  ],
+  "previous_45": {
+    "valid": 256799,
+    "total": 259200,
+    "ready_ws_10s": 864,
+    "confirmed_5a_decisions": 836,
+    "pre_5a_decisions": {
+      "cooldown": 11,
+      "quiet": 16,
+      "same": 1
+    },
+    "points": 864,
+    "markets": {
+      "spot": {
+        "ledger_prefix": {
+          "minutes": 140,
+          "trades": 358988,
+          "nine_equal": 140,
+          "jump_anchor_minutes": 0,
+          "peak": 0
+        },
+        "five_a_later": {
+          "minutes": 4180,
+          "official": 17460681,
+          "peak": 196,
+          "matched": 4180,
+          "checked_trades": 17460681,
+          "equal": 4180
+        }
+      },
+      "perp": {
+        "ledger_prefix": {
+          "minutes": 140,
+          "trades": 330011,
+          "nine_equal": 140,
+          "jump_anchor_minutes": 16,
+          "peak": 0
+        },
+        "five_a_later": {
+          "minutes": 4180,
+          "official": 21876234,
+          "peak": 375,
+          "matched": 2881,
+          "checked_trades": 21876234,
+          "equal": 4180,
+          "jump_equal": 1299
+        }
+      }
+    }
+  },
+  "first": {
+    "start": 1797227520000,
+    "stop": 1797486720000,
+    "minutes": 4320,
+    "valid": 256792,
+    "total": 259200,
+    "longest": 42,
+    "visible": 256686,
+    "peak_visible": 21106,
+    "peak_physical": 21106,
+    "reasons": {
+      "coverage": 1805,
+      "sync": 589,
+      "stale": 1,
+      "clock": 12,
+      "absent": 1
+    },
+    "points": 864,
+    "on_time": 864,
+    "results": {
+      "warming": 1426,
+      "normal": 2861,
+      "sell": 14,
+      "buy": 17,
+      "unknown": 2
+    },
+    "peak_public": 376,
+    "availability": {
+      "all": {
+        "both": 2661,
+        "book_only": 1119,
+        "tape_only": 305,
+        "neither": 235
+      },
+      "peak": {
+        "both": 64,
+        "neither": 134,
+        "book_only": 89,
+        "tape_only": 88
+      }
+    },
+    "book_ok": true,
+    "both_ok": true
+  },
+  "second": {
+    "start": 1797486720000,
+    "stop": 1797745920000,
+    "minutes": 4320,
+    "valid": 257645,
+    "total": 259200,
+    "longest": 39,
+    "visible": 257645,
+    "peak_visible": 13942,
+    "peak_physical": 13942,
+    "reasons": {
+      "sync": 493,
+      "coverage": 1062
+    },
+    "points": 864,
+    "on_time": 864,
+    "results": {
+      "normal": 4279,
+      "buy": 25,
+      "sell": 16
+    },
+    "peak_public": 251,
+    "availability": {
+      "all": {
+        "both": 2903,
+        "book_only": 1062,
+        "tape_only": 198,
+        "neither": 157
+      },
+      "peak": {
+        "tape_only": 70,
+        "neither": 94,
+        "book_only": 50,
+        "both": 37
+      }
+    },
+    "book_ok": true,
+    "both_ok": true
+  },
+  "monitoring": {
+    "identity_unchanged": true,
+    "release": "20261214T054740Z-minute5a",
+    "manifest": "ea0d840d8295be0370e49ce20f7039b5bb78c8346cc0e90117ecf789f37d051c",
+    "windows": [
+      {
+        "start": 1797745920000,
+        "stop": 1797752700000,
+        "checked": 1797752931969,
+        "service": {
+          "MainPID": "116875",
+          "NRestarts": "0",
+          "ExecMainStartTimestamp": "Thu 2026-12-17 06:11:53 CST",
+          "MemoryCurrent": "234459136",
+          "MemoryPeak": "235405312",
+          "CPUUsageNSec": "12813423494000",
+          "ActiveState": "active"
+        },
+        "memory_events": {
+          "low": 0,
+          "high": 9593,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        },
+        "cpu": {
+          "usage_usec": 12813424605,
+          "user_usec": 11997695306,
+          "system_usec": 815729299,
+          "core_sched.force_idle_usec": 0,
+          "nr_periods": 2747401,
+          "nr_throttled": 75341,
+          "throttled_usec": 7550296826,
+          "nr_bursts": 0,
+          "burst_usec": 0
+        },
+        "ntp": "yes",
+        "api": {
+          "running": true,
+          "clock": true,
+          "primed": true,
+          "spot": true,
+          "perp": true,
+          "book": true,
+          "oi": true,
+          "mark": true
+        },
+        "archive": {
+          "state": "ok",
+          "bytes": 3869671609,
+          "cap": 8589934592
+        },
+        "free": 20310495232,
+        "cards": [
+          113,
+          113,
+          15616
+        ],
+        "issues": {
+          "book:Gap": 1,
+          "ticks_perp:id_gap": 25,
+          "verified_perp:candle_mismatch": 2
+        },
+        "seconds": [
+          6780,
+          6771
+        ],
+        "ready_by_10s": {
+          "spot": 23,
+          "perp": 23
+        },
+        "decisions": {
+          "cooldown": 21,
+          "same": 2
+        }
+      },
+      {
+        "start": 1797752700000,
+        "stop": 1797754260000,
+        "checked": 1797754354952,
+        "service": {
+          "MainPID": "116875",
+          "NRestarts": "0",
+          "ExecMainStartTimestamp": "Thu 2026-12-17 06:11:53 CST",
+          "MemoryCurrent": "234135552",
+          "MemoryPeak": "235405312",
+          "CPUUsageNSec": "12871594734000",
+          "ActiveState": "active"
+        },
+        "memory_events": {
+          "low": 0,
+          "high": 9612,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        },
+        "cpu": {
+          "usage_usec": 12871594734,
+          "user_usec": 12051715785,
+          "system_usec": 819878948,
+          "core_sched.force_idle_usec": 0,
+          "nr_periods": 2760407,
+          "nr_throttled": 75749,
+          "throttled_usec": 7586547990,
+          "nr_bursts": 0,
+          "burst_usec": 0
+        },
+        "ntp": "yes",
+        "api": {
+          "running": true,
+          "clock": true,
+          "primed": true,
+          "spot": true,
+          "perp": true,
+          "book": true,
+          "oi": true,
+          "mark": true
+        },
+        "archive": {
+          "state": "ok",
+          "bytes": 3874524521,
+          "cap": 8589934592
+        },
+        "free": 20303228928,
+        "cards": [
+          26,
+          26,
+          15047
+        ],
+        "issues": {
+          "book:Gap": 1,
+          "ticks_perp:id_gap": 8
+        },
+        "seconds": [
+          1560,
+          1559
+        ],
+        "ready_by_10s": {
+          "spot": 5,
+          "perp": 5
+        },
+        "decisions": {
+          "cooldown": 3,
+          "quiet": 2
+        }
+      }
+    ],
+    "timeline": {
+      "now": 1797753012337,
+      "runs": [
+        [
+          1797227486323,
+          1797459113211
+        ],
+        [
+          1797459114401,
+          null
+        ]
+      ],
+      "lifecycle": [
+        [
+          1797459113518,
+          "Started"
+        ],
+        [
+          1797459113504,
+          "Stopped"
+        ],
+        [
+          1797459113503,
+          "Deactivated successfully"
+        ],
+        [
+          1797459112862,
+          "Stopping"
+        ]
+      ],
+      "last_second": [
+        1797753012000,
+        1
+      ],
+      "tails": {
+        "spot": [
+          1797753011361,
+          1797753011996
+        ],
+        "perp": [
+          1797753012159,
+          1797753012318
+        ]
+      },
+      "latest": [
+        1797752940000,
+        1797752955029
+      ],
+      "bars_by_day": [
+        {
+          "start": 1797227520000,
+          "stop": 1797313920000,
+          "total": 288,
+          "spot": 288,
+          "perp": 288,
+          "both": 288,
+          "bad": []
+        },
+        {
+          "start": 1797313920000,
+          "stop": 1797400320000,
+          "total": 288,
+          "spot": 288,
+          "perp": 288,
+          "both": 288,
+          "bad": []
+        },
+        {
+          "start": 1797400320000,
+          "stop": 1797486720000,
+          "total": 288,
+          "spot": 288,
+          "perp": 288,
+          "both": 288,
+          "bad": []
+        },
+        {
+          "start": 1797486720000,
+          "stop": 1797573120000,
+          "total": 288,
+          "spot": 288,
+          "perp": 288,
+          "both": 288,
+          "bad": []
+        },
+        {
+          "start": 1797573120000,
+          "stop": 1797659520000,
+          "total": 288,
+          "spot": 288,
+          "perp": 288,
+          "both": 288,
+          "bad": []
+        },
+        {
+          "start": 1797659520000,
+          "stop": 1797745920000,
+          "total": 288,
+          "spot": 288,
+          "perp": 288,
+          "both": 288,
+          "bad": []
+        },
+        {
+          "start": 1797745920000,
+          "stop": 1797752700000,
+          "total": 23,
+          "spot": 23,
+          "perp": 23,
+          "both": 23,
+          "bad": []
+        }
+      ],
+      "near_restart": [
+        {
+          "started": 1797459114401,
+          "prior": [
+            1797459112000
+          ],
+          "next_good": [
+            1797459116000
+          ]
+        }
+      ],
+      "interruptions": [],
+      "gap_points": [],
+      "holes": [
+        [
+          "perp",
+          3903,
+          4036,
+          9
+        ]
+      ],
+      "archive_day": [
+        [
+          0,
+          323,
+          592944683
+        ],
+        [
+          1,
+          352,
+          665746077
+        ],
+        [
+          2,
+          363,
+          667867759
+        ],
+        [
+          3,
+          290,
+          569492896
+        ],
+        [
+          4,
+          305,
+          567830471
+        ],
+        [
+          5,
+          172,
+          373616239
+        ],
+        [
+          6,
+          10,
+          26191518
+        ]
+      ],
+      "service": {
+        "MainPID": "116875",
+        "NRestarts": "0",
+        "ExecMainStartTimestamp": "Thu 2026-12-17 06:11:53 CST",
+        "MemoryPeak": "235405312",
+        "MemoryHigh": "234881024",
+        "MemoryMax": "335544320",
+        "ActiveState": "active"
+      }
+    }
+  },
+  "full": {
+    "start": 1797227520000,
+    "stop": 1797752700000,
+    "minutes": 8753,
+    "valid": 521208,
+    "total": 525180,
+    "longest": 42,
+    "visible": 521102,
+    "peak_visible": 35106,
+    "peak_physical": 35106,
+    "reasons": {
+      "coverage": 2876,
+      "sync": 1082,
+      "stale": 1,
+      "clock": 12,
+      "absent": 1
+    },
+    "points": 1751,
+    "on_time": 1751,
+    "results": {
+      "warming": 1426,
+      "normal": 7252,
+      "sell": 30,
+      "buy": 43,
+      "unknown": 2
+    },
+    "peak_public": 628,
+    "availability": {
+      "all": {
+        "both": 5652,
+        "book_only": 2203,
+        "tape_only": 504,
+        "neither": 394
+      },
+      "peak": {
+        "both": 101,
+        "neither": 229,
+        "book_only": 139,
+        "tape_only": 158
+      }
+    },
+    "book_ok": true,
+    "both_ok": true
+  },
+  "days": [
+    {
+      "start": 1797227520000,
+      "stop": 1797313920000,
+      "minutes": 1440,
+      "valid": 85757,
+      "total": 86400,
+      "longest": 39,
+      "visible": 85757,
+      "peak_visible": 4099,
+      "peak_physical": 4099,
+      "reasons": {
+        "coverage": 488,
+        "sync": 155
+      },
+      "points": 288,
+      "on_time": 288,
+      "results": {
+        "warming": 1426,
+        "normal": 14
+      },
+      "peak_public": 74,
+      "availability": {
+        "all": {
+          "both": 961,
+          "book_only": 339,
+          "tape_only": 91,
+          "neither": 49
+        },
+        "peak": {
+          "both": 13,
+          "neither": 24,
+          "book_only": 17,
+          "tape_only": 20
+        }
+      },
+      "book_ok": true,
+      "both_ok": true
+    },
+    {
+      "start": 1797313920000,
+      "stop": 1797400320000,
+      "minutes": 1440,
+      "valid": 85569,
+      "total": 86400,
+      "longest": 37,
+      "visible": 85569,
+      "peak_visible": 7602,
+      "peak_physical": 7602,
+      "reasons": {
+        "coverage": 646,
+        "sync": 185
+      },
+      "points": 288,
+      "on_time": 288,
+      "results": {
+        "normal": 1423,
+        "sell": 5,
+        "buy": 12
+      },
+      "peak_public": 135,
+      "availability": {
+        "all": {
+          "both": 869,
+          "book_only": 369,
+          "tape_only": 118,
+          "neither": 84
+        },
+        "peak": {
+          "tape_only": 38,
+          "neither": 48,
+          "both": 28,
+          "book_only": 20
+        }
+      },
+      "book_ok": true,
+      "both_ok": true
+    },
+    {
+      "start": 1797400320000,
+      "stop": 1797486720000,
+      "minutes": 1440,
+      "valid": 85466,
+      "total": 86400,
+      "longest": 42,
+      "visible": 85360,
+      "peak_visible": 9405,
+      "peak_physical": 9405,
+      "reasons": {
+        "coverage": 671,
+        "sync": 249,
+        "stale": 1,
+        "clock": 12,
+        "absent": 1
+      },
+      "points": 288,
+      "on_time": 288,
+      "results": {
+        "normal": 1424,
+        "sell": 9,
+        "buy": 5,
+        "unknown": 2
+      },
+      "peak_public": 167,
+      "availability": {
+        "all": {
+          "book_only": 411,
+          "both": 831,
+          "tape_only": 96,
+          "neither": 102
+        },
+        "peak": {
+          "neither": 62,
+          "tape_only": 30,
+          "both": 23,
+          "book_only": 52
+        }
+      },
+      "book_ok": false,
+      "both_ok": true
+    },
+    {
+      "start": 1797486720000,
+      "stop": 1797573120000,
+      "minutes": 1440,
+      "valid": 85682,
+      "total": 86400,
+      "longest": 39,
+      "visible": 85682,
+      "peak_visible": 5801,
+      "peak_physical": 5801,
+      "reasons": {
+        "sync": 236,
+        "coverage": 482
+      },
+      "points": 288,
+      "on_time": 288,
+      "results": {
+        "normal": 1427,
+        "buy": 9,
+        "sell": 4
+      },
+      "peak_public": 106,
+      "availability": {
+        "all": {
+          "both": 858,
+          "book_only": 434,
+          "tape_only": 88,
+          "neither": 60
+        },
+        "peak": {
+          "tape_only": 27,
+          "neither": 41,
+          "book_only": 24,
+          "both": 14
+        }
+      },
+      "book_ok": true,
+      "both_ok": true
+    },
+    {
+      "start": 1797573120000,
+      "stop": 1797659520000,
+      "minutes": 1440,
+      "valid": 85716,
+      "total": 86400,
+      "longest": 18,
+      "visible": 85716,
+      "peak_visible": 6777,
+      "peak_physical": 6777,
+      "reasons": {
+        "coverage": 484,
+        "sync": 200
+      },
+      "points": 288,
+      "on_time": 288,
+      "results": {
+        "normal": 1425,
+        "sell": 3,
+        "buy": 12
+      },
+      "peak_public": 121,
+      "availability": {
+        "all": {
+          "both": 923,
+          "tape_only": 84,
+          "neither": 77,
+          "book_only": 356
+        },
+        "peak": {
+          "neither": 46,
+          "tape_only": 33,
+          "both": 19,
+          "book_only": 23
+        }
+      },
+      "book_ok": true,
+      "both_ok": true
+    },
+    {
+      "start": 1797659520000,
+      "stop": 1797745920000,
+      "minutes": 1440,
+      "valid": 86247,
+      "total": 86400,
+      "longest": 19,
+      "visible": 86247,
+      "peak_visible": 1364,
+      "peak_physical": 1364,
+      "reasons": {
+        "sync": 57,
+        "coverage": 96
+      },
+      "points": 288,
+      "on_time": 288,
+      "results": {
+        "normal": 1427,
+        "buy": 4,
+        "sell": 9
+      },
+      "peak_public": 24,
+      "availability": {
+        "all": {
+          "both": 1122,
+          "book_only": 272,
+          "tape_only": 26,
+          "neither": 20
+        },
+        "peak": {
+          "both": 4,
+          "tape_only": 10,
+          "neither": 7,
+          "book_only": 3
+        }
+      },
+      "book_ok": true,
+      "both_ok": true
+    },
+    {
+      "start": 1797745920000,
+      "stop": 1797752700000,
+      "minutes": 113,
+      "valid": 6771,
+      "total": 6780,
+      "longest": 4,
+      "visible": 6771,
+      "peak_visible": 58,
+      "peak_physical": 58,
+      "reasons": {
+        "coverage": 9
+      },
+      "points": 23,
+      "on_time": 23,
+      "results": {
+        "normal": 112,
+        "buy": 1
+      },
+      "peak_public": 1,
+      "availability": {
+        "all": {
+          "both": 88,
+          "book_only": 22,
+          "neither": 2,
+          "tape_only": 1
+        },
+        "peak": {
+          "neither": 1
+        }
+      },
+      "book_ok": true,
+      "both_ok": true
+    }
+  ],
+  "last24": {
+    "start": 1797666300000,
+    "stop": 1797752700000,
+    "minutes": 1440,
+    "valid": 86281,
+    "total": 86400,
+    "longest": 7,
+    "visible": 86281,
+    "peak_visible": 1324,
+    "peak_physical": 1324,
+    "reasons": {
+      "coverage": 72,
+      "sync": 47
+    },
+    "points": 288,
+    "on_time": 288,
+    "results": {
+      "normal": 1427,
+      "sell": 9,
+      "buy": 4
+    },
+    "peak_public": 23,
+    "availability": {
+      "all": {
+        "book_only": 274,
+        "both": 1122,
+        "tape_only": 23,
+        "neither": 21
+      },
+      "peak": {
+        "tape_only": 9,
+        "both": 3,
+        "neither": 8,
+        "book_only": 3
+      }
+    },
+    "book_ok": true,
+    "both_ok": true
+  },
+  "history": {
+    "checked": 8753,
+    "with_threshold": 7327,
+    "eligible": 7325,
+    "threshold_without_decision": 2,
+    "warming": 1426
+  },
+  "checks": {
+    "spot": {
+      "totals": {
+        "official": 30038322,
+        "tape": 30038322,
+        "minutes_matched": 8753,
+        "minutes_with_ws": 8753,
+        "paired_official": 30038322,
+        "positive_short": 0,
+        "positive_excess": 0,
+        "original_batch_equal_and_fresh_count_equal": 8753,
+        "five_against_fresh": 8753,
+        "initial_three_against_fresh": 8749,
+        "initial_three_unavailable": 4,
+        "bar_added": 0,
+        "bar_removed": 0,
+        "count_changed": 0,
+        "quote_changed": 0,
+        "buy_changed": 0,
+        "open_changed": 0,
+        "close_changed": 0,
+        "minutes_with_poll": 9,
+        "minutes_with_spot_history": 6,
+        "no_initial_bar": 2
+      },
+      "unresolved": [],
+      "discrepancies": [],
+      "initial_vs_public_peak": [],
+      "public_differences": [],
+      "anchors": {
+        "sum_with_boundaries": 0,
+        "duplicated": 0,
+        "unseen_ids": 0
+      }
+    },
+    "perp": {
+      "totals": {
+        "official": 39575314,
+        "tape": 39575314,
+        "minutes_matched": 6222,
+        "minutes_with_ws": 8753,
+        "paired_official": 39575314,
+        "positive_short": 0,
+        "positive_excess": 0,
+        "original_batch_equal_and_fresh_count_equal": 8753,
+        "five_against_fresh": 8753,
+        "initial_three_against_fresh": 8751,
+        "initial_three_unavailable": 2,
+        "bar_added": 2088,
+        "bar_removed": 0,
+        "count_changed": 96,
+        "quote_changed": 96,
+        "buy_changed": 74,
+        "open_changed": 0,
+        "close_changed": 57,
+        "minutes_jump_equal": 2531,
+        "minutes_with_poll": 2,
+        "minutes_with_rest_bridge": 3,
+        "no_initial_bar": 2
+      },
+      "unresolved": [],
+      "discrepancies": [],
+      "initial_vs_public_peak": [
+        [
+          1797376980000,
+          9838,
+          10050
+        ]
+      ],
+      "public_differences": [],
+      "anchors": {
+        "sum_with_boundaries": 4045,
+        "duplicated": 9,
+        "unseen_ids": 4036
+      }
+    }
+  },
+  "peaks": [
+    {
+      "start": 1797287580000,
+      "market": "spot",
+      "stored": 28147,
+      "public": 28147,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797337980000,
+      "market": "spot",
+      "stored": 20201,
+      "public": 20201,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797376920000,
+      "market": "spot",
+      "stored": 3931,
+      "public": 3931,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797412680000,
+      "market": "spot",
+      "stored": 23338,
+      "public": 23338,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797519240000,
+      "market": "spot",
+      "stored": 15639,
+      "public": 15639,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797643740000,
+      "market": "spot",
+      "stored": 25722,
+      "public": 25722,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797735780000,
+      "market": "spot",
+      "stored": 17461,
+      "public": 17461,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797747180000,
+      "market": "spot",
+      "stored": 6777,
+      "public": 6777,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797287580000,
+      "market": "perp",
+      "stored": 68674,
+      "public": 68674,
+      "skipped": 11,
+      "mismatch": []
+    },
+    {
+      "start": 1797337980000,
+      "market": "perp",
+      "stored": 86612,
+      "public": 86612,
+      "skipped": 2,
+      "mismatch": []
+    },
+    {
+      "start": 1797376920000,
+      "market": "perp",
+      "stored": 10050,
+      "public": 10050,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797412680000,
+      "market": "perp",
+      "stored": 84383,
+      "public": 84383,
+      "skipped": 96,
+      "mismatch": []
+    },
+    {
+      "start": 1797519240000,
+      "market": "perp",
+      "stored": 70201,
+      "public": 70201,
+      "skipped": 8,
+      "mismatch": []
+    },
+    {
+      "start": 1797643740000,
+      "market": "perp",
+      "stored": 79615,
+      "public": 79615,
+      "skipped": 242,
+      "mismatch": []
+    },
+    {
+      "start": 1797735780000,
+      "market": "perp",
+      "stored": 37366,
+      "public": 37366,
+      "skipped": 3,
+      "mismatch": []
+    },
+    {
+      "start": 1797747180000,
+      "market": "perp",
+      "stored": 11375,
+      "public": 11375,
+      "skipped": 1,
+      "mismatch": []
+    }
+  ],
+  "restart": [
+    {
+      "start": 1797458880000,
+      "market": "spot",
+      "stored": 1016,
+      "public": 1016,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797458940000,
+      "market": "spot",
+      "stored": 1037,
+      "public": 1037,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797459000000,
+      "market": "spot",
+      "stored": 944,
+      "public": 944,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797459060000,
+      "market": "spot",
+      "stored": 731,
+      "public": 731,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797459120000,
+      "market": "spot",
+      "stored": 998,
+      "public": 998,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797459180000,
+      "market": "spot",
+      "stored": 2390,
+      "public": 2390,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797459240000,
+      "market": "spot",
+      "stored": 1594,
+      "public": 1594,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797459300000,
+      "market": "spot",
+      "stored": 1556,
+      "public": 1556,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797458880000,
+      "market": "perp",
+      "stored": 2618,
+      "public": 2618,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797458940000,
+      "market": "perp",
+      "stored": 2528,
+      "public": 2528,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797459000000,
+      "market": "perp",
+      "stored": 2349,
+      "public": 2349,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797459060000,
+      "market": "perp",
+      "stored": 2213,
+      "public": 2213,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797459120000,
+      "market": "perp",
+      "stored": 2541,
+      "public": 2541,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797459180000,
+      "market": "perp",
+      "stored": 6665,
+      "public": 6665,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797459240000,
+      "market": "perp",
+      "stored": 4743,
+      "public": 4743,
+      "skipped": 0,
+      "mismatch": []
+    },
+    {
+      "start": 1797459300000,
+      "market": "perp",
+      "stored": 3298,
+      "public": 3298,
+      "skipped": 1,
+      "mismatch": []
+    }
+  ],
+  "sample_mismatches": [],
+  "capacity": {
+    "checked": 1797752931969,
+    "days": 5.080613344907407,
+    "parts": {
+      "raw": {
+        "bytes": 3869671609,
+        "daily_mib": 539.3295,
+        "remaining_days": 8.347,
+        "projected_at": 1798474082429
+      },
+      "trades": {
+        "bytes": 952467456,
+        "daily_mib": 132.5351,
+        "remaining_days": 24.051,
+        "projected_at": 1799830974624
+      },
+      "review": {
+        "bytes": 175202304,
+        "daily_mib": 27.3758,
+        "remaining_days": 31.01,
+        "projected_at": 1800432164407
+      },
+      "record": {
+        "bytes": 306220656,
+        "daily_mib": 40.4894
+      }
+    },
+    "current_gib": 4.939327039755881,
+    "review_min_free_gib": 13.766845530830324,
+    "headroom_gib": 5.148777180351317,
+    "root_free_gib": 18.91562271118164,
+    "daily_gib": 0.7223923023574432,
+    "high_raw_mib": 636.9283285140991,
+    "days_if_high": 7.067661104149811,
+    "single_copy_gib": {
+      "1": 114.533,
+      "1.5": 168.712,
+      "2": 222.892
+    }
+  }
+}

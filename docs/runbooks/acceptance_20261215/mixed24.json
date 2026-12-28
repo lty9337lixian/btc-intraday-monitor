@@ -1,0 +1,115 @@
+{
+  "start": 1797219120000,
+  "stop": 1797305520000,
+  "checked": 1797313514884,
+  "release": "20261214T054740Z-minute5a",
+  "service": {
+    "MainPID": "4061279",
+    "NRestarts": "0",
+    "ExecMainStartTimestamp": "Mon 2026-12-14 13:51:25 CST",
+    "MemoryCurrent": "233205760",
+    "MemoryPeak": "235393024",
+    "CPUUsageNSec": "2687164826000",
+    "ActiveState": "active"
+  },
+  "manifest": "ea0d840d8295be0370e49ce20f7039b5bb78c8346cc0e90117ecf789f37d051c",
+  "memory_events": {
+    "low": 0,
+    "high": 2746,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0
+  },
+  "cpu": {
+    "usage_usec": 2687164981,
+    "user_usec": 2533919524,
+    "system_usec": 153245457,
+    "core_sched.force_idle_usec": 0,
+    "nr_periods": 798944,
+    "nr_throttled": 6372,
+    "throttled_usec": 509626442,
+    "nr_bursts": 0,
+    "burst_usec": 0
+  },
+  "ntp": "yes",
+  "free": 24289599488,
+  "storage": {
+    "review": {
+      "parts": {
+        "main": 28622848,
+        "-shm": 32768,
+        "-wal": 524288
+      },
+      "total": 29179904
+    },
+    "record": {
+      "parts": {
+        "main": 86138880,
+        "-shm": 32768,
+        "-wal": 4144752
+      },
+      "total": 90316400
+    },
+    "trades": {
+      "parts": {
+        "main": 244957184,
+        "-shm": 32768,
+        "-wal": 524288
+      },
+      "total": 245514240
+    }
+  },
+  "api": {
+    "running": true,
+    "clock": true,
+    "primed": true,
+    "spot": true,
+    "perp": true,
+    "book": true,
+    "oi": true,
+    "mark": true
+  },
+  "runs": [
+    [
+      1797219085764,
+      1797227485909
+    ],
+    [
+      1797227486323,
+      null
+    ]
+  ],
+  "archive": {
+    "state": "ok",
+    "bytes": 992960992,
+    "cap": 8589934592
+  },
+  "registry": [
+    528,
+    987733197
+  ],
+  "issues": {
+    "book:Gap": 102,
+    "ticks_perp:id_gap": 435,
+    "verified_perp:candle_mismatch": 11
+  },
+  "seconds": [
+    86400,
+    85840
+  ],
+  "decisions": {
+    "cooldown": 40,
+    "quiet": 244,
+    "same": 4
+  },
+  "ready_by_10s": {
+    "spot": 288,
+    "perp": 288
+  },
+  "cards": [
+    1301,
+    1301,
+    15042
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "version": "btc-supply-v1",
+  "start": 1797227520000,
+  "stop": 1797313920000,
+  "asof": 1797314130000,
+  "minutes": 1440,
+  "cards": 1440,
+  "runs": 1,
+  "first_states": {
+    "spot": {
+      "matched": 1440
+    },
+    "perp": {
+      "matched": 1052,
+      "different": 10,
+      "jump_equal": 378
+    }
+  },
+  "last_states": {
+    "spot": {
+      "matched": 1440
+    },
+    "perp": {
+      "matched": 1057,
+      "jump_equal": 383
+    }
+  },
+  "amendments": {
+    "spot": {
+      "later_checks": 1440,
+      "comparable": 1440,
+      "changed_digest": 0,
+      "official_count_delta": 0
+    },
+    "perp": {
+      "later_checks": 1440,
+      "comparable": 1440,
+      "changed_digest": 0,
+      "official_count_delta": 383,
+      "different_to_matched": 5,
+      "different_to_jump_equal": 5
+    }
+  },
+  "first_counts": {
+    "spot": 6052383,
+    "perp": 6036166
+  },
+  "results": {
+    "warming": 1426,
+    "normal": 14
+  },
+  "first_comparable": [
+    1797313140000,
+    1797313155015,
+    1426
+  ],
+  "comparable": 14,
+  "max_visible_ms": 15042,
+  "bands": {
+    "all": {
+      "minutes": 1440,
+      "verified": 1052,
+      "book": 1300,
+      "both": 961,
+      "seconds": 85757,
+      "bins": 17016,
+      "joint_bins": 12464
+    },
+    "peak": {
+      "minutes": 74,
+      "verified": 33,
+      "book": 30,
+      "both": 13,
+      "seconds": 4099,
+      "bins": 769,
+      "joint_bins": 338
+    },
+    "other": {
+      "minutes": 1366,
+      "verified": 1019,
+      "book": 1270,
+      "both": 948,
+      "seconds": 81658,
+      "bins": 16247,
+      "joint_bins": 12126
+    },
+    "unknown": {},
+    "top_abs_net": {
+      "minutes": 73,
+      "verified": 43,
+      "book": 36,
+      "both": 24,
+      "seconds": 4147,
+      "bins": 787,
+      "joint_bins": 472
+    }
+  },
+  "top_cut": "7814866.45280",
+  "physical": {
+    "good": 85757,
+    "total": 86400,
+    "reasons": {
+      "coverage": 488,
+      "sync": 155
+    },
+    "longest_bad_seconds": 39
+  },
+  "points": 288,
+  "both_on_time": 288,
+  "both_decidable": 288,
+  "decision_results": {
+    "quiet": 252,
+    "same": 3,
+    "cooldown": 33
+  },
+  "book60": 270,
+  "events": {
+    "total": 3,
+    "mature": 3,
+    "scorable": 3,
+    "unscored": 0,
+    "reasons": {
+      "scorable": 3
+    }
+  },
+  "unpaired": 3,
+  "pairs": {
+    "total": 0,
+    "mature": 0,
+    "scorable": 0,
+    "unscored": 0,
+    "reasons": {}
+  },
+  "pairing_sha256": "b09c4133ec8eaa282f99309c25a4b3dd8a7f34fbb7572b8d2de282c8e345f458",
+  "minute_hits": {
+    "raw": {
+      "5": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "reasons": {}
+      },
+      "15": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "reasons": {}
+      },
+      "60": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "reasons": {}
+      }
+    },
+    "folded_latest": {
+      "5": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "reasons": {}
+      },
+      "15": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "reasons": {}
+      },
+      "60": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "reasons": {}
+      }
+    }
+  },
+  "utc_days": {
+    "2026-12-14": {
+      "minutes": 1087,
+      "points": 217,
+      "hits": {
+        "raw": {
+          "5": {
+            "total": 0,
+            "mature": 0,
+            "scorable": 0,
+            "unscored": 0,
+            "reasons": {}
+          },
+          "15": {
+            "total": 0,
+            "mature": 0,
+            "scorable": 0,
+            "unscored": 0,
+            "reasons": {}
+          },
+          "60": {
+            "total": 0,
+            "mature": 0,
+            "scorable": 0,
+            "unscored": 0,
+            "reasons": {}
+          }
+        },
+        "folded_latest": {
+          "5": {
+            "total": 0,
+            "mature": 0,
+            "scorable": 0,
+            "unscored": 0,
+            "reasons": {}
+          },
+          "15": {
+            "total": 0,
+            "mature": 0,
+            "scorable": 0,
+            "unscored": 0,
+            "reasons": {}
+          },
+          "60": {
+            "total": 0,
+            "mature": 0,
+            "scorable": 0,
+            "unscored": 0,
+            "reasons": {}
+          }
+        }
+      },
+      "events": {
+        "total": 2,
+        "mature": 2,
+        "scorable": 2,
+        "unscored": 0,
+        "reasons": {
+          "scorable": 2
+        }
+      },
+      "pairs": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "reasons": {}
+      }
+    },
+    "2026-12-15": {
+      "minutes": 353,
+      "points": 71,
+      "hits": {
+        "raw": {
+          "5": {
+            "total": 0,
+            "mature": 0,
+            "scorable": 0,
+            "unscored": 0,
+            "reasons": {}
+          },
+          "15": {
+            "total": 0,
+            "mature": 0,
+            "scorable": 0,
+            "unscored": 0,
+            "reasons": {}
+          },
+          "60": {
+            "total": 0,
+            "mature": 0,
+            "scorable": 0,
+            "unscored": 0,
+            "reasons": {}
+          }
+        },
+        "folded_latest": {
+          "5": {
+            "total": 0,
+            "mature": 0,
+            "scorable": 0,
+            "unscored": 0,
+            "reasons": {}
+          },
+          "15": {
+            "total": 0,
+            "mature": 0,
+            "scorable": 0,
+            "unscored": 0,
+            "reasons": {}
+          },
+          "60": {
+            "total": 0,
+            "mature": 0,
+            "scorable": 0,
+            "unscored": 0,
+            "reasons": {}
+          }
+        }
+      },
+      "events": {
+        "total": 1,
+        "mature": 1,
+        "scorable": 1,
+        "unscored": 0,
+        "reasons": {
+          "scorable": 1
+        }
+      },
+      "pairs": {
+        "total": 0,
+        "mature": 0,
+        "scorable": 0,
+        "unscored": 0,
+        "reasons": {}
+      }
+    }
+  }
+}

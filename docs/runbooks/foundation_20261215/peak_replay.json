@@ -1,0 +1,209 @@
+{
+  "sample_sha256": "2052d6d053495b32bc897fd12c20cad30170e69e49ed78eaa46a2dda279d5c67",
+  "samples": [
+    {
+      "end": 1797261480000,
+      "markets": {
+        "spot": {
+          "state": "matched",
+          "skipped": 0,
+          "count": 16641,
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ],
+          "digest": "4b61babdfaf79deef99f1e8ff12f3da1bdb1c97194528deb5ad3f4d93d8e237c"
+        },
+        "perp": {
+          "state": "matched",
+          "skipped": 0,
+          "count": 30536,
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ],
+          "digest": "993fca6fb166e2f0a1bcfd1b6af74a383cd6865d9e5f2231c7526704a6218861"
+        }
+      },
+      "book_seconds": 47,
+      "book_bins": 7,
+      "peak": 2,
+      "read_ms": [
+        104.1,
+        104.8,
+        109.4
+      ],
+      "detail_sha256": "fa9d6c35255c1673f3446be4d414b380d2dda544d6c32deaa2a25255d2d17ebe"
+    },
+    {
+      "end": 1797287640000,
+      "markets": {
+        "spot": {
+          "state": "matched",
+          "skipped": 0,
+          "count": 28147,
+          "differences": [
+            "0",
+            "0E-8",
+            "0E-8",
+            "0E-8",
+            "0E-8"
+          ],
+          "digest": "1a79d031fea97e92e42e49a546b20d528f53ca08bb37f1eec32cd84aca3bbe4c"
+        },
+        "perp": {
+          "state": "jump_equal",
+          "skipped": 11,
+          "count": 68674,
+          "differences": [
+            "0",
+            "0.00000",
+            "0.00000",
+            "0.000",
+            "0.000"
+          ],
+          "digest": "fdf5938de1ac47add4877ae2a8faaf41dbb3e68fc5547f21ac549c55793a5ca7"
+        }
+      },
+      "book_seconds": 43,
+      "book_bins": 8,
+      "peak": null,
+      "read_ms": [
+        64.1,
+        63.1,
+        66.1
+      ],
+      "detail_sha256": "fb859361a348e03ad6feb0d755312d2b9ab46fefcf5cf024a331b819c437a94e"
+    }
+  ],
+  "runs": [
+    {
+      "mode": "baseline",
+      "blocks": 205,
+      "writes_including_edges": 97256,
+      "wall_ms": 206.9,
+      "p95_batch_ms": 1.96,
+      "wal_peak": 543872,
+      "checkpoint": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "concurrent",
+      "blocks": 205,
+      "writes_including_edges": 97256,
+      "wall_ms": 336.6,
+      "p95_batch_ms": 4.68,
+      "wal_peak": 543872,
+      "checkpoint": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "cancel",
+      "blocks": 205,
+      "writes_including_edges": 97256,
+      "wall_ms": 207.5,
+      "p95_batch_ms": 1.96,
+      "wal_peak": 543872,
+      "checkpoint": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "concurrent",
+      "blocks": 205,
+      "writes_including_edges": 97256,
+      "wall_ms": 313.3,
+      "p95_batch_ms": 3.7,
+      "wal_peak": 543872,
+      "checkpoint": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "cancel",
+      "blocks": 205,
+      "writes_including_edges": 97256,
+      "wall_ms": 207.8,
+      "p95_batch_ms": 1.97,
+      "wal_peak": 543872,
+      "checkpoint": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "baseline",
+      "blocks": 205,
+      "writes_including_edges": 97256,
+      "wall_ms": 209.1,
+      "p95_batch_ms": 1.99,
+      "wal_peak": 543872,
+      "checkpoint": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "cancel",
+      "blocks": 205,
+      "writes_including_edges": 97256,
+      "wall_ms": 208.5,
+      "p95_batch_ms": 1.99,
+      "wal_peak": 543872,
+      "checkpoint": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "baseline",
+      "blocks": 205,
+      "writes_including_edges": 97256,
+      "wall_ms": 209.5,
+      "p95_batch_ms": 1.97,
+      "wal_peak": 543872,
+      "checkpoint": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "mode": "concurrent",
+      "blocks": 205,
+      "writes_including_edges": 97256,
+      "wall_ms": 340.4,
+      "p95_batch_ms": 4.72,
+      "wal_peak": 543872,
+      "checkpoint": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "median_ms": {
+    "baseline": 209.1,
+    "concurrent": 336.6,
+    "cancel": 207.8
+  }
+}

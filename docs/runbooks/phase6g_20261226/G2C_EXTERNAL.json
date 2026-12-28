@@ -1,0 +1,1 @@
+{"certified":0,"documented":3,"expected":3,"state":"operator_supplied_metadata","timely":3,"timing":[{"margin_ms":13775,"read_ms":44412,"seq":1,"timely":true,"write_ms":40369},{"margin_ms":19976,"read_ms":38210,"seq":2,"timely":true,"write_ms":32612},{"margin_ms":24226,"read_ms":33967,"seq":3,"timely":true,"write_ms":31015}]}
